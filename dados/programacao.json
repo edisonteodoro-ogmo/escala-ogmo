@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T18:07:37-03:00",
+ "atualizado_em": "2026-11-28T18:10:11-03:00",
  "lido_em": "2026-11-28T18:00:47-03:00",
  "total": 18,
  "navios": [
@@ -208,7 +208,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 32 h",
+    "texto": "sem sinal há 33 h",
     "nome_ais": "BANA",
     "link": "https://www.vesselfinder.com/?imo=8417625",
     "destino": "Sao Sebastiao, Brazil",
@@ -221,7 +221,7 @@
     "mmsi": 370141000,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-11-27T12:39:51+00:00"
+    "visto_em": "2026-11-27T12:10:11+00:00"
    }
   },
   {
@@ -468,7 +468,7 @@
   "saindo": [
    {
     "navio": "HANZE GENUA",
-    "horario": "28/11 22:00"
+    "horario": "29/11 09:00"
    }
   ],
   "proximo": {
