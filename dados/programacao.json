@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T17:00:18-03:00",
+ "atualizado_em": "2026-11-28T17:02:32-03:00",
  "lido_em": "2026-11-28T16:55:03-03:00",
  "total": 18,
  "navios": [
@@ -53,12 +53,12 @@
     "nome_ais": "ASTRO NEKKAR",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.9 mn)",
-    "lat": -23.8771,
-    "lon": -45.5452,
+    "lat": -23.8773,
+    "lon": -45.5455,
     "dist_mn": 8.9,
-    "visto_em": "2026-11-28T19:35:31+00:00",
+    "visto_em": "2026-11-28T19:59:31+00:00",
     "sog": 0.1,
-    "rumo": 166,
+    "rumo": 160,
     "calado": 8.4,
     "imo": 9720304,
     "status_ais": "fundeado",
@@ -173,10 +173,10 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.2 mn)",
     "lat": -23.8378,
-    "lon": -45.4266,
+    "lon": -45.4265,
     "dist_mn": 2.2,
-    "visto_em": "2026-11-28T19:43:49+00:00",
-    "sog": 0,
+    "visto_em": "2026-11-28T19:59:47+00:00",
+    "sog": 0.1,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -348,7 +348,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 2 dias",
+    "texto": "sem sinal há 3 dias",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Rio de Janeiro, Brazil",
@@ -361,7 +361,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-26T19:31:45+00:00"
+    "visto_em": "2026-11-25T20:02:32+00:00"
    }
   },
   {
