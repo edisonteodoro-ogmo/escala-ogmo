@@ -1,14 +1,14 @@
 [
  {
-  "arquivo": "boletins/2026-11-28_07-13_142501_769397.png",
-  "titulo": "BOLETIM 25 HANZE GENUA 07/13",
+  "arquivo": "boletins/2026-11-28_07-13_142533_607660.png",
+  "titulo": "BOLETIM 25 HANZE GENUA 07/13 · RETIFICAÇÃO",
   "data": "28/11/2026",
   "periodo": "07/13",
-  "chave": "<eb92cc87-7e94-4d09-b43a-6b52bafa58ba@uol.com.br>_85HANZEGENUABOLETIM25pdf",
+  "chave": "<c99e0c66-9437-422b-95c0-730598008955@uol.com.br>_85HANZEGENUABOLETIM25pdf",
   "grupo": "HANZE GENUA|25",
-  "retificacao": false,
-  "recebido_em": "2026-11-28T14:13:15-03:00",
-  "enviado_em": "2026-11-28T14:25:01-03:00"
+  "retificacao": true,
+  "recebido_em": "2026-11-28T14:23:58-03:00",
+  "enviado_em": "2026-11-28T14:25:33-03:00"
  },
  {
   "arquivo": "boletins/2026-11-28_01-07_062501_921214.png",
