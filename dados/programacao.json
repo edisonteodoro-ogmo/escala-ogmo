@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T19:30:19-03:00",
+ "atualizado_em": "2026-11-29T19:35:07-03:00",
  "lido_em": "2026-11-29T19:24:52-03:00",
  "total": 18,
  "navios": [
@@ -83,7 +83,7 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "velho",
-    "texto": "sem sinal há 57 h (última posição a 53 mn)",
+    "texto": "sem sinal há 58 h (última posição a 53 mn)",
     "lat": -24.0022,
     "lon": -46.3352,
     "dist_mn": 52.6,
@@ -243,9 +243,9 @@
     "lat": -23.8518,
     "lon": -45.4459,
     "dist_mn": 3.5,
-    "visto_em": "2026-11-29T22:00:11+00:00",
-    "sog": 0.1,
-    "rumo": 48,
+    "visto_em": "2026-11-29T22:27:12+00:00",
+    "sog": 0,
+    "rumo": 47,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
