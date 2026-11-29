@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T12:58:51-03:00",
+ "atualizado_em": "2026-11-29T18:17:12-03:00",
  "total": 64,
  "resumo": {
   "total": 64,
@@ -9,7 +9,7 @@
   "maq": 10,
   "guin": 24,
   "emp": 10,
-  "pte": 17,
+  "pte": 19,
   "pego": 18,
   "livre": 37
  },
@@ -111,7 +111,7 @@
    "maq": null,
    "guin": 7,
    "emp": null,
-   "pte": null,
+   "pte": 7,
    "sit": "livre"
   },
   {
@@ -141,7 +141,7 @@
    "maq": null,
    "guin": 8,
    "emp": null,
-   "pte": 7,
+   "pte": 8,
    "sit": "pego"
   },
   {
@@ -171,7 +171,7 @@
    "maq": 2,
    "guin": 9,
    "emp": 3,
-   "pte": 8,
+   "pte": 9,
    "sit": "livre"
   },
   {
@@ -210,7 +210,7 @@
    "maq": null,
    "guin": 10,
    "emp": null,
-   "pte": 9,
+   "pte": 10,
    "sit": "livre"
   },
   {
@@ -220,7 +220,7 @@
    "maq": null,
    "guin": 11,
    "emp": 5,
-   "pte": 10,
+   "pte": 11,
    "sit": "pego"
   },
   {
@@ -239,7 +239,7 @@
    "maq": 4,
    "guin": 12,
    "emp": 6,
-   "pte": 11,
+   "pte": 12,
    "sit": "livre"
   },
   {
@@ -249,7 +249,7 @@
    "maq": 5,
    "guin": 13,
    "emp": 7,
-   "pte": 12,
+   "pte": 13,
    "sit": "pego"
   },
   {
@@ -269,7 +269,7 @@
    "maq": null,
    "guin": 15,
    "emp": null,
-   "pte": 13,
+   "pte": 14,
    "sit": "livre"
   },
   {
@@ -279,7 +279,7 @@
    "maq": null,
    "guin": 16,
    "emp": null,
-   "pte": null,
+   "pte": 15,
    "sit": "livre"
   },
   {
@@ -435,7 +435,7 @@
    "maq": 7,
    "guin": 17,
    "emp": 9,
-   "pte": 14,
+   "pte": 16,
    "sit": "livre"
   },
   {
@@ -483,7 +483,7 @@
    "maq": null,
    "guin": 18,
    "emp": null,
-   "pte": 15,
+   "pte": 17,
    "sit": "livre"
   },
   {
@@ -512,7 +512,7 @@
    "maq": null,
    "guin": 19,
    "emp": null,
-   "pte": 16,
+   "pte": 18,
    "sit": "livre"
   },
   {
@@ -642,7 +642,7 @@
    "maq": null,
    "guin": 24,
    "emp": null,
-   "pte": 17,
+   "pte": 19,
    "sit": "livre"
   }
  ],
