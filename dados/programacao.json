@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T02:44:24-03:00",
+ "atualizado_em": "2026-11-29T02:53:37-03:00",
  "lido_em": "2026-11-29T02:42:06-03:00",
  "total": 18,
  "navios": [
@@ -56,9 +56,9 @@
     "lat": -23.8781,
     "lon": -45.5468,
     "dist_mn": 9.0,
-    "visto_em": "2026-11-29T05:41:31+00:00",
+    "visto_em": "2026-11-29T05:44:32+00:00",
     "sog": 0.1,
-    "rumo": 115,
+    "rumo": 117,
     "calado": 8.5,
     "imo": 9720304,
     "status_ais": "fundeado",
@@ -115,7 +115,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-11-26T15:25+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Callao, Peru",
     "saida": "2026-11-23T12:12+00:00",
@@ -123,7 +123,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-11-29T05:10:34+00:00"
+    "visto_em": "2026-11-29T05:52:37+00:00"
    }
   },
   {
@@ -144,12 +144,12 @@
     "nome_ais": "PACIFICA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.8 mn)",
-    "lat": -23.8897,
-    "lon": -45.5567,
+    "lat": -23.8898,
+    "lon": -45.5568,
     "dist_mn": 9.8,
-    "visto_em": "2026-11-29T05:17:02+00:00",
-    "sog": 0.9,
-    "rumo": 91,
+    "visto_em": "2026-11-29T05:50:03+00:00",
+    "sog": 0.4,
+    "rumo": 89,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -240,12 +240,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8516,
-    "lon": -45.446,
+    "lat": -23.8515,
+    "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-11-29T05:39:10+00:00",
-    "sog": 0.2,
-    "rumo": 55,
+    "visto_em": "2026-11-29T05:45:10+00:00",
+    "sog": 0.4,
+    "rumo": 48,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -352,13 +352,13 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "movimento",
-    "texto": "navegando a 2.3 nós, a 136 mn · destino declarado: BRRIO",
-    "lat": -23.1689,
-    "lon": -43.0302,
-    "dist_mn": 136.1,
-    "visto_em": "2026-11-29T05:38:02+00:00",
-    "sog": 2.3,
-    "rumo": 23,
+    "texto": "navegando a 1.7 nós, a 136 mn · destino declarado: BRRIO",
+    "lat": -23.1677,
+    "lon": -43.0358,
+    "dist_mn": 135.8,
+    "visto_em": "2026-11-29T05:48:22+00:00",
+    "sog": 1.7,
+    "rumo": 37,
     "calado": 9.3,
     "imo": 9577886,
     "status_ais": "navegando",
@@ -402,7 +402,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-23T05:23:34+00:00"
+    "visto_em": "2026-11-23T05:53:37+00:00"
    }
   },
   {
@@ -458,7 +458,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-28T00:23:34+00:00"
+    "visto_em": "2026-11-28T00:53:37+00:00"
    }
   }
  ],
