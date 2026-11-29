@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T00:01:10-03:00",
+ "atualizado_em": "2026-11-29T00:24:49-03:00",
  "dias": [
   {
    "data": "2026-11-28",
@@ -166,6 +166,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
+      "extra": "📍 sai 29/11 22:00",
       "cargas": [
        {
         "carga": "EMBARQUE RANCHO",
