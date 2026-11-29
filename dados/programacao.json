@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T04:36:04-03:00",
+ "atualizado_em": "2026-11-29T04:38:32-03:00",
  "lido_em": "2026-11-29T04:36:04-03:00",
  "total": 18,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-11-29T07:04:32+00:00",
+    "visto_em": "2026-11-29T07:31:36+00:00",
     "sog": 0,
     "rumo": 225,
     "calado": 8.5,
@@ -44,7 +44,6 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "29/11 18:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9720304",
     "ultimo_porto": "Sao Francisco do Sul, Brazil",
@@ -83,7 +82,7 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "velho",
-    "texto": "sem sinal há 42 h (última posição a 53 mn)",
+    "texto": "sem sinal há 43 h (última posição a 53 mn)",
     "lat": -24.0022,
     "lon": -46.3352,
     "dist_mn": 52.6,
@@ -172,11 +171,11 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8394,
-    "lon": -45.4283,
+    "lat": -23.8397,
+    "lon": -45.4281,
     "dist_mn": 2.3,
-    "visto_em": "2026-11-29T07:11:55+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-11-29T07:37:46+00:00",
+    "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -281,12 +280,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8453,
-    "lon": -45.4387,
+    "lat": -23.8455,
+    "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-11-29T07:25:01+00:00",
-    "sog": 0,
-    "rumo": 63,
+    "visto_em": "2026-11-29T07:31:02+00:00",
+    "sog": 0.1,
+    "rumo": 68,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -315,7 +314,7 @@
     "lat": -23.9494,
     "lon": -46.3116,
     "dist_mn": 50.7,
-    "visto_em": "2026-11-29T07:23:04+00:00",
+    "visto_em": "2026-11-29T07:32:05+00:00",
     "sog": 0,
     "rumo": 351,
     "calado": 10.2,
@@ -352,13 +351,13 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "movimento",
-    "texto": "navegando a 9.1 nós, a 136 mn · destino declarado: BRRIO",
-    "lat": -23.0311,
-    "lon": -43.0841,
-    "dist_mn": 136.0,
-    "visto_em": "2026-11-29T07:25:21+00:00",
-    "sog": 9.1,
-    "rumo": 328,
+    "texto": "navegando a 9.0 nós, a 136 mn · destino declarado: BRRIO",
+    "lat": -23.0117,
+    "lon": -43.0996,
+    "dist_mn": 135.6,
+    "visto_em": "2026-11-29T07:34:41+00:00",
+    "sog": 9,
+    "rumo": 327,
     "calado": 9.3,
     "imo": 9577886,
     "status_ais": "navegando",
@@ -462,20 +461,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "HANZE GENUA",
-    "horario": "29/11 17:00"
-   }
-  ],
-  "proximo": {
-   "navio": "ASTRO NEKKAR",
-   "horario": "29/11 18:30"
-  },
-  "depois": []
- },
  "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
