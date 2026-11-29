@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T17:12:19-03:00",
+ "atualizado_em": "2026-11-29T18:17:28-03:00",
  "dias": [
   {
    "data": "2026-11-29",
@@ -63,7 +63,7 @@
       "req": 61317,
       "navio": "HANZE GENUA",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 4,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -79,7 +79,7 @@
       "req": 61318,
       "navio": "HANZE GENUA",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 5,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -113,7 +113,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado na área do porto (a 9.0 mn)",
+      "extra": "🛰️ fundeado em São Sebastião",
       "onde": true
      },
      {
