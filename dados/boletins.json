@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-11-29_01-07_094026_526271.png",
+  "titulo": "BOLETIM 28 HANZE GENUA 01/07 · RETIFICAÇÃO",
+  "data": "29/11/2026",
+  "periodo": "01/07",
+  "chave": "<5b97c2f9-5361-4c4b-bfae-b181b47037d8@uol.com.br>_85HANZEGENUABOLETIM28pdf",
+  "grupo": "HANZE GENUA|28",
+  "retificacao": true,
+  "recebido_em": "2026-11-29T09:37:59-03:00",
+  "enviado_em": "2026-11-29T09:40:26-03:00"
+ },
+ {
   "arquivo": "boletins/2026-11-29_19-01_085524_388393.png",
   "titulo": "BOLETIM 27 HANZE GENUA 19/01",
   "data": "29/11/2026",
@@ -9,17 +20,6 @@
   "retificacao": false,
   "recebido_em": "2026-11-29T08:44:01-03:00",
   "enviado_em": "2026-11-29T08:55:24-03:00"
- },
- {
-  "arquivo": "boletins/2026-11-29_01-07_081021_346921.png",
-  "titulo": "BOLETIM 28 HANZE GENUA 01/07",
-  "data": "29/11/2026",
-  "periodo": "01/07",
-  "chave": "<500f8c6c-f491-49c7-8cf8-467125b93d0f@uol.com.br>_85HANZEGENUABOLETIM28pdf",
-  "grupo": "HANZE GENUA|28",
-  "retificacao": false,
-  "recebido_em": "2026-11-29T08:02:24-03:00",
-  "enviado_em": "2026-11-29T08:10:21-03:00"
  },
  {
   "arquivo": "boletins/2026-11-29_19-01_001002_645950.png",
