@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T22:26:09-03:00",
+ "atualizado_em": "2026-11-28T22:35:13-03:00",
  "lido_em": "2026-11-28T22:21:45-03:00",
  "total": 18,
  "navios": [
@@ -307,8 +307,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
-    "ultimo_porto": "Santos Anch., Brazil",
-    "saida": "2026-11-28T23:38+00:00",
+    "ultimo_porto": "Santos, Brazil",
+    "saida": "2026-11-29T00:46+00:00",
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "outro",
