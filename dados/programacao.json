@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-11-29T17:09:53-03:00",
- "lido_em": "2026-11-29T17:02:39-03:00",
+ "atualizado_em": "2026-11-29T17:19:03-03:00",
+ "lido_em": "2026-11-29T17:19:03-03:00",
  "total": 18,
  "navios": [
   {
@@ -315,9 +315,9 @@
     "lat": -23.9494,
     "lon": -46.3116,
     "dist_mn": 50.7,
-    "visto_em": "2026-11-29T19:58:57+00:00",
+    "visto_em": "2026-11-29T20:11:02+00:00",
     "sog": 0,
-    "rumo": 352,
+    "rumo": 351,
     "calado": 10.2,
     "imo": 9393450,
     "status_ais": "atracado",
@@ -353,10 +353,10 @@
     "nome_ais": "DISCOVERER",
     "situacao": "outro",
     "texto": "atracado em outro porto (a 133 mn)",
-    "lat": -22.8935,
+    "lat": -22.8936,
     "lon": -43.1998,
     "dist_mn": 133.2,
-    "visto_em": "2026-11-29T20:05:00+00:00",
+    "visto_em": "2026-11-29T20:14:00+00:00",
     "sog": 0,
     "rumo": 246,
     "calado": 9.1,
