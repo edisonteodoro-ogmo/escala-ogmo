@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T01:37:00-03:00",
+ "atualizado_em": "2026-11-29T01:43:49-03:00",
  "lido_em": "2026-11-29T01:37:00-03:00",
  "total": 18,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-11-29T04:25:36+00:00",
+    "visto_em": "2026-11-29T04:40:35+00:00",
     "sog": 0,
     "rumo": 225,
     "calado": 8.5,
@@ -144,12 +144,12 @@
     "nome_ais": "PACIFICA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.8 mn)",
-    "lat": -23.8898,
-    "lon": -45.5568,
+    "lat": -23.8899,
+    "lon": -45.5567,
     "dist_mn": 9.8,
-    "visto_em": "2026-11-29T03:47:06+00:00",
-    "sog": 0.4,
-    "rumo": 92,
+    "visto_em": "2026-11-29T04:35:05+00:00",
+    "sog": 0.8,
+    "rumo": 88,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -352,13 +352,13 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "caminho",
-    "texto": "navegando a 3.9 nós, a 134 mn · sem destino declarado",
-    "lat": -23.1766,
-    "lon": -43.06,
-    "dist_mn": 134.4,
-    "visto_em": "2026-11-29T04:32:02+00:00",
-    "sog": 3.9,
-    "rumo": 11,
+    "texto": "navegando a 3.1 nós, a 135 mn · sem destino declarado",
+    "lat": -23.1677,
+    "lon": -43.0597,
+    "dist_mn": 134.6,
+    "visto_em": "2026-11-29T04:41:32+00:00",
+    "sog": 3.1,
+    "rumo": 34,
     "status_ais": "navegando"
    }
   },
@@ -425,7 +425,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-11-29T04:12:28+00:00"
+    "visto_em": "2026-11-29T04:41:49+00:00"
    }
   },
   {
