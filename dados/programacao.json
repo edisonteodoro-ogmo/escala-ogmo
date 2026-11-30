@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T20:59:02-03:00",
+ "atualizado_em": "2026-11-29T21:01:57-03:00",
  "lido_em": "2026-11-29T20:48:57-03:00",
  "total": 18,
  "navios": [
@@ -44,7 +44,6 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "30/11 13:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9720304",
     "ultimo_porto": "Sao Francisco do Sul, Brazil",
@@ -462,20 +461,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "HANZE GENUA",
-    "horario": "30/11 12:00"
-   }
-  ],
-  "proximo": {
-   "navio": "ASTRO NEKKAR",
-   "horario": "30/11 13:00"
-  },
-  "depois": []
- },
  "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
