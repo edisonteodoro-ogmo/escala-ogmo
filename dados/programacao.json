@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T15:05:05-03:00",
+ "atualizado_em": "2026-11-30T15:09:51-03:00",
  "lido_em": "2026-11-30T15:05:05-03:00",
  "total": 18,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-11-30T17:58:43+00:00",
+    "visto_em": "2026-11-30T18:04:43+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 8.5,
@@ -92,7 +92,7 @@
     "mmsi": 538007973,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-11-30T17:36:26+00:00"
+    "visto_em": "2026-11-30T18:06:51+00:00"
    }
   },
   {
@@ -144,9 +144,9 @@
     "lat": -23.8906,
     "lon": -45.5569,
     "dist_mn": 9.8,
-    "visto_em": "2026-11-30T17:56:15+00:00",
-    "sog": 0.7,
-    "rumo": 81,
+    "visto_em": "2026-11-30T18:08:14+00:00",
+    "sog": 0.4,
+    "rumo": 86,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -240,9 +240,9 @@
     "lat": -23.8516,
     "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-11-30T17:47:11+00:00",
-    "sog": 0,
-    "rumo": 55,
+    "visto_em": "2026-11-30T18:02:10+00:00",
+    "sog": 0.1,
+    "rumo": 54,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -278,12 +278,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8455,
-    "lon": -45.4386,
+    "lat": -23.8453,
+    "lon": -45.4387,
     "dist_mn": 2.9,
-    "visto_em": "2026-11-30T17:55:14+00:00",
-    "sog": 0.3,
-    "rumo": 70,
+    "visto_em": "2026-11-30T18:07:17+00:00",
+    "sog": 0.1,
+    "rumo": 60,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -455,7 +455,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-27T17:39:26+00:00"
+    "visto_em": "2026-11-27T18:09:51+00:00"
    }
   }
  ],
