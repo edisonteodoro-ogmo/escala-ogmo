@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T15:56:12-03:00",
+ "atualizado_em": "2026-11-30T15:58:52-03:00",
  "lido_em": "2026-11-30T15:56:12-03:00",
  "total": 18,
  "navios": [
@@ -311,9 +311,9 @@
     "situacao": "outro",
     "texto": "atracado em outro porto (a 51 mn)",
     "lat": -23.9494,
-    "lon": -46.3117,
+    "lon": -46.3116,
     "dist_mn": 50.7,
-    "visto_em": "2026-11-30T18:41:41+00:00",
+    "visto_em": "2026-11-30T18:53:32+00:00",
     "sog": 0,
     "rumo": 351,
     "calado": 10.2,
@@ -428,7 +428,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-11-30T18:24:13+00:00"
+    "visto_em": "2026-11-30T18:56:52+00:00"
    }
   },
   {
