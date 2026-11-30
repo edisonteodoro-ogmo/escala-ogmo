@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T21:28:14-03:00",
+ "atualizado_em": "2026-11-29T21:30:41-03:00",
  "lido_em": "2026-11-29T21:20:20-03:00",
  "total": 18,
  "navios": [
@@ -207,7 +207,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 2 dias",
+    "texto": "sem sinal há 3 dias",
     "nome_ais": "BANA",
     "link": "https://www.vesselfinder.com/?imo=8417625",
     "destino": "Sao Sebastiao, Brazil",
@@ -220,7 +220,7 @@
     "mmsi": 370141000,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-11-27T23:59:02+00:00"
+    "visto_em": "2026-11-27T00:30:41+00:00"
    }
   },
   {
