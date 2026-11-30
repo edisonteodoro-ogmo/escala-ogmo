@@ -1,72 +1,12 @@
 {
- "atualizado_em": "2026-11-29T23:36:22-03:00",
+ "atualizado_em": "2026-11-30T07:11:56-03:00",
  "dias": [
   {
-   "data": "2026-11-29",
+   "data": "2026-11-30",
    "periodos": {
     "1": [
      {
-      "req": 61315,
-      "navio": "HANZE GENUA",
-      "operador": "PRONAVE",
-      "ternos": 4,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 61316,
-      "navio": "HANZE GENUA",
-      "operador": "PRONAVE",
-      "ternos": 4,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     },
-     {
-      "req": 61348,
-      "navio": "JANEIRO KNUTSEN",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true
-     }
-    ],
-    "3": [
-     {
-      "req": 61317,
-      "navio": "HANZE GENUA",
-      "operador": "PRONAVE",
-      "ternos": 4,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61318,
+      "req": 61319,
       "navio": "HANZE GENUA",
       "operador": "PRONAVE",
       "ternos": 5,
@@ -79,7 +19,10 @@
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
-    ]
+    ],
+    "2": [],
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
@@ -89,38 +32,9 @@
    }
   },
   {
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "periodos": {
-    "1": [
-     {
-      "req": 61341,
-      "navio": "ASTRO NEKKAR",
-      "operador": "PRONAVE",
-      "ternos": 7,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
-      "onde": true
-     },
-     {
-      "req": 61319,
-      "navio": "HANZE GENUA",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
+    "1": [],
     "2": [],
     "3": [],
     "4": []
