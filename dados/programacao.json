@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T03:06:02-03:00",
+ "atualizado_em": "2026-11-30T03:08:38-03:00",
  "lido_em": "2026-11-30T03:06:02-03:00",
  "total": 18,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-11-30T05:40:39+00:00",
+    "visto_em": "2026-11-30T05:58:41+00:00",
     "sog": 0,
     "rumo": 225,
     "calado": 8.5,
@@ -56,9 +56,9 @@
     "lat": -23.8789,
     "lon": -45.5472,
     "dist_mn": 9.0,
-    "visto_em": "2026-11-30T05:56:30+00:00",
+    "visto_em": "2026-11-30T06:02:30+00:00",
     "sog": 0.1,
-    "rumo": 112,
+    "rumo": 115,
     "calado": 8.5,
     "imo": 9720304,
     "status_ais": "fundeado",
@@ -115,7 +115,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-11-26T15:25+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "8.9 m",
     "ultimo_porto": "Callao, Peru",
     "saida": "2026-11-23T12:12+00:00",
@@ -123,7 +123,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-11-30T05:34:33+00:00"
+    "visto_em": "2026-11-30T06:01:38+00:00"
    }
   },
   {
@@ -145,11 +145,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.8 mn)",
     "lat": -23.8905,
-    "lon": -45.5568,
+    "lon": -45.5569,
     "dist_mn": 9.8,
-    "visto_em": "2026-11-30T05:56:10+00:00",
-    "sog": 0.9,
-    "rumo": 94,
+    "visto_em": "2026-11-30T06:02:08+00:00",
+    "sog": 0.4,
+    "rumo": 90,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -284,8 +284,8 @@
     "lat": -23.8455,
     "lon": -45.4385,
     "dist_mn": 2.9,
-    "visto_em": "2026-11-30T05:40:10+00:00",
-    "sog": 0.3,
+    "visto_em": "2026-11-30T05:58:05+00:00",
+    "sog": 0.1,
     "rumo": 54,
     "calado": 5,
     "imo": 7615309,
@@ -356,7 +356,7 @@
     "lat": -22.8935,
     "lon": -43.1998,
     "dist_mn": 133.2,
-    "visto_em": "2026-11-30T05:17:01+00:00",
+    "visto_em": "2026-11-30T06:04:58+00:00",
     "sog": 0,
     "rumo": 246,
     "calado": 9.1,
@@ -402,7 +402,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-23T05:37:33+00:00"
+    "visto_em": "2026-11-23T06:08:38+00:00"
    }
   },
   {
