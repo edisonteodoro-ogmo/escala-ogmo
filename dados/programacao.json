@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T19:36:10-03:00",
+ "atualizado_em": "2026-11-30T19:38:45-03:00",
  "lido_em": "2026-11-30T19:30:50-03:00",
  "total": 18,
  "navios": [
@@ -414,12 +414,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.4 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 12.5 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-04T23:00+00:00",
-    "sog": 12.4,
+    "sog": 12.5,
     "calado": "6.4 m",
     "ultimo_porto": "Vitoria, Brazil",
     "saida": "2026-11-30T20:56+00:00",
@@ -427,7 +427,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-11-30T22:06:07+00:00"
+    "visto_em": "2026-11-30T22:38:45+00:00"
    }
   },
   {
