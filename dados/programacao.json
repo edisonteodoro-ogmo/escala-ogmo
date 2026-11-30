@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T00:33:43-03:00",
+ "atualizado_em": "2026-11-30T00:38:47-03:00",
  "lido_em": "2026-11-30T00:26:16-03:00",
  "total": 18,
  "navios": [
@@ -172,12 +172,11 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8395,
-    "lon": -45.4283,
+    "lat": -23.8397,
+    "lon": -45.428,
     "dist_mn": 2.3,
-    "visto_em": "2026-11-30T02:31:41+00:00",
-    "sog": 0.2,
-    "rumo": 149,
+    "visto_em": "2026-11-30T03:35:44+00:00",
+    "sog": 0.1,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -221,7 +220,7 @@
     "mmsi": 370141000,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-11-27T03:08:22+00:00"
+    "visto_em": "2026-11-27T03:38:47+00:00"
    }
   },
   {
@@ -241,12 +240,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8515,
+    "lat": -23.8516,
     "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-11-30T03:12:12+00:00",
-    "sog": 0.6,
-    "rumo": 48,
+    "visto_em": "2026-11-30T03:33:11+00:00",
+    "sog": 0.1,
+    "rumo": 55,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -316,7 +315,7 @@
     "lat": -23.9494,
     "lon": -46.3116,
     "dist_mn": 50.7,
-    "visto_em": "2026-11-30T03:14:02+00:00",
+    "visto_em": "2026-11-30T03:29:07+00:00",
     "sog": 0,
     "rumo": 351,
     "calado": 10.2,
