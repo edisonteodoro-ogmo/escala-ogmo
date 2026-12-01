@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T23:22:07-03:00",
+ "atualizado_em": "2026-11-30T23:24:32-03:00",
  "lido_em": "2026-11-30T23:22:07-03:00",
  "total": 17,
  "navios": [
@@ -12,8 +12,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "ATRACADO",
-   "fundeado": true,
-   "cais": "30/11 21:45",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9720304",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -89,7 +87,7 @@
     "mmsi": 538012957,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-01T01:51:16+00:00"
+    "visto_em": "2026-12-01T02:21:32+00:00"
    }
   },
   {
@@ -368,7 +366,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-23T01:54:16+00:00"
+    "visto_em": "2026-11-23T02:24:32+00:00"
    }
   },
   {
@@ -431,14 +429,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "ASTRO NEKKAR",
-   "horario": "30/11 21:45"
-  },
-  "depois": []
- },
  "ais_navios": 13,
  "porto": {
   "lat": -23.8105,
