@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T21:51:39-03:00",
+ "atualizado_em": "2026-11-30T21:54:29-03:00",
  "lido_em": "2026-11-30T21:43:20-03:00",
  "total": 18,
  "navios": [
@@ -47,8 +47,8 @@
    "cais": "30/11 21:45",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9720304",
-    "ultimo_porto": "Sao Francisco do Sul, Brazil",
-    "saida": "2026-11-17T22:03+00:00",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-12-01T00:29+00:00",
     "mmsi": "538006205",
     "nome_ais": "ASTRO NEKKAR",
     "situacao": "caminho",
@@ -92,7 +92,7 @@
     "mmsi": 538007973,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-01T00:17:18+00:00"
+    "visto_em": "2026-12-01T00:37:29+00:00"
    }
   },
   {
