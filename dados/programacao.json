@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T08:26:54-03:00",
+ "atualizado_em": "2026-12-01T08:31:18-03:00",
  "lido_em": "2026-12-01T08:26:31-03:00",
  "total": 17,
  "navios": [
@@ -20,10 +20,10 @@
     "nome_ais": "ASTRO NEKKAR",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8109,
+    "lat": -23.811,
     "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-01T11:15:26+00:00",
+    "visto_em": "2026-12-01T11:27:26+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 8.5,
@@ -46,12 +46,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.2 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 11.6 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-11-30T12:00+00:00",
-    "sog": 12.2,
+    "sog": 11.6,
     "calado": "6.1 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-01T10:51+00:00",
@@ -59,7 +59,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-01T10:59:41+00:00"
+    "visto_em": "2026-12-01T11:31:18+00:00"
    }
   },
   {
@@ -246,12 +246,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8455,
-    "lon": -45.4385,
+    "lat": -23.8454,
+    "lon": -45.4387,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-01T11:10:20+00:00",
+    "visto_em": "2026-12-01T11:28:19+00:00",
     "sog": 0.2,
-    "rumo": 53,
+    "rumo": 69,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -426,7 +426,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-28T11:00:41+00:00"
+    "visto_em": "2026-11-28T11:31:18+00:00"
    }
   }
  ],
