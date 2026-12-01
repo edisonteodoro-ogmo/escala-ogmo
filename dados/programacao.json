@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T15:43:18-03:00",
+ "atualizado_em": "2026-12-01T15:45:40-03:00",
  "lido_em": "2026-12-01T15:38:48-03:00",
  "total": 17,
  "navios": [
@@ -102,6 +102,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
+   "cais": "02/12 12:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9431460",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -434,6 +435,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "ASTRO NEKKAR",
+    "horario": "02/12 10:30"
+   }
+  ],
+  "proximo": {
+   "navio": "PACIFICA",
+   "horario": "02/12 12:00"
+  },
+  "depois": []
+ },
  "ais_navios": 13,
  "porto": {
   "lat": -23.8105,
