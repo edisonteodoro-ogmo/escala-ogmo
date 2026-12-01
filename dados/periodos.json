@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T21:54:49-03:00",
+ "atualizado_em": "2026-11-30T22:18:20-03:00",
  "dias": [
   {
    "data": "2026-11-30",
@@ -15,9 +15,7 @@
        "Conferente",
        "Estivador"
       ],
-      "rancho": false,
-      "extra": "🛰️ ETA 03/12 09:00 · navegando a 11.3 nós · destino RECALADA",
-      "onde": true
+      "rancho": false
      }
     ],
     "2": [
@@ -31,9 +29,7 @@
        "Conferente",
        "Estivador"
       ],
-      "rancho": false,
-      "extra": "🛰️ ETA 03/12 09:00 · navegando a 11.3 nós · destino RECALADA",
-      "onde": true
+      "rancho": false
      }
     ],
     "3": [],
