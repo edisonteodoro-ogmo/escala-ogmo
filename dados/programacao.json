@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T21:18:22-03:00",
+ "atualizado_em": "2026-11-30T21:20:55-03:00",
  "lido_em": "2026-11-30T21:10:07-03:00",
  "total": 18,
  "navios": [
@@ -15,7 +15,7 @@
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9746970",
     "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-11-22T06:01+00:00",
+    "saida": "2026-12-01T00:06+00:00",
     "mmsi": "244830401",
     "nome_ais": "HANZE GENUA",
     "situacao": "movimento",
