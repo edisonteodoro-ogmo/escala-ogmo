@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T21:23:37-03:00",
+ "atualizado_em": "2026-11-30T21:49:11-03:00",
  "dias": [
   {
    "data": "2026-11-30",
@@ -80,7 +80,35 @@
       "onde": true
      }
     ],
-    "2": [],
+    "2": [
+     {
+      "req": 61399,
+      "navio": "WHITE PEARL",
+      "operador": "IRV",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "CS2",
+      "cargas": [
+       {
+        "carga": "EMBARQUE RANCHO",
+        "tons": 890,
+        "qtd": 1
+       },
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 50,
+        "qtd": 1
+       }
+      ],
+      "extra": "🛰️ sem sinal há 10 dias",
+      "onde": true
+     }
+    ],
     "3": [],
     "4": []
    },
