@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-01T16:33:57-03:00",
- "lido_em": "2026-12-01T16:26:41-03:00",
+ "atualizado_em": "2026-12-01T16:43:42-03:00",
+ "lido_em": "2026-12-01T16:43:42-03:00",
  "total": 17,
  "navios": [
   {
@@ -111,12 +111,12 @@
     "nome_ais": "PACIFICA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.8 mn)",
-    "lat": -23.8904,
+    "lat": -23.8907,
     "lon": -45.5569,
     "dist_mn": 9.8,
-    "visto_em": "2026-12-01T19:23:16+00:00",
-    "sog": 0.8,
-    "rumo": 91,
+    "visto_em": "2026-12-01T19:38:16+00:00",
+    "sog": 0.5,
+    "rumo": 81,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
