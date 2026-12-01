@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T08:53:05-03:00",
+ "atualizado_em": "2026-12-01T08:55:52-03:00",
  "lido_em": "2026-12-01T08:43:21-03:00",
  "total": 17,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.811,
     "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-01T11:36:26+00:00",
+    "visto_em": "2026-12-01T11:54:26+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 8.5,
@@ -109,11 +109,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.7 mn)",
     "lat": -23.8886,
-    "lon": -45.5553,
+    "lon": -45.5556,
     "dist_mn": 9.7,
-    "visto_em": "2026-12-01T11:14:18+00:00",
+    "visto_em": "2026-12-01T11:50:21+00:00",
     "sog": 0.2,
-    "rumo": 176,
+    "rumo": 163,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -139,9 +139,9 @@
     "lat": -23.8397,
     "lon": -45.428,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-01T11:17:38+00:00",
+    "visto_em": "2026-12-01T11:49:37+00:00",
     "sog": 0.2,
-    "rumo": 66,
+    "rumo": 142,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -367,7 +367,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-23T11:23:40+00:00"
+    "visto_em": "2026-11-23T11:55:52+00:00"
    }
   },
   {
@@ -386,7 +386,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 11 h (última posição a 337 mn)",
+    "texto": "sem sinal há 12 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
