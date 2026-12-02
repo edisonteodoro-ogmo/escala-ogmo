@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T16:52:26-03:00",
+ "atualizado_em": "2026-12-02T16:54:45-03:00",
  "lido_em": "2026-12-02T16:42:51-03:00",
  "total": 16,
  "navios": [
@@ -360,7 +360,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 43 h (última posição a 337 mn)",
+    "texto": "sem sinal há 44 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
