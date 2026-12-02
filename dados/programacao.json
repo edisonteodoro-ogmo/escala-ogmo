@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T02:37:36-03:00",
+ "atualizado_em": "2026-12-02T02:47:10-03:00",
  "lido_em": "2026-12-02T02:37:36-03:00",
  "total": 17,
  "navios": [
@@ -14,8 +14,8 @@
    "situacao": "OPERANDO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9720304",
-    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
-    "saida": "2026-12-01T00:29+00:00",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-12-01T01:31+00:00",
     "mmsi": "538006205",
     "nome_ais": "ASTRO NEKKAR",
     "situacao": "atracado",
@@ -47,12 +47,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.5 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 9.7 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-11-30T12:00+00:00",
-    "sog": 10.5,
+    "sog": 9.7,
     "calado": "6.1 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-01T10:51+00:00",
@@ -60,7 +60,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T04:54:59+00:00"
+    "visto_em": "2026-12-02T05:47:10+00:00"
    }
   },
   {
@@ -428,7 +428,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-11-28T04:54:59+00:00"
+    "visto_em": "2026-11-28T05:47:10+00:00"
    }
   }
  ],
