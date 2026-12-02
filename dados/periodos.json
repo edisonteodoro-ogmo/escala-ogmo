@@ -1,11 +1,25 @@
 {
- "atualizado_em": "2026-12-02T09:12:04-03:00",
+ "atualizado_em": "2026-12-02T09:35:57-03:00",
  "dias": [
   {
    "data": "2026-12-02",
    "periodos": {
     "1": [],
     "2": [
+     {
+      "req": 61461,
+      "navio": "ELKA PARANA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P2",
+      "obs": "TOTAL A SER MOVIMENTADO: RANCHO = 2.800 KGS"
+     },
      {
       "req": 61449,
       "navio": "PACIFICA",
