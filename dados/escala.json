@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-02T12:06:13-03:00",
- "titulo": "Atualização manual",
- "imagem": "planilha/20261202_120613_037910.png",
+ "atualizado_em": "2026-12-02T12:55:54-03:00",
+ "titulo": "02/12/2026 · 13/19",
+ "imagem": "planilha/20261202_125554_880871.png",
  "historico": [
+  {
+   "quando": "2026-12-02T12:55:54-03:00",
+   "titulo": "02/12/2026 · 13/19",
+   "imagem": "planilha/20261202_125554_880871.png"
+  },
   {
    "quando": "2026-12-02T12:06:13-03:00",
    "titulo": "Atualização manual",
@@ -197,11 +202,6 @@
    "quando": "2026-11-20T18:35:18-03:00",
    "titulo": "Rancho virou",
    "imagem": "planilha/20261120_183518_415078.png"
-  },
-  {
-   "quando": "2026-11-20T12:55:06-03:00",
-   "titulo": "20/11/2026 · 13/19",
-   "imagem": "planilha/20261120_125506_891059.png"
   }
  ]
 }
