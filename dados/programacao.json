@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T17:41:26-03:00",
+ "atualizado_em": "2026-12-02T17:43:50-03:00",
  "lido_em": "2026-12-02T17:34:10-03:00",
  "total": 16,
  "navios": [
@@ -292,10 +292,10 @@
     "nome_ais": "DISCOVERER",
     "situacao": "outro",
     "texto": "atracado em outro porto (a 133 mn)",
-    "lat": -22.8935,
+    "lat": -22.8936,
     "lon": -43.1998,
     "dist_mn": 133.2,
-    "visto_em": "2026-12-02T20:14:34+00:00",
+    "visto_em": "2026-12-02T20:38:36+00:00",
     "sog": 0,
     "rumo": 246,
     "calado": 5.8,
