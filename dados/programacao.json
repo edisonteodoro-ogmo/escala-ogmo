@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T12:29:00-03:00",
+ "atualizado_em": "2026-12-02T12:31:27-03:00",
  "lido_em": "2026-12-02T12:21:29-03:00",
  "total": 16,
  "navios": [
@@ -286,8 +286,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9577886",
-    "ultimo_porto": "Montevideo Anch., Uruguay",
-    "saida": "2026-11-25T08:40+00:00",
+    "ultimo_porto": "Rio de Janeiro, Brazil",
+    "saida": "2026-11-29T08:58+00:00",
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "outro",
@@ -328,7 +328,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 9 h",
+    "texto": "sem sinal há 10 h",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
@@ -341,7 +341,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T05:49:22+00:00"
+    "visto_em": "2026-12-02T05:31:27+00:00"
    }
   },
   {
