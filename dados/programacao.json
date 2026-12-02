@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T23:46:34-03:00",
+ "atualizado_em": "2026-12-01T23:51:36-03:00",
  "lido_em": "2026-12-01T23:37:09-03:00",
  "total": 17,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.811,
     "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-02T02:39:27+00:00",
+    "visto_em": "2026-12-02T02:42:27+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 8.5,
@@ -142,8 +142,8 @@
     "lat": -23.8397,
     "lon": -45.4282,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-02T02:37:38+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-02T02:49:34+00:00",
+    "sog": 0.1,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -175,12 +175,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 14.3 nós",
+    "texto": "a caminho de São Sebastião a 1.5 nós",
     "nome_ais": "BANA",
     "link": "https://www.vesselfinder.com/?imo=8417625",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-01T12:00+00:00",
-    "sog": 14.3,
+    "sog": 1.5,
     "calado": "8.1 m",
     "ultimo_porto": "Escombreras, Spain",
     "saida": "2026-11-17T22:36+00:00",
@@ -188,7 +188,7 @@
     "mmsi": 370141000,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-02T01:57:41+00:00"
+    "visto_em": "2026-12-02T02:48:36+00:00"
    }
   },
   {
@@ -284,7 +284,7 @@
     "lat": -23.9494,
     "lon": -46.3116,
     "dist_mn": 50.7,
-    "visto_em": "2026-12-02T02:35:13+00:00",
+    "visto_em": "2026-12-02T02:46:01+00:00",
     "sog": 0,
     "rumo": 351,
     "calado": 10.2,
@@ -325,7 +325,7 @@
     "lat": -22.8935,
     "lon": -43.1998,
     "dist_mn": 133.2,
-    "visto_em": "2026-12-02T01:20:27+00:00",
+    "visto_em": "2026-12-02T02:50:32+00:00",
     "sog": 0,
     "rumo": 246,
     "calado": 9.1,
