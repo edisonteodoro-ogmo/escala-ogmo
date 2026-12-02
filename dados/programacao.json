@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02T13:04:38-03:00",
- "lido_em": "2026-12-02T12:53:20-03:00",
+ "atualizado_em": "2026-12-02T13:09:57-03:00",
+ "lido_em": "2026-12-02T13:09:55-03:00",
  "total": 16,
  "navios": [
   {
@@ -28,6 +28,37 @@
     "destino": "BR  SSO",
     "destino_aqui": true,
     "eta": "2026-11-13T10:00+00:00"
+   }
+  },
+  {
+   "nome": "PACIFICA",
+   "faixa": "NAVIOS OPERANDO",
+   "previsao": "21/11/2026",
+   "carga": "CARGA PROJETO",
+   "qtd": "900 t",
+   "operador": "LOG LOGÍSTICA",
+   "local": "ARMAZEM CDSS",
+   "situacao": "OPERANDO",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9431460",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-11-28T02:12+00:00",
+    "mmsi": "565227000",
+    "nome_ais": "PACIFICA",
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8116,
+    "lon": -45.3973,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-02T16:00:51+00:00",
+    "sog": 0,
+    "rumo": 46,
+    "calado": 6.4,
+    "imo": 9431460,
+    "status_ais": "atracado",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-11-22T00:00+00:00"
    }
   },
   {
@@ -86,37 +117,6 @@
     "status_ais": "fundeado",
     "destino_aqui": false,
     "visto_em": "2026-12-02T15:58:17+00:00"
-   }
-  },
-  {
-   "nome": "PACIFICA",
-   "faixa": "NAVIOS PROGRAMADOS B",
-   "previsao": "21/11/2026",
-   "carga": "CARGA PROJETO",
-   "qtd": "900 t",
-   "operador": "LOG LOGÍSTICA",
-   "local": "ARMAZEM CDSS",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9431460",
-    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
-    "saida": "2026-11-28T02:12+00:00",
-    "mmsi": "565227000",
-    "nome_ais": "PACIFICA",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
-    "lat": -23.8116,
-    "lon": -45.3973,
-    "dist_mn": 0.2,
-    "visto_em": "2026-12-02T16:00:51+00:00",
-    "sog": 0,
-    "rumo": 46,
-    "calado": 6.4,
-    "imo": 9431460,
-    "status_ais": "atracado",
-    "destino": "BRSSO",
-    "destino_aqui": true,
-    "eta": "2026-11-22T00:00+00:00"
    }
   },
   {
