@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02T19:56:24-03:00",
- "lido_em": "2026-12-02T19:43:40-03:00",
+ "atualizado_em": "2026-12-02T19:59:00-03:00",
+ "lido_em": "2026-12-02T19:59:00-03:00",
  "total": 16,
  "navios": [
   {
@@ -74,11 +74,11 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "fundeado em Recalada Anch., Argentina · destino San Lorenzo, Argentina",
+    "texto": "fundeado em San Lorenzo Anch., Argentina",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "destino": "San Lorenzo, Argentina",
-    "eta": "2026-11-30T12:00+00:00",
+    "destino": "San Lorenzo Anch., Argentina",
+    "chegou": "2026-12-02T22:00+00:00",
     "sog": 0.0,
     "calado": "6.1 m",
     "ultimo_porto": "Recalada Anch., Argentina",
@@ -87,7 +87,7 @@
     "mmsi": 538007973,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T22:27:33+00:00"
+    "visto_em": "2026-12-02T22:57:00+00:00"
    }
   },
   {
@@ -219,7 +219,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 3 mn)",
+    "texto": "sem sinal há 5 h (última posição a 3 mn)",
     "lat": -23.8453,
     "lon": -45.4388,
     "dist_mn": 2.9,
@@ -291,13 +291,13 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "movimento",
-    "texto": "navegando a 13.2 nós, a 134 mn · destino declarado: ARBHI",
-    "lat": -23.1012,
-    "lon": -43.0923,
-    "dist_mn": 134.1,
-    "visto_em": "2026-12-02T22:40:18+00:00",
-    "sog": 13.2,
-    "rumo": 190,
+    "texto": "navegando a 13.3 nós, a 132 mn · destino declarado: ARBHI",
+    "lat": -23.1568,
+    "lon": -43.1184,
+    "dist_mn": 131.7,
+    "visto_em": "2026-12-02T22:56:58+00:00",
+    "sog": 13.3,
+    "rumo": 214,
     "calado": 5.8,
     "imo": 9577886,
     "status_ais": "navegando",
@@ -360,7 +360,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 46 h (última posição a 337 mn)",
+    "texto": "sem sinal há 47 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
