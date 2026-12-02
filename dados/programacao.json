@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02T10:17:51-03:00",
- "lido_em": "2026-12-02T10:07:26-03:00",
+ "atualizado_em": "2026-12-02T10:23:41-03:00",
+ "lido_em": "2026-12-02T10:23:19-03:00",
  "total": 16,
  "navios": [
   {
@@ -140,7 +140,7 @@
    "qtd": "8.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "PROGRAMADO",
+   "situacao": "FUNDEADO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=8417625",
     "ultimo_porto": "Escombreras, Spain",
