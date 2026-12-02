@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T19:12:59-03:00",
+ "atualizado_em": "2026-12-02T19:15:28-03:00",
  "lido_em": "2026-12-02T19:12:59-03:00",
  "total": 16,
  "navios": [
@@ -108,7 +108,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -116,7 +116,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T21:43:10+00:00"
+    "visto_em": "2026-12-02T22:12:28+00:00"
    }
   },
   {
@@ -292,12 +292,12 @@
     "nome_ais": "DISCOVERER",
     "situacao": "movimento",
     "texto": "navegando a 12.5 nós, a 135 mn · destino declarado: ARBHI",
-    "lat": -22.9732,
-    "lon": -43.1281,
+    "lat": -23.0138,
+    "lon": -43.1099,
     "dist_mn": 135.0,
-    "visto_em": "2026-12-02T22:02:48+00:00",
+    "visto_em": "2026-12-02T22:15:17+00:00",
     "sog": 12.5,
-    "rumo": 160,
+    "rumo": 156,
     "calado": 5.8,
     "imo": 9577886,
     "status_ais": "navegando",
