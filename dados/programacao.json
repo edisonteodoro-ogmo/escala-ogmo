@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T11:54:32-03:00",
+ "atualizado_em": "2026-12-02T11:57:20-03:00",
  "lido_em": "2026-12-02T11:49:22-03:00",
  "total": 16,
  "navios": [
@@ -70,8 +70,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
-   "fundeado": true,
-   "cais": "02/12 10:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9431460",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -407,14 +405,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "PACIFICA",
-   "horario": "02/12 10:30"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
