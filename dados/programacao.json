@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T16:15:28-03:00",
+ "atualizado_em": "2026-12-02T16:20:23-03:00",
  "lido_em": "2026-12-02T16:12:19-03:00",
  "total": 16,
  "navios": [
@@ -74,12 +74,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.8 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 10.2 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-11-30T12:00+00:00",
-    "sog": 9.8,
+    "sog": 10.2,
     "calado": "6.1 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-01T10:51+00:00",
@@ -87,7 +87,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T18:22:44+00:00"
+    "visto_em": "2026-12-02T19:19:23+00:00"
    }
   },
   {
@@ -250,7 +250,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 50 mn)",
+    "texto": "sem sinal há 8 h (última posição a 50 mn)",
     "lat": -23.9882,
     "lon": -46.2922,
     "dist_mn": 50.1,
@@ -295,7 +295,7 @@
     "lat": -22.8935,
     "lon": -43.1998,
     "dist_mn": 133.2,
-    "visto_em": "2026-12-02T18:59:35+00:00",
+    "visto_em": "2026-12-02T19:14:36+00:00",
     "sog": 0,
     "rumo": 246,
     "calado": 5.8,
