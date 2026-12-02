@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T07:35:16-03:00",
+ "atualizado_em": "2026-12-02T07:37:41-03:00",
  "lido_em": "2026-12-02T07:28:00-03:00",
  "total": 17,
  "navios": [
@@ -173,7 +173,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "fundeado": true,
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=8417625",
     "ultimo_porto": "Escombreras, Spain",
@@ -376,7 +375,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T05:06:41+00:00"
+    "visto_em": "2026-12-02T05:37:47+00:00"
    }
   },
   {
