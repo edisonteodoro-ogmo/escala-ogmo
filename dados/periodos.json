@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T19:20:32-03:00",
+ "atualizado_em": "2026-12-02T19:36:50-03:00",
  "dias": [
   {
    "data": "2026-12-02",
@@ -18,8 +18,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
-      "extra": "📍 sai 03/12 05:00",
-      "obs": "TOTAL A SER MOVIMENTADO: RANCHO = 2.800 KGS"
+      "extra": "📍 sai 03/12 05:00"
      },
      {
       "req": 61462,
@@ -33,19 +32,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
-      "extra": "📍 sai 03/12 15:00",
-      "cargas": [
-       {
-        "carga": "EMBARQUE MATERIAL",
-        "tons": 2487,
-        "qtd": 0
-       },
-       {
-        "carga": "EMBARQUE DTA'S",
-        "tons": 3482,
-        "qtd": 0
-       }
-      ]
+      "extra": "📍 sai 03/12 15:00"
      },
      {
       "req": 61449,
