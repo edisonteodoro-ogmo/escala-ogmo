@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02T18:18:01-03:00",
- "lido_em": "2026-12-02T18:07:52-03:00",
+ "atualizado_em": "2026-12-02T18:23:17-03:00",
+ "lido_em": "2026-12-02T18:23:17-03:00",
  "total": 16,
  "navios": [
   {
@@ -328,7 +328,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
@@ -341,7 +341,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T16:50:58+00:00"
+    "visto_em": "2026-12-02T16:23:17+00:00"
    }
   },
   {
