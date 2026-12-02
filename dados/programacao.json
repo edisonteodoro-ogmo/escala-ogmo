@@ -1,39 +1,8 @@
 {
- "atualizado_em": "2026-12-02T09:11:44-03:00",
- "lido_em": "2026-12-02T09:04:15-03:00",
- "total": 17,
+ "atualizado_em": "2026-12-02T09:19:21-03:00",
+ "lido_em": "2026-12-02T09:19:20-03:00",
+ "total": 16,
  "navios": [
-  {
-   "nome": "ASTRO NEKKAR",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "18/11/2026",
-   "carga": "BARRILHA",
-   "qtd": "10.000 t",
-   "operador": "PRONAVE",
-   "local": "ARMAZEM CDSS",
-   "situacao": "OPERANDO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9720304",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-02T11:50+00:00",
-    "mmsi": "538006205",
-    "nome_ais": "ASTRO NEKKAR",
-    "situacao": "movimento",
-    "texto": "navegando a 8.6 nós, a 2 mn · destino declarado: BR ARB",
-    "lat": -23.7872,
-    "lon": -45.3733,
-    "dist_mn": 2.1,
-    "visto_em": "2026-12-02T12:11:36+00:00",
-    "sog": 8.6,
-    "rumo": 20,
-    "calado": 8,
-    "imo": 9720304,
-    "status_ais": "navegando",
-    "destino": "BR ARB",
-    "destino_aqui": false,
-    "eta": "2026-12-05T15:00+00:00"
-   }
-  },
   {
    "nome": "V ISALOS",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -451,7 +420,7 @@
   },
   "depois": []
  },
- "ais_navios": 13,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
