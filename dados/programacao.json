@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T20:47:28-03:00",
+ "atualizado_em": "2026-12-02T20:49:47-03:00",
  "lido_em": "2026-12-02T20:47:28-03:00",
  "total": 16,
  "navios": [
@@ -108,7 +108,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -116,7 +116,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T23:15:38+00:00"
+    "visto_em": "2026-12-02T23:48:47+00:00"
    }
   },
   {
