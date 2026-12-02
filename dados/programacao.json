@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T18:57:40-03:00",
+ "atualizado_em": "2026-12-02T19:03:28-03:00",
  "lido_em": "2026-12-02T18:57:40-03:00",
  "total": 16,
  "navios": [
@@ -291,13 +291,13 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "movimento",
-    "texto": "navegando a 11.0 nós, a 135 mn · destino declarado: ARBHI",
-    "lat": -22.9359,
-    "lon": -43.1383,
-    "dist_mn": 135.3,
-    "visto_em": "2026-12-02T21:50:48+00:00",
-    "sog": 11,
-    "rumo": 175,
+    "texto": "navegando a 12.5 nós, a 135 mn · destino declarado: ARBHI",
+    "lat": -22.9732,
+    "lon": -43.1281,
+    "dist_mn": 135.0,
+    "visto_em": "2026-12-02T22:02:48+00:00",
+    "sog": 12.5,
+    "rumo": 160,
     "calado": 5.8,
     "imo": 9577886,
     "status_ais": "navegando",
@@ -360,7 +360,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 45 h (última posição a 337 mn)",
+    "texto": "sem sinal há 46 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
@@ -387,12 +387,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.1 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.0 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.1,
+    "sog": 13.0,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -400,7 +400,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T21:33:25+00:00"
+    "visto_em": "2026-12-02T21:54:28+00:00"
    }
   }
  ],
