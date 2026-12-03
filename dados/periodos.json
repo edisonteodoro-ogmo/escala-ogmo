@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T15:36:44-03:00",
+ "atualizado_em": "2026-12-03T15:41:32-03:00",
  "dias": [
   {
    "data": "2026-12-03",
@@ -113,6 +113,27 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61494,
+      "navio": "BRASIL 2014 DP",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P1",
+      "cargas": [
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 1626,
+        "qtd": 0
+       }
+      ],
+      "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 1626 KG"
      },
      {
       "req": 61491,
