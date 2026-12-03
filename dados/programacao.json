@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-03T15:57:50-03:00",
- "lido_em": "2026-12-03T15:45:10-03:00",
- "total": 16,
+ "atualizado_em": "2026-12-03T16:00:32-03:00",
+ "lido_em": "2026-12-03T16:00:31-03:00",
+ "total": 17,
  "navios": [
   {
    "nome": "PACIFIC ROSE",
@@ -62,6 +62,35 @@
    }
   },
   {
+   "nome": "ANEMOS",
+   "faixa": "NAVIOS ATRACADO",
+   "previsao": "03/12/2026",
+   "carga": "CAFE",
+   "qtd": "600 t",
+   "operador": "PRONAVE",
+   "local": "ARMAZEM CDSS",
+   "situacao": "ATRACADO",
+   "marca": "novo",
+   "ais": {
+    "mmsi": "228439900",
+    "nome_ais": "ANEMOS",
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8105,
+    "lon": -45.3971,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-03T17:51:50+00:00",
+    "sog": 0,
+    "rumo": 226,
+    "calado": 4.6,
+    "imo": 9982938,
+    "status_ais": "atracado",
+    "destino": "ES LPA > BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-03T17:00+00:00"
+   }
+  },
+  {
    "nome": "V ISALOS",
    "faixa": "NAVIOS PROGRAMADOS A",
    "previsao": "08/12/2026",
@@ -86,7 +115,7 @@
     "mmsi": 538007973,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T18:28:03+00:00"
+    "visto_em": "2026-12-03T18:57:32+00:00"
    }
   },
   {
@@ -201,8 +230,8 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "caminho",
-    "texto": "navegando a 13.6 nós, a 283 mn · sem destino declarado",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 283 mn)",
     "lat": -22.142,
     "lon": -40.6137,
     "dist_mn": 282.9,
@@ -369,7 +398,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 66 h (última posição a 337 mn)",
+    "texto": "sem sinal há 67 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
@@ -422,7 +451,7 @@
    }
   ]
  },
- "ais_navios": 13,
+ "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
