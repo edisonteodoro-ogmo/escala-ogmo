@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-03T04:44:53-03:00",
- "lido_em": "2026-12-03T04:34:29-03:00",
+ "atualizado_em": "2026-12-03T04:49:38-03:00",
+ "lido_em": "2026-12-03T04:49:38-03:00",
  "total": 16,
  "navios": [
   {
@@ -404,6 +404,15 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "PACIFICA",
+    "horario": "03/12 21:00"
+   }
+  ]
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
