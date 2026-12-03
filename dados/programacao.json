@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02T23:45:47-03:00",
- "lido_em": "2026-12-02T23:33:47-03:00",
+ "atualizado_em": "2026-12-02T23:50:59-03:00",
+ "lido_em": "2026-12-02T23:50:59-03:00",
  "total": 16,
  "navios": [
   {
@@ -17,10 +17,10 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8395,
-    "lon": -45.4279,
+    "lat": -23.8394,
+    "lon": -45.428,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-03T02:29:34+00:00",
+    "visto_em": "2026-12-03T02:49:32+00:00",
     "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
@@ -290,8 +290,8 @@
     "saida": "2026-12-02T21:24+00:00",
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
-    "situacao": "movimento",
-    "texto": "navegando a 12.6 nós, a 127 mn · destino declarado: ARBHI",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
@@ -387,7 +387,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -400,7 +400,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T22:18:35+00:00"
+    "visto_em": "2026-12-02T21:50:59+00:00"
    }
   }
  ],
