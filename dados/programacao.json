@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T11:58:18-03:00",
+ "atualizado_em": "2026-12-03T12:05:53-03:00",
  "lido_em": "2026-12-03T11:55:43-03:00",
  "total": 16,
  "navios": [
@@ -50,7 +50,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-03T14:54:58+00:00",
+    "visto_em": "2026-12-03T15:03:57+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
@@ -106,7 +106,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.4,
+    "sog": 0.3,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -114,7 +114,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T14:27:37+00:00"
+    "visto_em": "2026-12-03T15:00:53+00:00"
    }
   },
   {
@@ -144,11 +144,11 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.5 mn)",
-    "lat": -23.8598,
-    "lon": -45.4621,
+    "lat": -23.8599,
+    "lon": -45.462,
     "dist_mn": 4.5,
-    "visto_em": "2026-12-03T14:48:49+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-03T14:57:49+00:00",
+    "sog": 0,
     "rumo": 235,
     "calado": 8.1,
     "imo": 8417625,
@@ -219,9 +219,9 @@
     "lat": -23.8432,
     "lon": -45.4357,
     "dist_mn": 2.7,
-    "visto_em": "2026-12-03T14:40:45+00:00",
+    "visto_em": "2026-12-03T15:04:28+00:00",
     "sog": 0.1,
-    "rumo": 250,
+    "rumo": 251,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
