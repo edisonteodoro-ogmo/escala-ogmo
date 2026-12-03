@@ -1,14 +1,14 @@
 [
  {
-  "arquivo": "boletins/2026-12-03_19-01_011005_430379.png",
-  "titulo": "BOLETIM 02 PACIFICA 19/01",
+  "arquivo": "boletins/2026-12-03_19-01_021004_030044.png",
+  "titulo": "BOLETIM 02 PACIFICA 19/01 · RETIFICAÇÃO",
   "data": "03/12/2026",
   "periodo": "19/01",
-  "chave": "<74439020-ff23-4c32-b128-12fa028de735@uol.com.br>_87PACIFICABOLETIM02pdf",
+  "chave": "<5b7d742b-6436-41e3-bb1f-becaebf6af57@uol.com.br>_87PACIFICABOLETIM1pdf",
   "grupo": "PACIFICA|02",
-  "retificacao": false,
-  "recebido_em": "2026-12-03T01:06:54-03:00",
-  "enviado_em": "2026-12-03T01:10:05-03:00"
+  "retificacao": true,
+  "recebido_em": "2026-12-03T01:56:32-03:00",
+  "enviado_em": "2026-12-03T02:10:04-03:00"
  },
  {
   "arquivo": "boletins/2026-12-02_13-19_185527_247677.png",
