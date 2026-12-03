@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T13:50:40-03:00",
+ "atualizado_em": "2026-12-03T13:53:40-03:00",
  "lido_em": "2026-12-03T13:50:40-03:00",
  "total": 16,
  "navios": [
@@ -17,11 +17,12 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.1 mn)",
-    "lat": -23.8373,
-    "lon": -45.4249,
+    "lat": -23.8372,
+    "lon": -45.425,
     "dist_mn": 2.1,
-    "visto_em": "2026-12-03T16:17:30+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-03T16:43:32+00:00",
+    "sog": 0.2,
+    "rumo": 330,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -73,17 +74,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 1.9 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
+    "texto": "atracado em San Lorenzo Anch., Argentina",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "sog": 1.9,
+    "sog": 0.1,
     "calado": "6.1 m",
     "ultimo_porto": "San Lorenzo Anch., Argentina",
     "saida": "2026-12-03T15:59+00:00",
     "imo": 9474254,
     "mmsi": 538007973,
-    "status_ais": "navegando",
-    "visto_em": "2026-12-03T16:21:53+00:00"
+    "status_ais": "atracado",
+    "visto_em": "2026-12-03T16:51:40+00:00"
    }
   },
   {
@@ -297,7 +298,7 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "velho",
-    "texto": "sem sinal há 16 h (última posição a 127 mn)",
+    "texto": "sem sinal há 17 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
@@ -366,7 +367,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 64 h (última posição a 337 mn)",
+    "texto": "sem sinal há 65 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
