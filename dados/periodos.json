@@ -1,93 +1,6 @@
 {
- "atualizado_em": "2026-12-02T23:36:08-03:00",
+ "atualizado_em": "2026-12-03T07:06:01-03:00",
  "dias": [
-  {
-   "data": "2026-12-02",
-   "periodos": {
-    "1": [],
-    "2": [
-     {
-      "req": 61461,
-      "navio": "ELKA PARANA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P2",
-      "extra": "📍 sai 03/12 05:00"
-     },
-     {
-      "req": 61462,
-      "navio": "HEDDA KNUTSEN",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 03/12 15:00"
-     },
-     {
-      "req": 61449,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "3": [
-     {
-      "req": 61452,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61453,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-03",
    "periodos": {
@@ -98,7 +11,6 @@
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
-       "Arrumador",
        "Conferente",
        "Estivador"
       ],
@@ -123,6 +35,21 @@
       "onde": true
      }
     ],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-04",
+   "periodos": {
+    "1": [],
+    "2": [],
     "3": [],
     "4": []
    },
