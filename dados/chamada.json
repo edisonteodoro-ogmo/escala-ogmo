@@ -1,8 +1,14 @@
 {
- "atualizado_em": "2026-12-03T06:57:34-03:00",
- "titulo": "Escala 7h · 03/12/2026",
- "imagem": "chamada/20261203_065734_744516.png",
+ "atualizado_em": "2026-12-03T12:57:07-03:00",
+ "titulo": "Escala 13h · 03/12/2026",
+ "imagem": "chamada/20261203_125707_667573.png",
  "historico": [
+  {
+   "quando": "2026-12-03T12:57:07-03:00",
+   "titulo": "Escala 13h · 03/12/2026",
+   "imagem": "chamada/20261203_125707_667573.png",
+   "chave": "2026-12-03|2"
+  },
   {
    "quando": "2026-12-03T06:57:34-03:00",
    "titulo": "Escala 7h · 03/12/2026",
@@ -236,12 +242,6 @@
    "titulo": "Escala 7h · 23/11/2026",
    "imagem": "chamada/20261123_065611_864869.png",
    "chave": "2026-11-23|1"
-  },
-  {
-   "quando": "2026-11-22T19:02:35-03:00",
-   "titulo": "Escala 1h · 22/11/2026",
-   "imagem": "chamada/20261122_190235_714541.png",
-   "chave": "2026-11-22|4"
   }
  ]
 }
