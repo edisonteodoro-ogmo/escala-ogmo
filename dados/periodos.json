@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T09:12:28-03:00",
+ "atualizado_em": "2026-12-03T09:27:54-03:00",
  "dias": [
   {
    "data": "2026-12-03",
@@ -20,6 +20,19 @@
      }
     ],
     "2": [
+     {
+      "req": 61484,
+      "navio": "ANEMOS",
+      "operador": "PRONAVE",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Consertadores",
+       "Estivador"
+      ],
+      "rancho": false
+     },
      {
       "req": 61469,
       "navio": "PACIFICA",
