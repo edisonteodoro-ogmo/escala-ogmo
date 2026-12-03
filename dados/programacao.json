@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-03T14:32:30-03:00",
- "lido_em": "2026-12-03T14:22:51-03:00",
- "total": 16,
+ "atualizado_em": "2026-12-03T14:38:11-03:00",
+ "lido_em": "2026-12-03T14:38:09-03:00",
+ "total": 17,
  "navios": [
   {
    "nome": "PACIFIC ROSE",
@@ -29,6 +29,38 @@
     "destino": "BR  SSO",
     "destino_aqui": true,
     "eta": "2026-11-13T10:00+00:00"
+   }
+  },
+  {
+   "nome": "ASTRO NEKKAR",
+   "faixa": "",
+   "previsao": "18/11/2026",
+   "carga": "BARRILHA",
+   "qtd": "10.000 t",
+   "operador": "PRONAVE",
+   "local": "ARMAZEM CDSS",
+   "situacao": "",
+   "marca": "novo",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9720304",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-12-02T11:50+00:00",
+    "mmsi": "538006205",
+    "nome_ais": "ASTRO NEKKAR",
+    "situacao": "velho",
+    "texto": "sem sinal há 5 h (última posição a 282 mn)",
+    "lat": -22.2136,
+    "lon": -40.5995,
+    "dist_mn": 282.1,
+    "visto_em": "2026-12-03T12:19:05+00:00",
+    "sog": 11.9,
+    "rumo": 51,
+    "calado": 8,
+    "imo": 9720304,
+    "status_ais": "navegando",
+    "destino": "BR ARB",
+    "destino_aqui": false,
+    "eta": "2026-12-05T15:00+00:00"
    }
   },
   {
@@ -145,10 +177,10 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.5 mn)",
-    "lat": -23.8602,
-    "lon": -45.4618,
+    "lat": -23.8603,
+    "lon": -45.4617,
     "dist_mn": 4.5,
-    "visto_em": "2026-12-03T17:21:49+00:00",
+    "visto_em": "2026-12-03T17:30:49+00:00",
     "sog": 0.3,
     "rumo": 235,
     "calado": 8.1,
@@ -230,12 +262,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.7 mn)",
-    "lat": -23.8433,
-    "lon": -45.4357,
+    "lat": -23.8434,
+    "lon": -45.4356,
     "dist_mn": 2.7,
-    "visto_em": "2026-12-03T17:19:35+00:00",
-    "sog": 0.4,
-    "rumo": 243,
+    "visto_em": "2026-12-03T17:31:36+00:00",
+    "sog": 0,
+    "rumo": 258,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -423,7 +455,7 @@
    }
   ]
  },
- "ais_navios": 13,
+ "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
