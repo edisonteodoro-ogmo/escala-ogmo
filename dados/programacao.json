@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T03:13:14-03:00",
+ "atualizado_em": "2026-12-03T03:20:19-03:00",
  "lido_em": "2026-12-03T03:13:14-03:00",
  "total": 16,
  "navios": [
@@ -18,9 +18,9 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.1 mn)",
     "lat": -23.8384,
-    "lon": -45.4253,
+    "lon": -45.4252,
     "dist_mn": 2.1,
-    "visto_em": "2026-12-03T05:59:31+00:00",
+    "visto_em": "2026-12-03T06:13:33+00:00",
     "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
@@ -50,7 +50,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-03T06:03:54+00:00",
+    "visto_em": "2026-12-03T06:09:52+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
@@ -178,12 +178,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.3 mn)",
-    "lat": -23.8491,
-    "lon": -45.4449,
+    "lat": -23.8492,
+    "lon": -45.4437,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-03T05:39:13+00:00",
-    "sog": 0.2,
-    "rumo": 167,
+    "visto_em": "2026-12-03T06:09:09+00:00",
+    "sog": 0.3,
+    "rumo": 208,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -250,7 +250,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 18 h (última posição a 50 mn)",
+    "texto": "sem sinal há 19 h (última posição a 50 mn)",
     "lat": -23.9882,
     "lon": -46.2922,
     "dist_mn": 50.1,
@@ -341,7 +341,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T05:00:07+00:00"
+    "visto_em": "2026-12-03T05:20:19+00:00"
    }
   },
   {
