@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T11:47:52-03:00",
+ "atualizado_em": "2026-12-03T11:53:02-03:00",
  "dias": [
   {
    "data": "2026-12-03",
@@ -39,7 +39,6 @@
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
-       "Arrumador",
        "Conferente",
        "Estivador"
       ],
