@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T03:39:37-03:00",
+ "atualizado_em": "2026-12-03T03:44:20-03:00",
  "lido_em": "2026-12-03T03:30:27-03:00",
  "total": 16,
  "navios": [
@@ -47,10 +47,10 @@
     "nome_ais": "PACIFICA",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8115,
-    "lon": -45.3972,
+    "lat": -23.8116,
+    "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-03T06:21:52+00:00",
+    "visto_em": "2026-12-03T06:39:52+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
