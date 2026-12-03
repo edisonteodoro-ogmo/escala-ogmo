@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T15:03:01-03:00",
+ "atualizado_em": "2026-12-03T15:31:24-03:00",
  "dias": [
   {
    "data": "2026-12-03",
@@ -61,7 +61,20 @@
       "obs": "FERNANDO RANCHO ALPHA 8.000 KG PEÇAS NO VEÍCULO 171 KG (VÁRIOS VOLUMES)"
      }
     ],
-    "3": [],
+    "3": [
+     {
+      "req": 61492,
+      "navio": "PACIFICA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
     "4": []
    },
    "desc": {
@@ -87,6 +100,19 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61491,
+      "navio": "PACIFICA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
      }
     ],
     "2": [],
