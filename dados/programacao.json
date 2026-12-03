@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T19:05:10-03:00",
+ "atualizado_em": "2026-12-03T19:07:46-03:00",
  "lido_em": "2026-12-03T18:59:38-03:00",
  "total": 17,
  "navios": [
@@ -116,7 +116,7 @@
     "mmsi": 538007973,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T21:36:27+00:00"
+    "visto_em": "2026-12-03T22:06:46+00:00"
    }
   },
   {
@@ -208,9 +208,9 @@
     "lat": -23.8491,
     "lon": -45.4434,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-03T21:51:10+00:00",
-    "sog": 0,
-    "rumo": 216,
+    "visto_em": "2026-12-03T22:00:13+00:00",
+    "sog": 0.2,
+    "rumo": 218,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -232,7 +232,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h (última posição a 283 mn)",
+    "texto": "sem sinal há 6 h (última posição a 283 mn)",
     "lat": -22.142,
     "lon": -40.6137,
     "dist_mn": 282.9,
