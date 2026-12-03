@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T04:24:01-03:00",
+ "atualizado_em": "2026-12-03T04:29:14-03:00",
  "lido_em": "2026-12-03T04:18:57-03:00",
  "total": 16,
  "navios": [
@@ -50,7 +50,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-03T07:09:55+00:00",
+    "visto_em": "2026-12-03T07:24:54+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
@@ -79,7 +79,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-02T22:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.1 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-01T10:51+00:00",
@@ -87,7 +87,7 @@
     "mmsi": 538007973,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T06:57:15+00:00"
+    "visto_em": "2026-12-03T07:27:20+00:00"
    }
   },
   {
@@ -404,15 +404,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "PACIFICA",
-    "horario": "03/12 21:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
