@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T11:08:23-03:00",
+ "atualizado_em": "2026-12-03T11:10:54-03:00",
  "lido_em": "2026-12-03T11:08:23-03:00",
  "total": 16,
  "navios": [
@@ -17,10 +17,10 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.1 mn)",
-    "lat": -23.8377,
-    "lon": -45.4246,
+    "lat": -23.8376,
+    "lon": -45.4247,
     "dist_mn": 2.1,
-    "visto_em": "2026-12-03T13:49:33+00:00",
+    "visto_em": "2026-12-03T14:05:30+00:00",
     "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
@@ -50,7 +50,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-03T13:57:55+00:00",
+    "visto_em": "2026-12-03T14:09:56+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
@@ -144,12 +144,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.5 mn)",
-    "lat": -23.8601,
-    "lon": -45.462,
+    "lat": -23.8597,
+    "lon": -45.4621,
     "dist_mn": 4.5,
-    "visto_em": "2026-12-03T13:36:49+00:00",
-    "sog": 0,
-    "rumo": 236,
+    "visto_em": "2026-12-03T14:09:49+00:00",
+    "sog": 0.2,
+    "rumo": 233,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -337,7 +337,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T04:40:20+00:00"
+    "visto_em": "2026-12-03T05:10:54+00:00"
    }
   },
   {
