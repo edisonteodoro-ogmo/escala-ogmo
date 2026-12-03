@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-03T15:33:39-03:00",
- "lido_em": "2026-12-03T15:29:03-03:00",
- "total": 17,
+ "atualizado_em": "2026-12-03T15:45:33-03:00",
+ "lido_em": "2026-12-03T15:45:10-03:00",
+ "total": 16,
  "navios": [
   {
    "nome": "PACIFIC ROSE",
@@ -28,38 +28,6 @@
     "destino": "BR  SSO",
     "destino_aqui": true,
     "eta": "2026-11-13T10:00+00:00"
-   }
-  },
-  {
-   "nome": "ASTRO NEKKAR",
-   "faixa": "",
-   "previsao": "18/11/2026",
-   "carga": "BARRILHA",
-   "qtd": "10.000 t",
-   "operador": "PRONAVE",
-   "local": "ARMAZEM CDSS",
-   "situacao": "",
-   "marca": "novo",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9720304",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-02T11:50+00:00",
-    "mmsi": "538006205",
-    "nome_ais": "ASTRO NEKKAR",
-    "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 282 mn)",
-    "lat": -22.2136,
-    "lon": -40.5995,
-    "dist_mn": 282.1,
-    "visto_em": "2026-12-03T12:19:05+00:00",
-    "sog": 11.9,
-    "rumo": 51,
-    "calado": 8,
-    "imo": 9720304,
-    "status_ais": "navegando",
-    "destino": "BR ARB",
-    "destino_aqui": false,
-    "eta": "2026-12-05T15:00+00:00"
    }
   },
   {
@@ -138,7 +106,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -146,7 +114,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T18:07:04+00:00"
+    "visto_em": "2026-12-03T18:42:33+00:00"
    }
   },
   {
@@ -454,7 +422,7 @@
    }
   ]
  },
- "ais_navios": 14,
+ "ais_navios": 13,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
