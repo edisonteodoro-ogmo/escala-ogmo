@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T15:12:04-03:00",
+ "atualizado_em": "2026-12-03T15:26:03-03:00",
  "lido_em": "2026-12-03T15:12:04-03:00",
  "total": 17,
  "navios": [
@@ -47,7 +47,7 @@
     "mmsi": "538006205",
     "nome_ais": "ASTRO NEKKAR",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h (última posição a 282 mn)",
+    "texto": "sem sinal há 6 h (última posição a 282 mn)",
     "lat": -22.2136,
     "lon": -40.5995,
     "dist_mn": 282.1,
@@ -291,7 +291,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 30 h (última posição a 50 mn)",
+    "texto": "sem sinal há 31 h (última posição a 50 mn)",
     "lat": -23.9882,
     "lon": -46.2922,
     "dist_mn": 50.1,
@@ -369,12 +369,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.8 nós · destino Palamos, Spain",
+    "texto": "navegando a 10.7 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 10.8,
+    "sog": 10.7,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -382,7 +382,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T17:54:04+00:00"
+    "visto_em": "2026-12-03T18:25:03+00:00"
    }
   },
   {
