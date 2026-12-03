@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T14:57:57-03:00",
+ "atualizado_em": "2026-12-03T15:02:40-03:00",
  "lido_em": "2026-12-03T14:55:04-03:00",
  "total": 17,
  "navios": [
@@ -17,12 +17,11 @@
     "nome_ais": "PACIFIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.1 mn)",
-    "lat": -23.838,
+    "lat": -23.8378,
     "lon": -45.4246,
     "dist_mn": 2.1,
-    "visto_em": "2026-12-03T17:41:30+00:00",
+    "visto_em": "2026-12-03T17:53:33+00:00",
     "sog": 0,
-    "rumo": 326,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -402,7 +401,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 65 h (última posição a 337 mn)",
+    "texto": "sem sinal há 66 h (última posição a 337 mn)",
     "lat": -20.8432,
     "lon": -40.2559,
     "dist_mn": 336.7,
@@ -429,12 +428,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.1 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.2 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.1,
+    "sog": 13.2,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -442,7 +441,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T17:30:30+00:00"
+    "visto_em": "2026-12-03T18:00:40+00:00"
    }
   }
  ],
