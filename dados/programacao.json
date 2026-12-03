@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T16:37:02-03:00",
+ "atualizado_em": "2026-12-03T16:46:21-03:00",
  "lido_em": "2026-12-03T16:34:39-03:00",
  "total": 17,
  "navios": [
@@ -329,7 +329,7 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h (última posição a 127 mn)",
+    "texto": "sem sinal há 20 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
