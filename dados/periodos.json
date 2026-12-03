@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T09:27:54-03:00",
+ "atualizado_em": "2026-12-03T09:33:11-03:00",
  "dias": [
   {
    "data": "2026-12-03",
@@ -46,6 +46,31 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 61485,
+      "navio": "SAO LUIZ",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P2",
+      "cargas": [
+       {
+        "carga": "EMBARQUE ALPHA",
+        "tons": 8000,
+        "qtd": 0
+       },
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 171,
+        "qtd": 0
+       }
+      ]
      }
     ],
     "3": [],
