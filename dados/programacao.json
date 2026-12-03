@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T12:36:52-03:00",
+ "atualizado_em": "2026-12-03T12:39:19-03:00",
  "lido_em": "2026-12-03T12:27:02-03:00",
  "total": 16,
  "navios": [
@@ -144,12 +144,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.5 mn)",
-    "lat": -23.8599,
+    "lat": -23.8598,
     "lon": -45.462,
     "dist_mn": 4.5,
-    "visto_em": "2026-12-03T14:57:49+00:00",
+    "visto_em": "2026-12-03T15:36:52+00:00",
     "sog": 0,
-    "rumo": 235,
+    "rumo": 240,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
