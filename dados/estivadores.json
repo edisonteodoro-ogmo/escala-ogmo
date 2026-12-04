@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T17:14:36-03:00",
+ "atualizado_em": "2026-12-04T17:44:30-03:00",
  "total": 64,
  "resumo": {
   "total": 64,
@@ -8,7 +8,7 @@
   "aposentado": 21,
   "maq": 10,
   "guin": 24,
-  "emp": 10,
+  "emp": 9,
   "pte": 19,
   "pego": 14,
   "livre": 41
@@ -219,7 +219,7 @@
    "status": "ativo",
    "maq": null,
    "guin": 11,
-   "emp": 5,
+   "emp": null,
    "pte": 11,
    "sit": "livre"
   },
