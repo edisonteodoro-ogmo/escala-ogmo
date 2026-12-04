@@ -1,89 +1,6 @@
 {
- "atualizado_em": "2026-12-03T23:43:18-03:00",
+ "atualizado_em": "2026-12-04T07:09:30-03:00",
  "dias": [
-  {
-   "data": "2026-12-03",
-   "periodos": {
-    "1": [
-     {
-      "req": 61466,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 61469,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     },
-     {
-      "req": 61485,
-      "navio": "SAO LUIZ",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P2",
-      "extra": "📍 sai 04/12 08:00"
-     }
-    ],
-    "3": [
-     {
-      "req": 61492,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61493,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-04",
    "periodos": {
@@ -99,7 +16,9 @@
        "Consertadores",
        "Estivador"
       ],
-      "rancho": false
+      "rancho": false,
+      "extra": "🛰️ sem sinal há 6 dias",
+      "onde": true
      },
      {
       "req": 61494,
@@ -113,6 +32,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
+      "extra": "📍 sai 05/12 01:00",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
@@ -136,6 +56,21 @@
       "onde": true
      }
     ],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-05",
+   "periodos": {
+    "1": [],
     "2": [],
     "3": [],
     "4": []
