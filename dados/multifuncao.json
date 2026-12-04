@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T06:58:56-03:00",
+ "atualizado_em": "2026-12-04T07:01:45-03:00",
  "atual": "04/12 7h",
  "anterior": "03/12 1h",
  "categorias": [
@@ -16,9 +16,9 @@
    "11h": 26
   },
   "Arrumador": {
-   "agora": 43,
+   "agora": 45,
    "6h": 2,
-   "11h": 17
+   "11h": 15
   },
   "Consertador": {
    "agora": 3,
@@ -590,7 +590,7 @@
    "num": 386,
    "nome": "JONAS MONTEIRO DO NASCIMENTO",
    "cat": "Arrumador",
-   "st": "11h"
+   "st": "agora"
   },
   {
    "num": 387,
@@ -720,7 +720,7 @@
    "num": 406,
    "nome": "HIAGO HENRIQUE SILVA PIMENTA",
    "cat": "Arrumador",
-   "st": "11h"
+   "st": "agora"
   },
   {
    "num": 407,
