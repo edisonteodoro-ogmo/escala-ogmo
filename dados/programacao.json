@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T14:43:40-03:00",
+ "atualizado_em": "2026-12-04T14:45:55-03:00",
  "lido_em": "2026-12-04T14:43:40-03:00",
  "total": 18,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-04T17:10:03+00:00",
+    "visto_em": "2026-12-04T17:40:01+00:00",
     "sog": 0.1,
     "rumo": 46,
     "calado": 6.4,
@@ -53,9 +53,9 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-04T17:06:52+00:00",
+    "visto_em": "2026-12-04T17:42:53+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 226,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -89,7 +89,7 @@
     "mmsi": 538007973,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T17:12:55+00:00"
+    "visto_em": "2026-12-04T17:42:55+00:00"
    }
   },
   {
@@ -137,9 +137,9 @@
     "lat": -23.8391,
     "lon": -45.4251,
     "dist_mn": 2.2,
-    "visto_em": "2026-12-04T17:31:22+00:00",
-    "sog": 0.2,
-    "rumo": 20,
+    "visto_em": "2026-12-04T17:35:21+00:00",
+    "sog": 0.1,
+    "rumo": 249,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -176,12 +176,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.6 mn)",
-    "lat": -23.8614,
+    "lat": -23.8616,
     "lon": -45.4637,
     "dist_mn": 4.6,
-    "visto_em": "2026-12-04T17:29:08+00:00",
-    "sog": 0.4,
-    "rumo": 299,
+    "visto_em": "2026-12-04T17:41:08+00:00",
+    "sog": 0.8,
+    "rumo": 308,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -267,12 +267,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8439,
+    "lat": -23.844,
     "lon": -45.4364,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-04T17:16:42+00:00",
+    "visto_em": "2026-12-04T17:43:50+00:00",
     "sog": 0.2,
-    "rumo": 313,
+    "rumo": 338,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -338,7 +338,7 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "velho",
-    "texto": "sem sinal há 41 h (última posição a 127 mn)",
+    "texto": "sem sinal há 42 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
@@ -375,12 +375,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.7 nós · destino Palamos, Spain",
+    "texto": "navegando a 11.8 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 11.7,
+    "sog": 11.8,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -388,7 +388,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T17:12:55+00:00"
+    "visto_em": "2026-12-04T17:44:55+00:00"
    }
   },
   {
@@ -416,7 +416,7 @@
     "mmsi": 538010087,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T17:13:55+00:00"
+    "visto_em": "2026-12-02T17:45:55+00:00"
    }
   },
   {
