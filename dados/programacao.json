@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T03:23:56-03:00",
+ "atualizado_em": "2026-12-04T03:28:50-03:00",
  "lido_em": "2026-12-04T03:21:17-03:00",
  "total": 17,
  "navios": [
@@ -47,12 +47,12 @@
     "nome_ais": "PACIFICA",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8116,
+    "lat": -23.8115,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-04T06:16:00+00:00",
+    "visto_em": "2026-12-04T06:28:00+00:00",
     "sog": 0,
-    "rumo": 40,
+    "rumo": 42,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "atracado",
@@ -115,7 +115,7 @@
     "mmsi": 538007973,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T05:54:49+00:00"
+    "visto_em": "2026-12-04T06:27:50+00:00"
    }
   },
   {
@@ -230,8 +230,8 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "caminho",
-    "texto": "navegando a 13.9 nós, a 135 mn · sem destino declarado",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 135 mn)",
     "lat": -23.4668,
     "lon": -42.9842,
     "dist_mn": 134.5,
@@ -288,7 +288,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 42 h (última posição a 50 mn)",
+    "texto": "sem sinal há 43 h (última posição a 50 mn)",
     "lat": -23.9882,
     "lon": -46.2922,
     "dist_mn": 50.1,
