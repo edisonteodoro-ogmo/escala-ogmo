@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T08:14:18-03:00",
+ "atualizado_em": "2026-12-04T08:19:50-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -56,7 +56,23 @@
       "onde": true
      }
     ],
-    "2": [],
+    "2": [
+     {
+      "req": 61498,
+      "navio": "ANEMOS",
+      "operador": "PRONAVE",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Consertadores",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ sem sinal há 6 dias",
+      "onde": true
+     }
+    ],
     "3": [],
     "4": []
    },
