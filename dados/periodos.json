@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T15:17:51-03:00",
+ "atualizado_em": "2026-12-04T15:36:04-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -114,6 +114,32 @@
       "rancho": false,
       "extra": "🛰️ sem sinal há 6 dias",
       "onde": true
+     },
+     {
+      "req": 61528,
+      "navio": "EAGLE CAMBE",
+      "operador": "AQUARIUS",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P1 05/12 02:30",
+      "cargas": [
+       {
+        "carga": "ENTREGA RANCHO",
+        "tons": 4825,
+        "qtd": 1
+       },
+       {
+        "carga": "ENTREGA MATERIAL",
+        "tons": 10,
+        "qtd": 1
+       }
+      ]
      }
     ],
     "2": [],
