@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T16:06:55-03:00",
+ "atualizado_em": "2026-12-04T16:29:05-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -153,9 +153,56 @@
         "qtd": 1
        }
       ]
+     },
+     {
+      "req": 61530,
+      "navio": "PACIFIC ROSE - CONSUMIVEIS",
+      "operador": "LOG LOGISTICA",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     },
+     {
+      "req": 61532,
+      "navio": "YOSOR-GADO",
+      "operador": "LOG LOGISTICA",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
      }
     ],
-    "2": [],
+    "2": [
+     {
+      "req": 61531,
+      "navio": "EAGLE CAMBE",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P1 05/12 02:30",
+      "cargas": [
+       {
+        "carga": "EMBARQUE ALPHA",
+        "tons": 5000,
+        "qtd": 0
+       }
+      ],
+      "obs": "5000 KG DE RANCHO DA ALPHA IGOR +55 12 99659-4401"
+     }
+    ],
     "3": [],
     "4": []
    },
