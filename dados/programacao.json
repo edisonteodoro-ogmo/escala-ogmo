@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T19:27:38-03:00",
+ "atualizado_em": "2026-12-04T19:30:08-03:00",
  "lido_em": "2026-12-04T19:25:20-03:00",
  "total": 18,
  "navios": [
@@ -31,7 +31,7 @@
     "status_ais": "atracado",
     "destino": "BRSSO",
     "destino_aqui": true,
-    "eta": "2026-11-22T00:00+00:00"
+    "eta": "2026-12-04T00:00+00:00"
    }
   },
   {
@@ -50,12 +50,12 @@
     "nome_ais": "ANEMOS",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8106,
+    "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-04T22:09:57+00:00",
+    "visto_em": "2026-12-04T22:27:56+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 226,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
