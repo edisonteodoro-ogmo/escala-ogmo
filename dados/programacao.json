@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T18:29:32-03:00",
+ "atualizado_em": "2026-12-04T18:31:59-03:00",
  "lido_em": "2026-12-04T18:18:54-03:00",
  "total": 18,
  "navios": [
@@ -109,7 +109,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.2,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -117,7 +117,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T20:52:25+00:00"
+    "visto_em": "2026-12-04T21:30:59+00:00"
    }
   },
   {
@@ -430,12 +430,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.0 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.2 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.0,
+    "sog": 13.2,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -443,7 +443,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T20:51:25+00:00"
+    "visto_em": "2026-12-04T21:28:59+00:00"
    }
   },
   {
