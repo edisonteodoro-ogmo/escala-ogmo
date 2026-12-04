@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T08:19:50-03:00",
+ "atualizado_em": "2026-12-04T09:13:54-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -70,6 +70,19 @@
       ],
       "rancho": false,
       "extra": "🛰️ sem sinal há 6 dias",
+      "onde": true
+     },
+     {
+      "req": 61499,
+      "navio": "PACIFICA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
     ],
