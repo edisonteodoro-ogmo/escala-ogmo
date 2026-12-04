@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T15:56:49-03:00",
+ "atualizado_em": "2026-12-04T16:06:55-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -32,6 +32,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
+      "extra": "📍 sai 05/12 02:00",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
@@ -86,7 +87,20 @@
      }
     ],
     "3": [],
-    "4": []
+    "4": [
+     {
+      "req": 61529,
+      "navio": "PACIFIC ROSE - CONSUMIVEIS",
+      "operador": "LOG LOGISTICA",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
@@ -126,7 +140,7 @@
       ],
       "rancho": true,
       "posicao": "aguardando",
-      "extra": "📍 previsto 04/12 17:00",
+      "extra": "📍 entra P1 05/12 02:30",
       "cargas": [
        {
         "carga": "ENTREGA RANCHO",
