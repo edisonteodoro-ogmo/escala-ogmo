@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T15:36:04-03:00",
+ "atualizado_em": "2026-12-04T15:56:49-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -32,7 +32,6 @@
       ],
       "rancho": true,
       "posicao": "P1",
-      "extra": "📍 sai 05/12 02:00",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
@@ -127,7 +126,7 @@
       ],
       "rancho": true,
       "posicao": "aguardando",
-      "extra": "📍 entra P1 05/12 02:30",
+      "extra": "📍 previsto 04/12 17:00",
       "cargas": [
        {
         "carga": "ENTREGA RANCHO",
