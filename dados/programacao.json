@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-04T13:46:32-03:00",
- "lido_em": "2026-12-04T13:37:04-03:00",
+ "atualizado_em": "2026-12-04T13:53:59-03:00",
+ "lido_em": "2026-12-04T13:53:58-03:00",
  "total": 18,
  "navios": [
   {
@@ -153,7 +153,7 @@
    "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "13/12/2026",
    "carga": "BARRILHA",
-   "qtd": "26.000 t",
+   "qtd": "25.000 t",
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
