@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T22:46:06-03:00",
+ "atualizado_em": "2026-12-03T22:53:48-03:00",
  "lido_em": "2026-12-03T22:46:06-03:00",
  "total": 17,
  "navios": [
@@ -20,8 +20,8 @@
     "lat": -23.8372,
     "lon": -45.425,
     "dist_mn": 2.1,
-    "visto_em": "2026-12-04T01:35:31+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-04T01:53:30+00:00",
+    "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
     "status_ais": "fundeado",
@@ -50,7 +50,7 @@
     "lat": -23.8116,
     "lon": -45.3973,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-04T01:25:01+00:00",
+    "visto_em": "2026-12-04T01:51:58+00:00",
     "sog": 0,
     "rumo": 46,
     "calado": 6.4,
@@ -329,7 +329,7 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "velho",
-    "texto": "sem sinal há 25 h (última posição a 127 mn)",
+    "texto": "sem sinal há 26 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
@@ -435,7 +435,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T18:21:41+00:00"
+    "visto_em": "2026-12-03T18:53:48+00:00"
    }
   }
  ],
