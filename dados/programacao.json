@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T01:46:30-03:00",
+ "atualizado_em": "2026-12-04T01:48:52-03:00",
  "lido_em": "2026-12-04T01:46:30-03:00",
  "total": 17,
  "navios": [
@@ -366,12 +366,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.7 nós · destino Palamos, Spain",
+    "texto": "navegando a 10.8 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 10.7,
+    "sog": 10.8,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -379,7 +379,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T04:17:46+00:00"
+    "visto_em": "2026-12-04T04:47:52+00:00"
    }
   },
   {
@@ -394,7 +394,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 39 h",
+    "texto": "sem sinal há 40 h",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
@@ -407,7 +407,7 @@
     "mmsi": 538010087,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-02T13:17:46+00:00"
+    "visto_em": "2026-12-02T12:48:52+00:00"
    }
   },
   {
