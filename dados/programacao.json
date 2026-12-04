@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T13:41:38-03:00",
+ "atualizado_em": "2026-12-04T13:46:32-03:00",
  "lido_em": "2026-12-04T13:37:04-03:00",
  "total": 18,
  "navios": [
@@ -117,7 +117,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-04T16:13:06+00:00"
+    "visto_em": "2026-12-04T16:45:32+00:00"
    }
   },
   {
@@ -239,9 +239,9 @@
     "lat": -23.6574,
     "lon": -45.2873,
     "dist_mn": 11.1,
-    "visto_em": "2026-12-04T16:22:34+00:00",
-    "sog": 0.1,
-    "rumo": 87,
+    "visto_em": "2026-12-04T16:40:29+00:00",
+    "sog": 0,
+    "rumo": 83,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -336,7 +336,7 @@
     "mmsi": "538007659",
     "nome_ais": "DISCOVERER",
     "situacao": "velho",
-    "texto": "sem sinal há 40 h (última posição a 127 mn)",
+    "texto": "sem sinal há 41 h (última posição a 127 mn)",
     "lat": -23.3244,
     "lon": -43.1516,
     "dist_mn": 127.2,
@@ -442,7 +442,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-03T18:15:06+00:00"
+    "visto_em": "2026-12-03T18:46:32+00:00"
    }
   },
   {
@@ -460,13 +460,13 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "caminho",
-    "texto": "navegando a 9.6 nós, a 11 mn · destino São Sebastião",
-    "lat": -23.8034,
-    "lon": -45.1977,
-    "dist_mn": 11.2,
-    "visto_em": "2026-12-04T15:52:13+00:00",
-    "sog": 9.6,
-    "rumo": 345,
+    "texto": "navegando a 4.6 nós, a 8 mn · destino São Sebastião",
+    "lat": -23.7181,
+    "lon": -45.2907,
+    "dist_mn": 8.2,
+    "visto_em": "2026-12-04T16:43:12+00:00",
+    "sog": 4.6,
+    "rumo": 306,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "navegando",
