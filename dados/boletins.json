@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-04_19-01_161025_912331.png",
+  "titulo": "BOLETIM 02 PACIFICA 19/01 · RETIFICAÇÃO",
+  "data": "04/12/2026",
+  "periodo": "19/01",
+  "chave": "<65f753f2-1404-4147-8b1e-46da626f4176@uol.com.br>_87PACIFICABOLETIM2pdf",
+  "grupo": "PACIFICA|02",
+  "retificacao": true,
+  "recebido_em": "2026-12-04T16:08:39-03:00",
+  "enviado_em": "2026-12-04T16:10:25-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-04_07-13_145533_200539.png",
   "titulo": "BOLETIM 01 ANEMOS 07/13",
   "data": "04/12/2026",
@@ -53,17 +64,6 @@
   "retificacao": false,
   "recebido_em": "2026-12-03T13:45:01-03:00",
   "enviado_em": "2026-12-03T13:55:17-03:00"
- },
- {
-  "arquivo": "boletins/2026-12-03_19-01_032517_614500.png",
-  "titulo": "BOLETIM 02 PACIFICA 19/01 · RETIFICAÇÃO",
-  "data": "03/12/2026",
-  "periodo": "19/01",
-  "chave": "<0d1aa831-1568-47a9-9407-afc236a492da@uol.com.br>_87PACIFICABOLETIM02pdf",
-  "grupo": "PACIFICA|02",
-  "retificacao": true,
-  "recebido_em": "2026-12-03T03:20:53-03:00",
-  "enviado_em": "2026-12-03T03:25:17-03:00"
  },
  {
   "arquivo": "boletins/2026-12-02_13-19_185527_247677.png",
