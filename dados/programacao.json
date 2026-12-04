@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-04T08:19:35-03:00",
- "lido_em": "2026-12-04T08:09:11-03:00",
+ "atualizado_em": "2026-12-04T08:25:11-03:00",
+ "lido_em": "2026-12-04T08:24:49-03:00",
  "total": 17,
  "navios": [
   {
@@ -63,13 +63,13 @@
   },
   {
    "nome": "ANEMOS",
-   "faixa": "NAVIOS ATRACADO",
+   "faixa": "NAVIOS OPERANDO",
    "previsao": "03/12/2026",
    "carga": "CAFE",
    "qtd": "600 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
-   "situacao": "ATRACADO",
+   "situacao": "OPERANDO",
    "marca": "novo",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=7901265",
