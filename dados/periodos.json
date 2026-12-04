@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T17:44:52-03:00",
+ "atualizado_em": "2026-12-04T18:04:04-03:00",
  "dias": [
   {
    "data": "2026-12-04",
@@ -32,15 +32,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
-      "extra": "📍 sai 05/12 02:30",
-      "cargas": [
-       {
-        "carga": "EMBARQUE DTA'S",
-        "tons": 1626,
-        "qtd": 0
-       }
-      ],
-      "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 1626 KG"
+      "extra": "📍 sai 05/12 02:30"
      },
      {
       "req": 61491,
@@ -127,32 +119,6 @@
       "rancho": false,
       "extra": "🛰️ sem sinal há 6 dias",
       "onde": true
-     },
-     {
-      "req": 61528,
-      "navio": "EAGLE CAMBE",
-      "operador": "AQUARIUS",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "fundeado",
-      "extra": "📍 entra P1 05/12 04:00",
-      "cargas": [
-       {
-        "carga": "ENTREGA RANCHO",
-        "tons": 4825,
-        "qtd": 1
-       },
-       {
-        "carga": "ENTREGA MATERIAL",
-        "tons": 10,
-        "qtd": 1
-       }
-      ]
      },
      {
       "req": 61532,
