@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T00:20:33-03:00",
+ "atualizado_em": "2026-12-05T00:25:17-03:00",
  "lido_em": "2026-12-05T00:20:33-03:00",
  "total": 18,
  "navios": [
@@ -110,7 +110,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -118,7 +118,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T02:52:06+00:00"
+    "visto_em": "2026-12-05T03:22:17+00:00"
    }
   },
   {
@@ -431,17 +431,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 13.3 nós · sem destino declarado · último porto Vila do Conde, Brazil",
+    "texto": "navegando a 13.1 nós · sem destino declarado · último porto Vila do Conde, Brazil",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "sog": 13.3,
+    "sog": 13.1,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "navegando",
-    "visto_em": "2026-12-05T02:52:06+00:00"
+    "visto_em": "2026-12-05T03:24:17+00:00"
    }
   },
   {
