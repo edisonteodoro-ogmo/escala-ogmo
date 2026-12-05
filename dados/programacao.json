@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-05T16:33:16-03:00",
- "lido_em": "2026-12-05T16:28:47-03:00",
+ "atualizado_em": "2026-12-05T16:44:42-03:00",
+ "lido_em": "2026-12-05T16:44:42-03:00",
  "total": 17,
  "navios": [
   {
@@ -45,10 +45,10 @@
     "nome_ais": "ANEMOS",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8105,
+    "lat": -23.8106,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-05T19:28:04+00:00",
+    "visto_em": "2026-12-05T19:43:02+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 4.6,
@@ -203,11 +203,11 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 11.1 mn)",
-    "lat": -23.6575,
+    "lat": -23.6574,
     "lon": -45.2874,
     "dist_mn": 11.1,
-    "visto_em": "2026-12-05T19:29:16+00:00",
-    "sog": 0.4,
+    "visto_em": "2026-12-05T19:38:16+00:00",
+    "sog": 0.1,
     "rumo": 95,
     "calado": 7.7,
     "imo": 9186390,
@@ -372,7 +372,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.4 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-05T09:09+00:00",
@@ -380,7 +380,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T19:11:08+00:00"
+    "visto_em": "2026-12-05T19:38:42+00:00"
    }
   },
   {
