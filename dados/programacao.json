@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T14:07:01-03:00",
+ "atualizado_em": "2026-12-05T14:10:04-03:00",
  "lido_em": "2026-12-05T14:04:37-03:00",
  "total": 17,
  "navios": [
@@ -259,13 +259,13 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "situacao": "movimento",
+    "texto": "navegando a 11.8 nós · destino Montevideo, Uruguay",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo, Uruguay",
     "eta": "2026-12-05T20:00+00:00",
-    "sog": 10.9,
+    "sog": 11.8,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T12:19:59+00:00"
+    "visto_em": "2026-12-05T17:10:04+00:00"
    }
   },
   {
@@ -395,12 +395,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.2 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.5 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.2,
+    "sog": 13.5,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -408,7 +408,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T16:18:59+00:00"
+    "visto_em": "2026-12-05T16:46:04+00:00"
    }
   },
   {
