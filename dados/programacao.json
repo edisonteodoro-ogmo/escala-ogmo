@@ -1,38 +1,33 @@
 {
- "atualizado_em": "2026-12-05T07:12:33-03:00",
- "lido_em": "2026-12-05T07:04:22-03:00",
- "total": 18,
+ "atualizado_em": "2026-12-05T07:20:55-03:00",
+ "lido_em": "2026-12-05T07:20:54-03:00",
+ "total": 17,
  "navios": [
   {
-   "nome": "PACIFICA",
+   "nome": "PACIFIC ROSE",
    "faixa": "NAVIOS OPERANDO",
-   "previsao": "21/11/2026",
-   "carga": "CARGA PROJETO",
-   "qtd": "900 t",
+   "previsao": "14/11/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "10.000 UN",
    "operador": "LOG LOGÍSTICA",
-   "local": "ARMAZEM CDSS",
+   "local": "DIRETO",
    "situacao": "OPERANDO",
-   "fundeado": true,
    "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9431460",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-04T23:28+00:00",
-    "mmsi": "565227000",
-    "nome_ais": "PACIFICA",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.7 mn)",
-    "lat": -23.8847,
-    "lon": -45.5363,
-    "dist_mn": 8.7,
-    "visto_em": "2026-12-05T09:31:30+00:00",
-    "sog": 0.4,
-    "rumo": 324,
-    "calado": 6.4,
-    "imo": 9431460,
-    "status_ais": "fundeado",
-    "destino": "BRSSO",
+    "mmsi": "341273002",
+    "nome_ais": "PACIFIC ROSE",
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8118,
+    "lon": -45.3976,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-05T10:09:33+00:00",
+    "sog": 0,
+    "calado": 7.7,
+    "imo": 9045936,
+    "status_ais": "atracado",
+    "destino": "BR  SSO",
     "destino_aqui": true,
-    "eta": "2026-12-04T00:00+00:00"
+    "eta": "2026-11-13T10:00+00:00"
    }
   },
   {
@@ -44,7 +39,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "OPERANDO",
-   "marca": "novo",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=7901265",
     "mmsi": "228439900",
@@ -119,33 +113,6 @@
     "status_ais": "fundeado",
     "destino_aqui": false,
     "visto_em": "2026-12-05T10:09:33+00:00"
-   }
-  },
-  {
-   "nome": "PACIFIC ROSE",
-   "faixa": "NAVIOS PROGRAMADOS B",
-   "previsao": "14/11/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "10.000 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "mmsi": "341273002",
-    "nome_ais": "PACIFIC ROSE",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
-    "lat": -23.8118,
-    "lon": -45.3976,
-    "dist_mn": 0.2,
-    "visto_em": "2026-12-05T10:09:33+00:00",
-    "sog": 0,
-    "calado": 7.7,
-    "imo": 9045936,
-    "status_ais": "atracado",
-    "destino": "BR  SSO",
-    "destino_aqui": true,
-    "eta": "2026-11-13T10:00+00:00"
    }
   },
   {
@@ -475,7 +442,7 @@
    }
   }
  ],
- "ais_navios": 15,
+ "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
