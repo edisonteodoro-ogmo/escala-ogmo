@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T10:28:17-03:00",
+ "atualizado_em": "2026-12-05T11:17:25-03:00",
  "dias": [
   {
    "data": "2026-12-05",
@@ -73,6 +73,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
+      "extra": "📍 sai 06/12 14:00",
       "cargas": [
        {
         "carga": "EMBARQUE ALPHA",
