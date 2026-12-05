@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T08:34:39-03:00",
+ "atualizado_em": "2026-12-05T08:39:35-03:00",
  "lido_em": "2026-12-05T08:26:40-03:00",
  "total": 17,
  "navios": [
@@ -398,17 +398,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 12.2 nós · sem destino declarado · último porto Vila do Conde, Brazil",
+    "texto": "navegando a 12.3 nós · sem destino declarado · último porto Vila do Conde, Brazil",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "sog": 12.2,
+    "sog": 12.3,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "navegando",
-    "visto_em": "2026-12-05T10:26:21+00:00"
+    "visto_em": "2026-12-05T11:21:35+00:00"
    }
   },
   {
