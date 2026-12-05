@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-05T20:28:52-03:00",
- "lido_em": "2026-12-05T20:14:06-03:00",
+ "atualizado_em": "2026-12-05T20:31:45-03:00",
+ "lido_em": "2026-12-05T20:31:45-03:00",
  "total": 17,
  "navios": [
   {
@@ -112,7 +112,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T22:58:03+00:00"
+    "visto_em": "2026-12-05T23:30:45+00:00"
    }
   },
   {
@@ -143,12 +143,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.863,
-    "lon": -45.4644,
+    "lat": -23.8627,
+    "lon": -45.4648,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-05T23:12:13+00:00",
-    "sog": 1.3,
-    "rumo": 63,
+    "visto_em": "2026-12-05T23:30:13+00:00",
+    "sog": 0,
+    "rumo": 44,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -233,13 +233,13 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 3.0 mn)",
-    "lat": -23.8457,
-    "lon": -45.4385,
-    "dist_mn": 3.0,
-    "visto_em": "2026-12-05T23:07:46+00:00",
-    "sog": 0.4,
-    "rumo": 60,
+    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "lat": -23.8455,
+    "lon": -45.4386,
+    "dist_mn": 2.9,
+    "visto_em": "2026-12-05T23:25:47+00:00",
+    "sog": 0.1,
+    "rumo": 53,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
