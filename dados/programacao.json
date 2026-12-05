@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T01:14:24-03:00",
+ "atualizado_em": "2026-12-05T01:19:13-03:00",
  "lido_em": "2026-12-05T01:11:59-03:00",
  "total": 18,
  "navios": [
@@ -82,7 +82,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 0.2,
+    "sog": 6.6,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-03T16:37+00:00",
@@ -90,7 +90,7 @@
     "mmsi": 538007973,
     "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-05T03:46:11+00:00"
+    "visto_em": "2026-12-05T04:18:13+00:00"
    }
   },
   {
@@ -388,7 +388,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T03:46:11+00:00"
+    "visto_em": "2026-12-05T04:18:13+00:00"
    }
   },
   {
