@@ -1,14 +1,14 @@
 [
  {
-  "arquivo": "boletins/2026-12-05_07-13_144005_594768.png",
-  "titulo": "BOLETIM 02 PACIFIC ROSE 07/13",
+  "arquivo": "boletins/2026-12-05_07-13_145503_486561.png",
+  "titulo": "BOLETIM 02 PACIFIC ROSE 07/13 · RETIFICAÇÃO",
   "data": "05/12/2026",
   "periodo": "07/13",
-  "chave": "<669e4a36-63ce-4a5c-8662-57d6d8030efa@uol.com.br>_89PACIFICROSEBOLETIM02pdf",
+  "chave": "<2224be8a-83f8-4265-be56-a535dd324818@uol.com.br>_89PACIFICROSEBOLETIM02pdf",
   "grupo": "PACIFIC ROSE|02",
-  "retificacao": false,
-  "recebido_em": "2026-12-05T14:30:18-03:00",
-  "enviado_em": "2026-12-05T14:40:05-03:00"
+  "retificacao": true,
+  "recebido_em": "2026-12-05T14:43:01-03:00",
+  "enviado_em": "2026-12-05T14:55:03-03:00"
  },
  {
   "arquivo": "boletins/2026-12-05_07-13_131005_364299.png",
