@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T12:59:32-03:00",
+ "atualizado_em": "2026-12-05T13:02:27-03:00",
  "atual": "05/12 13h",
  "anterior": "05/12 7h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 13,
+   "agora": 14,
    "6h": 25,
-   "11h": 26
+   "11h": 25
   },
   "Arrumador": {
    "agora": 14,
@@ -765,7 +765,7 @@
    "num": 413,
    "nome": "VAGNER DE OLIVEIRA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 47
   },
   {
