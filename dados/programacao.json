@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T17:21:10-03:00",
+ "atualizado_em": "2026-12-05T17:24:07-03:00",
  "lido_em": "2026-12-05T17:15:52-03:00",
  "total": 17,
  "navios": [
@@ -442,15 +442,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "PACIFIC ROSE",
-    "horario": "06/12 21:00"
-   }
-  ]
- },
  "ais_navios": 14,
  "porto": {
   "lat": -23.8105,
