@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T18:55:09-03:00",
+ "atualizado_em": "2026-12-05T18:57:55-03:00",
  "lido_em": "2026-12-05T18:55:09-03:00",
  "total": 17,
  "navios": [
@@ -20,7 +20,7 @@
     "lat": -23.8119,
     "lon": -45.3976,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-05T21:39:33+00:00",
+    "visto_em": "2026-12-05T21:51:33+00:00",
     "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
@@ -45,10 +45,10 @@
     "nome_ais": "ANEMOS",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8105,
+    "lat": -23.8106,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-05T21:46:02+00:00",
+    "visto_em": "2026-12-05T21:52:02+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 4.6,
@@ -104,7 +104,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -112,7 +112,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T21:24:52+00:00"
+    "visto_em": "2026-12-05T21:54:55+00:00"
    }
   },
   {
@@ -427,12 +427,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7154,
+    "lat": -23.7155,
     "lon": -45.2961,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-05T21:45:23+00:00",
-    "sog": 0.2,
-    "rumo": 103,
+    "visto_em": "2026-12-05T21:51:24+00:00",
+    "sog": 0.1,
+    "rumo": 98,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
