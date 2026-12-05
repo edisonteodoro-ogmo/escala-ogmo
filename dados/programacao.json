@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-05T18:52:16-03:00",
- "lido_em": "2026-12-05T18:37:38-03:00",
+ "atualizado_em": "2026-12-05T18:55:09-03:00",
+ "lido_em": "2026-12-05T18:55:09-03:00",
  "total": 17,
  "navios": [
   {
@@ -71,12 +71,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 10.9 nós",
+    "texto": "a caminho de São Sebastião a 11.2 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 10.9,
+    "sog": 11.2,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -84,7 +84,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-05T21:23:11+00:00"
+    "visto_em": "2026-12-05T21:54:09+00:00"
    }
   },
   {
