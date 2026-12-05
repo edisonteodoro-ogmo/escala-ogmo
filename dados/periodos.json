@@ -1,106 +1,6 @@
 {
- "atualizado_em": "2026-12-04T23:48:54-03:00",
+ "atualizado_em": "2026-12-05T07:07:23-03:00",
  "dias": [
-  {
-   "data": "2026-12-04",
-   "periodos": {
-    "1": [
-     {
-      "req": 61489,
-      "navio": "ANEMOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Consertadores",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ sem sinal há 7 dias",
-      "onde": true
-     },
-     {
-      "req": 61494,
-      "navio": "BRASIL 2014 DP",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 05/12 02:30"
-     },
-     {
-      "req": 61491,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 61498,
-      "navio": "ANEMOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Consertadores",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ sem sinal há 7 dias",
-      "onde": true
-     },
-     {
-      "req": 61499,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "3": [],
-    "4": [
-     {
-      "req": 61529,
-      "navio": "PACIFIC ROSE - CONSUMIVEIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-05",
    "periodos": {
@@ -133,10 +33,10 @@
       "rancho": false
      },
      {
-      "req": 61536,
+      "req": 61530,
       "navio": "PACIFIC ROSE - CONSUMIVEIS",
       "operador": "LOG LOGISTICA",
-      "ternos": 1,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -146,6 +46,21 @@
      }
     ],
     "2": [
+     {
+      "req": 61554,
+      "navio": "ANEMOS",
+      "operador": "PRONAVE",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Consertadores",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ sem sinal há 7 dias",
+      "onde": true
+     },
      {
       "req": 61531,
       "navio": "EAGLE CAMBE",
@@ -157,8 +72,7 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "fundeado",
-      "extra": "📍 entra P1 05/12 04:00",
+      "posicao": "P1",
       "cargas": [
        {
         "carga": "EMBARQUE ALPHA",
@@ -181,6 +95,21 @@
       "rancho": false
      }
     ],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "periodos": {
+    "1": [],
+    "2": [],
     "3": [],
     "4": []
    },
