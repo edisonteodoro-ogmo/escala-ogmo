@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T20:21:29-03:00",
+ "atualizado_em": "2026-12-05T20:23:56-03:00",
  "lido_em": "2026-12-05T20:14:06-03:00",
  "total": 17,
  "navios": [
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T22:51:42+00:00"
+    "visto_em": "2026-12-05T23:21:56+00:00"
    }
   },
   {
@@ -395,7 +395,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "texto": "sem sinal há 7 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -408,7 +408,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T16:53:42+00:00"
+    "visto_em": "2026-12-05T16:23:56+00:00"
    }
   },
   {
