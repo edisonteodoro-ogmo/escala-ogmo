@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T13:02:27-03:00",
+ "atualizado_em": "2026-12-05T13:05:22-03:00",
  "atual": "05/12 13h",
  "anterior": "05/12 7h",
  "categorias": [
@@ -700,7 +700,7 @@
    "num": 403,
    "nome": "JOSE AUGUSTO DA SILVA JUNIOR",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 42
   },
   {
@@ -765,7 +765,7 @@
    "num": 413,
    "nome": "VAGNER DE OLIVEIRA",
    "cat": "Estivador",
-   "st": "agora",
+   "st": "11h",
    "est": 47
   },
   {
