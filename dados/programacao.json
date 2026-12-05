@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T03:11:10-03:00",
+ "atualizado_em": "2026-12-05T03:22:40-03:00",
  "lido_em": "2026-12-05T03:08:40-03:00",
  "total": 18,
  "navios": [
@@ -21,12 +21,12 @@
     "nome_ais": "PACIFICA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.7 mn)",
-    "lat": -23.8851,
+    "lat": -23.8852,
     "lon": -45.5358,
     "dist_mn": 8.7,
-    "visto_em": "2026-12-05T06:10:26+00:00",
+    "visto_em": "2026-12-05T06:16:28+00:00",
     "sog": 0.8,
-    "rumo": 309,
+    "rumo": 319,
     "calado": 6.4,
     "imo": 9431460,
     "status_ais": "fundeado",
@@ -77,12 +77,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 12.4 nós",
+    "texto": "a caminho de São Sebastião a 9.1 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 12.4,
+    "sog": 9.1,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -90,7 +90,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-05T05:51:23+00:00"
+    "visto_em": "2026-12-05T06:22:40+00:00"
    }
   },
   {
@@ -138,7 +138,7 @@
     "lat": -23.8118,
     "lon": -45.3976,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-05T05:57:33+00:00",
+    "visto_em": "2026-12-05T06:21:34+00:00",
     "sog": 0,
     "calado": 7.7,
     "imo": 9045936,
@@ -176,12 +176,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.8628,
-    "lon": -45.464,
+    "lat": -23.8626,
+    "lon": -45.4644,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-05T06:11:09+00:00",
+    "visto_em": "2026-12-05T06:17:09+00:00",
     "sog": 1,
-    "rumo": 50,
+    "rumo": 16,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -297,7 +297,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 66 h (última posição a 50 mn)",
+    "texto": "sem sinal há 67 h (última posição a 50 mn)",
     "lat": -23.9882,
     "lon": -46.2922,
     "dist_mn": 50.1,
@@ -375,12 +375,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.1 nós · destino Palamos, Spain",
+    "texto": "navegando a 11.0 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 11.1,
+    "sog": 11.0,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -388,7 +388,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T05:51:23+00:00"
+    "visto_em": "2026-12-05T06:21:40+00:00"
    }
   },
   {
