@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T08:22:09-03:00",
+ "atualizado_em": "2026-12-05T08:26:48-03:00",
  "dias": [
   {
    "data": "2026-12-05",
@@ -95,8 +95,34 @@
       "rancho": false
      }
     ],
-    "3": [],
-    "4": []
+    "3": [
+     {
+      "req": 61555,
+      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "4": [
+     {
+      "req": 61556,
+      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
@@ -108,9 +134,48 @@
   {
    "data": "2026-12-06",
    "periodos": {
-    "1": [],
-    "2": [],
-    "3": [],
+    "1": [
+     {
+      "req": 61557,
+      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "2": [
+     {
+      "req": 61558,
+      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "3": [
+     {
+      "req": 61559,
+      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
     "4": []
    },
    "desc": {
