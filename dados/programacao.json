@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T00:06:14-03:00",
+ "atualizado_em": "2026-12-05T00:15:29-03:00",
  "lido_em": "2026-12-05T00:03:37-03:00",
  "total": 18,
  "navios": [
@@ -77,11 +77,11 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em Petrobras 75, Brazil · destino San Lorenzo, Argentina",
+    "texto": "atracado em Petrobras 75, Brazil · destino Sao Sebastiao, Brazil",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "destino": "San Lorenzo, Argentina",
-    "eta": "2026-12-08T12:00+00:00",
+    "destino": "Sao Sebastiao, Brazil",
+    "eta": "2026-12-09T12:00+00:00",
     "sog": 0.0,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
@@ -89,8 +89,8 @@
     "imo": 9474254,
     "mmsi": 538007973,
     "status_ais": "atracado",
-    "destino_aqui": false,
-    "visto_em": "2026-12-05T02:42:24+00:00"
+    "destino_aqui": true,
+    "visto_em": "2026-12-05T03:12:29+00:00"
    }
   },
   {
@@ -375,12 +375,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.9 nós · destino Palamos, Spain",
+    "texto": "navegando a 11.0 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 10.9,
+    "sog": 11.0,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -388,7 +388,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T02:45:24+00:00"
+    "visto_em": "2026-12-05T03:15:29+00:00"
    }
   },
   {
