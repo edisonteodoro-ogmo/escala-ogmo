@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T06:59:29-03:00",
+ "atualizado_em": "2026-12-05T07:09:51-03:00",
  "atual": "05/12 7h",
  "anterior": "04/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 24,
+   "agora": 25,
    "6h": 5,
-   "11h": 35
+   "11h": 34
   },
   "Arrumador": {
    "agora": 34,
@@ -60,7 +60,7 @@
    "num": 303,
    "nome": "ARI OSVALDO DOS SANTOS",
    "cat": "Estivador",
-   "st": "agora",
+   "st": "11h",
    "est": 1
   },
   {
@@ -184,7 +184,7 @@
    "num": 323,
    "nome": "REINALDO PRATES ALVES PEREIRA",
    "cat": "Estivador",
-   "st": "agora",
+   "st": "11h",
    "est": 5
   },
   {
@@ -266,7 +266,7 @@
    "num": 336,
    "nome": "EDSON LUIZ PINHEIRO BRAGA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 9
   },
   {
@@ -337,7 +337,7 @@
    "num": 347,
    "nome": "JOAO BATISTA DE OLIVEIRA FILHO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 14
   },
   {
@@ -415,7 +415,7 @@
    "num": 359,
    "nome": "JOSE MARIA DA SILVA",
    "cat": "Estivador",
-   "st": "agora",
+   "st": "11h",
    "est": 20
   },
   {
@@ -440,7 +440,7 @@
    "num": 363,
    "nome": "ROGERIO MISSENO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 21
   },
   {
@@ -583,7 +583,7 @@
    "num": 385,
    "nome": "JOSE CIRILO DO PRADO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 33
   },
   {
