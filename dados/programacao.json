@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T15:21:46-03:00",
+ "atualizado_em": "2026-12-06T15:24:22-03:00",
  "lido_em": "2026-12-06T15:21:46-03:00",
  "total": 17,
  "navios": [
@@ -299,7 +299,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 12 h",
+    "texto": "sem sinal há 13 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
@@ -312,7 +312,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:53:16+00:00"
+    "visto_em": "2026-12-06T05:24:22+00:00"
    }
   },
   {
@@ -393,12 +393,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.5 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.4 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.5,
+    "sog": 13.4,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -406,7 +406,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T17:52:16+00:00"
+    "visto_em": "2026-12-06T18:24:22+00:00"
    }
   },
   {
