@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-06T09:04:14-03:00",
- "lido_em": "2026-12-06T08:54:29-03:00",
+ "atualizado_em": "2026-12-06T09:09:51-03:00",
+ "lido_em": "2026-12-06T09:09:51-03:00",
  "total": 17,
  "navios": [
   {
@@ -71,12 +71,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 10.9 nós",
+    "texto": "a caminho de São Sebastião a 8.4 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 10.9,
+    "sog": 8.4,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -84,7 +84,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T11:36:48+00:00"
+    "visto_em": "2026-12-06T12:08:51+00:00"
    }
   },
   {
@@ -143,12 +143,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.863,
-    "lon": -45.4645,
+    "lat": -23.8631,
+    "lon": -45.4642,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-06T11:55:46+00:00",
-    "sog": 0.2,
-    "rumo": 38,
+    "visto_em": "2026-12-06T12:07:46+00:00",
+    "sog": 0.3,
+    "rumo": 48,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -203,11 +203,11 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 11.1 mn)",
-    "lat": -23.6573,
+    "lat": -23.6572,
     "lon": -45.2874,
     "dist_mn": 11.1,
-    "visto_em": "2026-12-06T11:44:44+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-06T11:59:44+00:00",
+    "sog": 0,
     "rumo": 98,
     "calado": 7.7,
     "imo": 9186390,
@@ -237,9 +237,9 @@
     "lat": -23.8458,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-06T11:34:55+00:00",
-    "sog": 0.1,
-    "rumo": 58,
+    "visto_em": "2026-12-06T12:08:10+00:00",
+    "sog": 0,
+    "rumo": 49,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T11:37:48+00:00"
+    "visto_em": "2026-12-06T12:07:51+00:00"
    }
   },
   {
