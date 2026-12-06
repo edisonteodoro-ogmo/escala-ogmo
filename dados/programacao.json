@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T00:08:53-03:00",
+ "atualizado_em": "2026-12-06T00:11:19-03:00",
  "lido_em": "2026-12-06T00:04:30-03:00",
  "total": 17,
  "navios": [
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T02:38:17+00:00"
+    "visto_em": "2026-12-06T03:08:25+00:00"
    }
   },
   {
@@ -369,7 +369,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.4 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-05T09:09+00:00",
@@ -377,7 +377,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T02:38:17+00:00"
+    "visto_em": "2026-12-06T03:08:25+00:00"
    }
   },
   {
