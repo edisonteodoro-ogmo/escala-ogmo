@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T16:31:23-03:00",
+ "atualizado_em": "2026-12-06T16:34:06-03:00",
  "lido_em": "2026-12-06T16:28:53-03:00",
  "total": 16,
  "navios": [
@@ -57,7 +57,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T12:01:11+00:00"
+    "visto_em": "2026-12-06T12:34:06+00:00"
    }
   },
   {
@@ -237,7 +237,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -245,7 +245,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T19:01:11+00:00"
+    "visto_em": "2026-12-06T19:31:06+00:00"
    }
   },
   {
@@ -321,7 +321,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T17:58:10+00:00"
+    "visto_em": "2026-12-05T18:34:06+00:00"
    }
   },
   {
