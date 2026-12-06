@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T05:23:49-03:00",
+ "atualizado_em": "2026-12-06T05:30:40-03:00",
  "lido_em": "2026-12-06T05:18:53-03:00",
  "total": 17,
  "navios": [
@@ -49,7 +49,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-06T08:16:03+00:00",
+    "visto_em": "2026-12-06T08:22:02+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 4.6,
@@ -72,12 +72,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 10.5 nós",
+    "texto": "a caminho de São Sebastião a 10.4 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 10.5,
+    "sog": 10.4,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -85,7 +85,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T07:57:54+00:00"
+    "visto_em": "2026-12-06T08:30:40+00:00"
    }
   },
   {
@@ -238,9 +238,9 @@
     "lat": -23.8457,
     "lon": -45.4383,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-06T07:55:50+00:00",
+    "visto_em": "2026-12-06T08:28:47+00:00",
     "sog": 0.2,
-    "rumo": 62,
+    "rumo": 54,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -266,7 +266,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -274,7 +274,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T07:56:54+00:00"
+    "visto_em": "2026-12-06T08:25:40+00:00"
    }
   },
   {
@@ -370,7 +370,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.4 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-05T09:09+00:00",
@@ -378,7 +378,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T07:32:54+00:00"
+    "visto_em": "2026-12-06T08:29:40+00:00"
    }
   },
   {
@@ -428,9 +428,9 @@
     "lat": -23.715,
     "lon": -45.296,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-06T06:48:23+00:00",
-    "sog": 0.3,
-    "rumo": 96,
+    "visto_em": "2026-12-06T08:21:23+00:00",
+    "sog": 0.1,
+    "rumo": 104,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
