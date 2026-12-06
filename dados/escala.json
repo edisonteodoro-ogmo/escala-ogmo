@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-06T09:17:55-03:00",
- "titulo": "06/12/2026 · 09/13",
- "imagem": "planilha/20261206_091755_617663.png",
+ "atualizado_em": "2026-12-06T12:57:31-03:00",
+ "titulo": "Planilha: período sem trabalho",
+ "imagem": "planilha/20261206_125731_756113.png",
  "historico": [
+  {
+   "quando": "2026-12-06T12:57:31-03:00",
+   "titulo": "Planilha: período sem trabalho",
+   "imagem": "planilha/20261206_125731_756113.png"
+  },
   {
    "quando": "2026-12-06T09:17:55-03:00",
    "titulo": "06/12/2026 · 09/13",
@@ -197,11 +202,6 @@
    "quando": "2026-11-24T19:01:12-03:00",
    "titulo": "24/11/2026 (19h + 01h)",
    "imagem": "planilha/20261124_190112_901861.png"
-  },
-  {
-   "quando": "2026-11-24T12:56:34-03:00",
-   "titulo": "24/11/2026 · 13/19",
-   "imagem": "planilha/20261124_125634_084873.png"
   }
  ]
 }
