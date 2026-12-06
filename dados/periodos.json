@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T12:07:32-03:00",
+ "atualizado_em": "2026-12-06T12:12:51-03:00",
  "dias": [
   {
    "data": "2026-12-06",
@@ -23,7 +23,7 @@
     "4": [
      {
       "req": 61595,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
+      "navio": "BANA - CARGA VIVA",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
@@ -63,10 +63,62 @@
   {
    "data": "2026-12-07",
    "periodos": {
-    "1": [],
-    "2": [],
-    "3": [],
-    "4": []
+    "1": [
+     {
+      "req": 61596,
+      "navio": "BANA - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "2": [
+     {
+      "req": 61597,
+      "navio": "BANA - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "3": [
+     {
+      "req": 61598,
+      "navio": "BANA - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "4": [
+     {
+      "req": 61599,
+      "navio": "BANA - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
