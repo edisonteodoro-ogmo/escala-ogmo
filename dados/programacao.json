@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T08:42:16-03:00",
+ "atualizado_em": "2026-12-06T08:45:01-03:00",
  "lido_em": "2026-12-06T08:37:15-03:00",
  "total": 17,
  "navios": [
@@ -174,12 +174,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8516,
+    "lat": -23.8517,
     "lon": -45.4459,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-06T11:34:09+00:00",
-    "sog": 0,
-    "rumo": 50,
+    "visto_em": "2026-12-06T11:43:09+00:00",
+    "sog": 0.2,
+    "rumo": 51,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -206,9 +206,9 @@
     "lat": -23.6573,
     "lon": -45.2874,
     "dist_mn": 11.1,
-    "visto_em": "2026-12-06T11:32:44+00:00",
-    "sog": 0.2,
-    "rumo": 91,
+    "visto_em": "2026-12-06T11:44:44+00:00",
+    "sog": 0.1,
+    "rumo": 98,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -237,9 +237,9 @@
     "lat": -23.8458,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-06T11:22:53+00:00",
-    "sog": 0.2,
-    "rumo": 52,
+    "visto_em": "2026-12-06T11:34:55+00:00",
+    "sog": 0.1,
+    "rumo": 58,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -298,7 +298,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h",
+    "texto": "sem sinal há 6 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
@@ -311,7 +311,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T06:13:09+00:00"
+    "visto_em": "2026-12-06T05:45:01+00:00"
    }
   },
   {
@@ -392,12 +392,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.0 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.5 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.0,
+    "sog": 13.5,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -405,7 +405,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T11:09:09+00:00"
+    "visto_em": "2026-12-06T11:44:01+00:00"
    }
   },
   {
