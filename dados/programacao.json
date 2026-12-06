@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T18:36:31-03:00",
+ "atualizado_em": "2026-12-06T18:39:01-03:00",
  "lido_em": "2026-12-06T18:36:31-03:00",
  "total": 16,
  "navios": [
@@ -21,9 +21,9 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-06T21:25:10+00:00",
+    "visto_em": "2026-12-06T21:37:12+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 225,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -57,7 +57,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T12:08:15+00:00"
+    "visto_em": "2026-12-06T12:39:01+00:00"
    }
   },
   {
@@ -113,17 +113,17 @@
     "saida": "2026-11-17T22:36+00:00",
     "mmsi": "370141000",
     "nome_ais": "BANA",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 4.6 mn)",
-    "lat": -23.8621,
-    "lon": -45.464,
-    "dist_mn": 4.6,
-    "visto_em": "2026-12-06T21:13:47+00:00",
-    "sog": 0.4,
-    "rumo": 77,
+    "situacao": "caminho",
+    "texto": "navegando a 6.3 nós, a 4 mn · destino São Sebastião",
+    "lat": -23.8566,
+    "lon": -45.4519,
+    "dist_mn": 3.9,
+    "visto_em": "2026-12-06T21:39:02+00:00",
+    "sog": 6.3,
+    "rumo": 63,
     "calado": 8.1,
     "imo": 8417625,
-    "status_ais": "fundeado",
+    "status_ais": "navegando",
     "destino": "BR SSO",
     "destino_aqui": true,
     "eta": "2026-12-01T12:00+00:00"
@@ -146,12 +146,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8516,
-    "lon": -45.446,
+    "lat": -23.8511,
+    "lon": -45.4462,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-06T21:01:10+00:00",
-    "sog": 0.4,
-    "rumo": 41,
+    "visto_em": "2026-12-06T21:37:11+00:00",
+    "sog": 0.1,
+    "rumo": 61,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -237,7 +237,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.2,
+    "sog": 0.1,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -245,7 +245,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T21:08:15+00:00"
+    "visto_em": "2026-12-06T21:38:01+00:00"
    }
   },
   {
@@ -321,7 +321,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T18:08:15+00:00"
+    "visto_em": "2026-12-05T18:39:01+00:00"
    }
   },
   {
