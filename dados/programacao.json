@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-06T16:54:30-03:00",
- "lido_em": "2026-12-06T16:44:32-03:00",
+ "atualizado_em": "2026-12-06T17:00:04-03:00",
+ "lido_em": "2026-12-06T17:00:04-03:00",
  "total": 16,
  "navios": [
   {
@@ -19,11 +19,11 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8106,
-    "lon": -45.3972,
+    "lon": -45.3971,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-06T19:46:07+00:00",
+    "visto_em": "2026-12-06T19:52:18+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 226,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -115,12 +115,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.8628,
-    "lon": -45.4649,
+    "lat": -23.8625,
+    "lon": -45.4651,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-06T19:22:46+00:00",
-    "sog": 0.7,
-    "rumo": 59,
+    "visto_em": "2026-12-06T19:55:47+00:00",
+    "sog": 0.1,
+    "rumo": 73,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -174,13 +174,13 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 11.1 mn)",
-    "lat": -23.6568,
-    "lon": -45.2873,
-    "dist_mn": 11.1,
-    "visto_em": "2026-12-06T19:17:58+00:00",
-    "sog": 0.1,
-    "rumo": 117,
+    "texto": "fundeado na área do porto (a 11.2 mn)",
+    "lat": -23.6567,
+    "lon": -45.2872,
+    "dist_mn": 11.2,
+    "visto_em": "2026-12-06T19:59:59+00:00",
+    "sog": 0,
+    "rumo": 119,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -283,7 +283,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:28:53+00:00"
+    "visto_em": "2026-12-06T06:00:04+00:00"
    }
   },
   {
@@ -349,7 +349,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T18:32:53+00:00"
+    "visto_em": "2026-12-06T19:00:04+00:00"
    }
   },
   {
