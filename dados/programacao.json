@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T09:43:51-03:00",
+ "atualizado_em": "2026-12-06T09:46:43-03:00",
  "lido_em": "2026-12-06T09:38:57-03:00",
  "total": 17,
  "navios": [
@@ -143,11 +143,11 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.8629,
-    "lon": -45.4646,
+    "lat": -23.8631,
+    "lon": -45.4643,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-06T12:19:46+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-06T12:40:46+00:00",
+    "sog": 0.4,
     "rumo": 46,
     "calado": 8.1,
     "imo": 8417625,
@@ -204,10 +204,10 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 11.1 mn)",
     "lat": -23.6572,
-    "lon": -45.2873,
+    "lon": -45.2874,
     "dist_mn": 11.1,
-    "visto_em": "2026-12-06T12:20:45+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-06T12:44:45+00:00",
+    "sog": 0,
     "rumo": 97,
     "calado": 7.7,
     "imo": 9186390,
@@ -234,12 +234,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8458,
+    "lat": -23.8457,
     "lon": -45.4383,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-06T12:10:49+00:00",
+    "visto_em": "2026-12-06T12:40:51+00:00",
     "sog": 0.1,
-    "rumo": 52,
+    "rumo": 50,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -298,7 +298,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "texto": "sem sinal há 7 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
@@ -311,7 +311,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T06:15:30+00:00"
+    "visto_em": "2026-12-06T05:46:43+00:00"
    }
   },
   {
@@ -392,12 +392,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.6 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 14.1 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.6,
+    "sog": 14.1,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -405,7 +405,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T12:13:30+00:00"
+    "visto_em": "2026-12-06T12:45:43+00:00"
    }
   },
   {
