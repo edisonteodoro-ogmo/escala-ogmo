@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T15:45:22-03:00",
+ "atualizado_em": "2026-12-06T15:52:50-03:00",
  "lido_em": "2026-12-06T15:37:59-03:00",
  "total": 16,
  "navios": [
@@ -85,7 +85,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T18:18:46+00:00"
+    "visto_em": "2026-12-06T18:51:50+00:00"
    }
   },
   {
@@ -349,7 +349,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T18:14:46+00:00"
+    "visto_em": "2026-12-06T18:32:50+00:00"
    }
   },
   {
@@ -410,15 +410,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "PACIFIC ROSE",
-    "horario": "06/12 15:00"
-   }
-  ]
- },
  "ais_navios": 13,
  "porto": {
   "lat": -23.8105,
