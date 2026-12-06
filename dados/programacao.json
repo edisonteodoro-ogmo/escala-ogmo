@@ -1,8 +1,39 @@
 {
- "atualizado_em": "2026-12-06T20:44:53-03:00",
- "lido_em": "2026-12-06T20:31:48-03:00",
+ "atualizado_em": "2026-12-06T20:47:25-03:00",
+ "lido_em": "2026-12-06T20:47:23-03:00",
  "total": 16,
  "navios": [
+  {
+   "nome": "BANA",
+   "faixa": "NAVIOS OPERANDO",
+   "previsao": "01/12/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "8.000 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO",
+   "situacao": "OPERANDO",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=8417625",
+    "ultimo_porto": "Escombreras, Spain",
+    "saida": "2026-11-17T22:36+00:00",
+    "mmsi": "370141000",
+    "nome_ais": "BANA",
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8116,
+    "lon": -45.3974,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-06T23:24:10+00:00",
+    "sog": 0,
+    "rumo": 222,
+    "calado": 8.1,
+    "imo": 8417625,
+    "status_ais": "atracado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-01T12:00+00:00"
+   }
+  },
   {
    "nome": "ANEMOS",
    "faixa": "NAVIOS OPERANDO",
@@ -44,7 +75,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 11 h",
+    "texto": "sem sinal há 12 h",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
@@ -57,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T12:15:22+00:00"
+    "visto_em": "2026-12-06T11:47:25+00:00"
    }
   },
   {
@@ -94,37 +125,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO"
-  },
-  {
-   "nome": "BANA",
-   "faixa": "NAVIOS PROGRAMADOS C",
-   "previsao": "01/12/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "8.000 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=8417625",
-    "ultimo_porto": "Escombreras, Spain",
-    "saida": "2026-11-17T22:36+00:00",
-    "mmsi": "370141000",
-    "nome_ais": "BANA",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
-    "lat": -23.8116,
-    "lon": -45.3974,
-    "dist_mn": 0.2,
-    "visto_em": "2026-12-06T23:24:10+00:00",
-    "sog": 0,
-    "rumo": 222,
-    "calado": 8.1,
-    "imo": 8417625,
-    "status_ais": "atracado",
-    "destino": "BR SSO",
-    "destino_aqui": true,
-    "eta": "2026-12-01T12:00+00:00"
-   }
   },
   {
    "nome": "BLUE OCEAN A",
@@ -242,7 +242,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T23:13:22+00:00"
+    "visto_em": "2026-12-06T23:43:25+00:00"
    }
   },
   {
