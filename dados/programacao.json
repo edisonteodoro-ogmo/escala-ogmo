@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-06T04:22:46-03:00",
- "lido_em": "2026-12-06T04:11:21-03:00",
+ "atualizado_em": "2026-12-06T04:27:53-03:00",
+ "lido_em": "2026-12-06T04:27:53-03:00",
  "total": 17,
  "navios": [
   {
@@ -71,12 +71,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 10.5 nós",
+    "texto": "a caminho de São Sebastião a 10.7 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 10.5,
+    "sog": 10.7,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -84,7 +84,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T06:55:55+00:00"
+    "visto_em": "2026-12-06T07:27:53+00:00"
    }
   },
   {
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T06:50:31+00:00"
+    "visto_em": "2026-12-06T07:26:53+00:00"
    }
   },
   {
@@ -377,7 +377,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T06:23:31+00:00"
+    "visto_em": "2026-12-06T07:23:53+00:00"
    }
   },
   {
