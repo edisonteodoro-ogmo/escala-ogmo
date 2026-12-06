@@ -1,122 +1,6 @@
 {
- "atualizado_em": "2026-12-05T23:41:36-03:00",
+ "atualizado_em": "2026-12-06T07:01:03-03:00",
  "dias": [
-  {
-   "data": "2026-12-05",
-   "periodos": {
-    "1": [
-     {
-      "req": 61527,
-      "navio": "ANEMOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Consertadores",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ sem sinal há 8 dias",
-      "onde": true
-     },
-     {
-      "req": 61532,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
-      "req": 61530,
-      "navio": "PACIFIC ROSE - CONSUMIVEIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [
-     {
-      "req": 61531,
-      "navio": "EAGLE CAMBE",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 06/12 14:00",
-      "cargas": [
-       {
-        "carga": "EMBARQUE ALPHA",
-        "tons": 5000,
-        "qtd": 0
-       }
-      ],
-      "obs": "5000 KG DE RANCHO DA ALPHA IGOR +55 12 99659-4401"
-     },
-     {
-      "req": 61533,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "3": [
-     {
-      "req": 61555,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "4": [
-     {
-      "req": 61556,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-06",
    "periodos": {
@@ -176,7 +60,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
-      "extra": "📍 sai 06/12 18:00",
+      "extra": "📍 sai 07/12 01:30",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
@@ -194,6 +78,21 @@
     "3": "19-01",
     "4": "01-07",
     "5": "09-13"
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "periodos": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
    }
   }
  ]
