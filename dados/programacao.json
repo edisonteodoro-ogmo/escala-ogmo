@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-06T15:52:50-03:00",
- "lido_em": "2026-12-06T15:37:59-03:00",
+ "atualizado_em": "2026-12-06T15:55:40-03:00",
+ "lido_em": "2026-12-06T15:55:40-03:00",
  "total": 16,
  "navios": [
   {
@@ -116,11 +116,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
     "lat": -23.863,
-    "lon": -45.4645,
+    "lon": -45.4644,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-06T18:37:56+00:00",
-    "sog": 0.1,
-    "rumo": 44,
+    "visto_em": "2026-12-06T18:52:46+00:00",
+    "sog": 0.3,
+    "rumo": 50,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -176,11 +176,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 11.2 mn)",
     "lat": -23.6567,
-    "lon": -45.2873,
+    "lon": -45.2872,
     "dist_mn": 11.2,
-    "visto_em": "2026-12-06T18:44:57+00:00",
+    "visto_em": "2026-12-06T18:48:06+00:00",
     "sog": 0,
-    "rumo": 119,
+    "rumo": 121,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -206,12 +206,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8458,
-    "lon": -45.4382,
+    "lat": -23.8457,
+    "lon": -45.4384,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-06T18:19:52+00:00",
-    "sog": 0.1,
-    "rumo": 52,
+    "visto_em": "2026-12-06T18:49:53+00:00",
+    "sog": 0.4,
+    "rumo": 71,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -283,7 +283,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:24:22+00:00"
+    "visto_em": "2026-12-06T05:55:40+00:00"
    }
   },
   {
@@ -364,12 +364,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.4 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.5 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.4,
+    "sog": 13.5,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -377,7 +377,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T18:24:22+00:00"
+    "visto_em": "2026-12-06T18:54:40+00:00"
    }
   },
   {
