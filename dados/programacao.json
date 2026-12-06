@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-06T10:38:33-03:00",
- "lido_em": "2026-12-06T10:27:58-03:00",
+ "atualizado_em": "2026-12-06T10:43:24-03:00",
+ "lido_em": "2026-12-06T10:43:24-03:00",
  "total": 17,
  "navios": [
   {
@@ -84,7 +84,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T12:12:09+00:00"
+    "visto_em": "2026-12-06T11:43:24+00:00"
    }
   },
   {
@@ -143,12 +143,12 @@
     "nome_ais": "BANA",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 4.7 mn)",
-    "lat": -23.863,
-    "lon": -45.4645,
+    "lat": -23.8631,
+    "lon": -45.4643,
     "dist_mn": 4.7,
-    "visto_em": "2026-12-06T13:28:46+00:00",
-    "sog": 0,
-    "rumo": 34,
+    "visto_em": "2026-12-06T13:37:46+00:00",
+    "sog": 0.2,
+    "rumo": 51,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "fundeado",
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.0,
+    "sog": 0.2,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T13:08:09+00:00"
+    "visto_em": "2026-12-06T13:42:24+00:00"
    }
   },
   {
