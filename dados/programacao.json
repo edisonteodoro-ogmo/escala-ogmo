@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T19:09:23-03:00",
+ "atualizado_em": "2026-12-06T19:11:49-03:00",
  "lido_em": "2026-12-06T19:09:23-03:00",
  "total": 16,
  "navios": [
@@ -44,7 +44,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 9 h",
+    "texto": "sem sinal há 10 h",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
@@ -57,7 +57,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T12:39:01+00:00"
+    "visto_em": "2026-12-06T12:11:49+00:00"
    }
   },
   {
@@ -245,7 +245,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T21:38:01+00:00"
+    "visto_em": "2026-12-06T22:07:49+00:00"
    }
   },
   {
@@ -308,7 +308,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 27 h",
+    "texto": "sem sinal há 28 h",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
@@ -321,7 +321,7 @@
     "mmsi": 538007656,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-05T18:39:01+00:00"
+    "visto_em": "2026-12-05T18:11:49+00:00"
    }
   },
   {
