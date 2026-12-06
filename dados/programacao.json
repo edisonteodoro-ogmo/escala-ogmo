@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T02:52:38-03:00",
+ "atualizado_em": "2026-12-06T02:58:09-03:00",
  "lido_em": "2026-12-06T02:47:34-03:00",
  "total": 17,
  "navios": [
@@ -104,7 +104,7 @@
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Antofagasta Anch., Chile",
     "chegou": "2026-12-02T00:29+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta, Chile",
     "saida": "2026-12-01T23:35+00:00",
@@ -112,7 +112,7 @@
     "mmsi": 538012957,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:24:55+00:00"
+    "visto_em": "2026-12-06T05:58:09+00:00"
    }
   },
   {
@@ -298,12 +298,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.2 nós · destino Bahia Blanca, Argentina",
+    "texto": "navegando a 12.5 nós · destino Bahia Blanca, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
     "eta": "2026-12-08T05:00+00:00",
-    "sog": 12.2,
+    "sog": 12.5,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
@@ -311,7 +311,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T04:50:55+00:00"
+    "visto_em": "2026-12-06T05:51:09+00:00"
    }
   },
   {
