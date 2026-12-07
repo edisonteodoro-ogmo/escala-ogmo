@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T08:12:16-03:00",
+ "atualizado_em": "2026-12-07T08:23:54-03:00",
  "lido_em": "2026-12-07T08:09:16-03:00",
  "total": 16,
  "navios": [
@@ -88,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T09:56:37+00:00"
+    "visto_em": "2026-12-07T10:23:54+00:00"
    }
   },
   {
@@ -171,13 +171,13 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "caminho",
-    "texto": "navegando a 1.3 nós, a 9 mn · destino São Sebastião",
-    "lat": -23.9363,
-    "lon": -45.4977,
-    "dist_mn": 9.2,
-    "visto_em": "2026-12-07T11:06:05+00:00",
-    "sog": 1.3,
-    "rumo": 321,
+    "texto": "navegando a 12.1 nós, a 8 mn · destino São Sebastião",
+    "lat": -23.9073,
+    "lon": -45.4881,
+    "dist_mn": 7.5,
+    "visto_em": "2026-12-07T11:22:05+00:00",
+    "sog": 12.1,
+    "rumo": 34,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "navegando",
@@ -203,12 +203,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8452,
-    "lon": -45.4388,
+    "lat": -23.8455,
+    "lon": -45.4385,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-07T10:28:55+00:00",
-    "sog": 0.7,
-    "rumo": 40,
+    "visto_em": "2026-12-07T11:23:01+00:00",
+    "sog": 0.3,
+    "rumo": 66,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -234,7 +234,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -242,7 +242,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T10:49:37+00:00"
+    "visto_em": "2026-12-07T11:23:54+00:00"
    }
   },
   {
@@ -305,12 +305,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.2 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.1 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 9.2,
+    "sog": 9.1,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -318,7 +318,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T10:52:37+00:00"
+    "visto_em": "2026-12-07T11:22:54+00:00"
    }
   },
   {
