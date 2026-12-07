@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T04:54:33-03:00",
+ "atualizado_em": "2026-12-07T04:59:25-03:00",
  "lido_em": "2026-12-07T04:52:21-03:00",
  "total": 16,
  "navios": [
@@ -20,10 +20,10 @@
     "nome_ais": "BANA",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8115,
+    "lat": -23.8116,
     "lon": -45.3974,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T07:30:11+00:00",
+    "visto_em": "2026-12-07T07:54:10+00:00",
     "sog": 0,
     "rumo": 223,
     "calado": 8.1,
@@ -52,9 +52,9 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T07:46:11+00:00",
+    "visto_em": "2026-12-07T07:58:08+00:00",
     "sog": 0,
-    "rumo": 226,
+    "rumo": 227,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -172,12 +172,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 11.2 mn)",
-    "lat": -23.6567,
-    "lon": -45.2864,
+    "lat": -23.657,
+    "lon": -45.2857,
     "dist_mn": 11.2,
-    "visto_em": "2026-12-07T07:39:20+00:00",
-    "sog": 0.2,
-    "rumo": 118,
+    "visto_em": "2026-12-07T07:48:21+00:00",
+    "sog": 0.4,
+    "rumo": 120,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -204,11 +204,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
     "lat": -23.8454,
-    "lon": -45.4387,
+    "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-07T06:40:54+00:00",
-    "sog": 0.3,
-    "rumo": 62,
+    "visto_em": "2026-12-07T07:55:55+00:00",
+    "sog": 0.1,
+    "rumo": 54,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -280,7 +280,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:28:25+00:00"
+    "visto_em": "2026-12-06T05:59:25+00:00"
    }
   },
   {
@@ -332,8 +332,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "fundeado em Recalada Anch., Argentina · destino San Lorenzo, Argentina",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
@@ -346,7 +346,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T04:28:25+00:00"
+    "visto_em": "2026-12-07T03:59:25+00:00"
    }
   },
   {
