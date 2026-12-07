@@ -1,72 +1,13 @@
 {
- "atualizado_em": "2026-12-06T23:37:09-03:00",
+ "atualizado_em": "2026-12-07T07:00:43-03:00",
  "dias": [
-  {
-   "data": "2026-12-06",
-   "periodos": {
-    "1": [
-     {
-      "req": 61557,
-      "navio": "PACIFIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [],
-    "3": [],
-    "4": [
-     {
-      "req": 61595,
-      "navio": "BANA - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "5": [
-     {
-      "req": 61574,
-      "navio": "RIO GRANDE",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P2",
-      "extra": "📍 sai 07/12 00:30",
-      "emergencia": true
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07",
-    "5": "09-13"
-   }
-  },
   {
    "data": "2026-12-07",
    "periodos": {
     "1": [
      {
       "req": 61596,
-      "navio": "BANA - CARGA VIVA",
+      "navio": "BANA-GADO",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
@@ -80,7 +21,7 @@
     "2": [
      {
       "req": 61597,
-      "navio": "BANA - CARGA VIVA",
+      "navio": "BANA-GADO",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
@@ -94,7 +35,7 @@
     "3": [
      {
       "req": 61598,
-      "navio": "BANA - CARGA VIVA",
+      "navio": "BANA-GADO",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
@@ -108,7 +49,7 @@
     "4": [
      {
       "req": 61599,
-      "navio": "BANA - CARGA VIVA",
+      "navio": "BANA-GADO",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
@@ -119,6 +60,34 @@
       "rancho": false
      }
     ]
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "periodos": {
+    "1": [
+     {
+      "req": 61600,
+      "navio": "BANA-GADO",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "2": [],
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
