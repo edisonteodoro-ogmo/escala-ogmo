@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T07:37:05-03:00",
+ "atualizado_em": "2026-12-07T07:39:35-03:00",
  "lido_em": "2026-12-07T07:37:05-03:00",
  "total": 16,
  "navios": [
@@ -171,13 +171,13 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "caminho",
-    "texto": "navegando a 15.1 nós, a 12 mn · destino São Sebastião",
-    "lat": -23.996,
-    "lon": -45.3094,
-    "dist_mn": 12.2,
-    "visto_em": "2026-12-07T09:52:31+00:00",
-    "sog": 15.1,
-    "rumo": 280,
+    "texto": "navegando a 11.5 nós, a 9 mn · destino São Sebastião",
+    "lat": -23.936,
+    "lon": -45.4828,
+    "dist_mn": 8.8,
+    "visto_em": "2026-12-07T10:37:34+00:00",
+    "sog": 11.5,
+    "rumo": 329,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "navegando",
@@ -374,7 +374,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T00:08:13+00:00"
+    "visto_em": "2026-12-07T00:39:35+00:00"
    }
   },
   {
@@ -395,9 +395,9 @@
     "lat": -23.7154,
     "lon": -45.2961,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-07T09:09:23+00:00",
-    "sog": 0.2,
-    "rumo": 80,
+    "visto_em": "2026-12-07T10:30:23+00:00",
+    "sog": 0.1,
+    "rumo": 78,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
