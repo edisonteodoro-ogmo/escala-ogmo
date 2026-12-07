@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T16:17:41-03:00",
- "lido_em": "2026-12-07T16:05:34-03:00",
+ "atualizado_em": "2026-12-07T16:20:58-03:00",
+ "lido_em": "2026-12-07T16:20:58-03:00",
  "total": 16,
  "navios": [
   {
@@ -88,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T09:50:32+00:00"
+    "visto_em": "2026-12-07T10:20:58+00:00"
    }
   },
   {
@@ -227,21 +227,18 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando a 1.8 nós · destino Montevideo Anch., Uruguay",
+    "situacao": "outro",
+    "texto": "navegando a 4.9 nós · sem destino declarado · último porto Montevideo Anch., Uruguay",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
-    "destino": "Montevideo Anch., Uruguay",
-    "chegou": "2026-12-05T19:21+00:00",
-    "sog": 1.8,
+    "sog": 4.9,
     "calado": "7.0 m",
-    "ultimo_porto": "Santos, Brazil",
-    "saida": "2026-12-02T11:24+00:00",
+    "ultimo_porto": "Montevideo Anch., Uruguay",
+    "saida": "2026-12-07T19:08+00:00",
     "imo": 9393450,
     "mmsi": 256243000,
     "status_ais": "navegando",
-    "destino_aqui": false,
-    "visto_em": "2026-12-07T18:49:32+00:00"
+    "visto_em": "2026-12-07T19:20:58+00:00"
    }
   },
   {
@@ -304,12 +301,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.6 nós · destino Palamos, Spain",
+    "texto": "navegando a 8.4 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 8.6,
+    "sog": 8.4,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -317,7 +314,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T18:49:32+00:00"
+    "visto_em": "2026-12-07T19:20:58+00:00"
    }
   },
   {
