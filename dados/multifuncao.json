@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T07:00:35-03:00",
+ "atualizado_em": "2026-12-07T07:03:22-03:00",
  "atual": "07/12 7h",
  "anterior": "06/12 1h",
  "categorias": [
@@ -16,9 +16,9 @@
    "11h": 45
   },
   "Arrumador": {
-   "agora": 19,
+   "agora": 18,
    "6h": 11,
-   "11h": 32
+   "11h": 33
   },
   "Consertador": {
    "agora": 0,
@@ -915,7 +915,7 @@
    "num": 436,
    "nome": "INACIO DE CARVALHO NETO",
    "cat": "Arrumador",
-   "st": "agora"
+   "st": "11h"
   },
   {
    "num": 437,
