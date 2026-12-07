@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T05:09:35-03:00",
+ "atualizado_em": "2026-12-07T05:18:46-03:00",
  "lido_em": "2026-12-07T05:09:35-03:00",
  "total": 16,
  "navios": [
@@ -74,21 +74,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 20 h",
+    "situacao": "caminho",
+    "texto": "a caminho de São Sebastião a 11.1 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T12:00+00:00",
-    "sog": 8.4,
+    "sog": 11.1,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
     "imo": 9474254,
     "mmsi": 538007973,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-06T11:47:22+00:00"
+    "visto_em": "2026-12-07T08:17:46+00:00"
    }
   },
   {
@@ -234,7 +234,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo Anch., Uruguay",
     "chegou": "2026-12-05T19:21+00:00",
-    "sog": 0.2,
+    "sog": 0.1,
     "calado": "7.0 m",
     "ultimo_porto": "Santos, Brazil",
     "saida": "2026-12-02T11:24+00:00",
@@ -242,7 +242,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T07:43:22+00:00"
+    "visto_em": "2026-12-07T08:17:46+00:00"
    }
   },
   {
@@ -305,12 +305,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 5.2 nós · destino Palamos, Spain",
+    "texto": "navegando a 5.4 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 5.2,
+    "sog": 5.4,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -318,7 +318,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T07:47:22+00:00"
+    "visto_em": "2026-12-07T08:12:46+00:00"
    }
   },
   {
