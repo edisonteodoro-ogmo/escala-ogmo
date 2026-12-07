@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T10:36:01-03:00",
+ "atualizado_em": "2026-12-07T10:39:12-03:00",
  "lido_em": "2026-12-07T10:35:58-03:00",
  "total": 16,
  "navios": [
@@ -279,7 +279,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T10:44:01+00:00"
+    "visto_em": "2026-12-07T10:39:12+00:00"
    }
   },
   {
@@ -337,7 +337,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "6.4 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-05T09:09+00:00",
@@ -345,7 +345,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T09:44:01+00:00"
+    "visto_em": "2026-12-07T13:11:12+00:00"
    }
   },
   {
@@ -391,12 +391,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7149,
-    "lon": -45.296,
+    "lat": -23.7148,
+    "lon": -45.2959,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-07T13:24:25+00:00",
-    "sog": 0,
-    "rumo": 127,
+    "visto_em": "2026-12-07T13:33:24+00:00",
+    "sog": 0.5,
+    "rumo": 135,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
