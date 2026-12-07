@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T20:07:56-03:00",
- "lido_em": "2026-12-07T19:54:24-03:00",
+ "atualizado_em": "2026-12-07T20:11:04-03:00",
+ "lido_em": "2026-12-07T20:11:04-03:00",
  "total": 16,
  "navios": [
   {
@@ -411,12 +411,12 @@
   "saindo": [
    {
     "navio": "BANA",
-    "horario": "08/12 08:00"
+    "horario": "08/12 10:30"
    }
   ],
   "proximo": {
    "navio": "PACIFICA",
-   "horario": "08/12 09:00"
+   "horario": "08/12 12:00"
   },
   "depois": []
  },
