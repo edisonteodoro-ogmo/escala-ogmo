@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T08:06:14-03:00",
- "lido_em": "2026-12-07T07:53:31-03:00",
+ "atualizado_em": "2026-12-07T08:09:16-03:00",
+ "lido_em": "2026-12-07T08:09:16-03:00",
  "total": 16,
  "navios": [
   {
@@ -266,21 +266,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 29 h",
+    "situacao": "movimento",
+    "texto": "navegando a 11.7 nós · destino Bahia Blanca, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
     "eta": "2026-12-08T04:00+00:00",
-    "sog": 12.5,
+    "sog": 11.7,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-06T05:37:05+00:00"
+    "visto_em": "2026-12-07T11:00:16+00:00"
    }
   },
   {
@@ -346,7 +346,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T09:37:05+00:00"
+    "visto_em": "2026-12-07T09:09:16+00:00"
    }
   },
   {
