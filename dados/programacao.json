@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T15:18:09-03:00",
+ "atualizado_em": "2026-12-07T15:20:44-03:00",
  "lido_em": "2026-12-07T15:15:36-03:00",
  "total": 16,
  "navios": [
@@ -23,9 +23,9 @@
     "lat": -23.8116,
     "lon": -45.3974,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T17:30:09+00:00",
+    "visto_em": "2026-12-07T18:09:22+00:00",
     "sog": 0,
-    "rumo": 223,
+    "rumo": 323,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "atracado",
@@ -50,9 +50,9 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8105,
-    "lon": -45.3972,
+    "lon": -45.3971,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T18:04:17+00:00",
+    "visto_em": "2026-12-07T18:13:15+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -103,7 +103,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 13 h",
+    "texto": "sem sinal há 14 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "sog": 0.0,
@@ -113,7 +113,7 @@
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "-",
-    "visto_em": "2026-12-07T04:49:19+00:00"
+    "visto_em": "2026-12-07T04:20:44+00:00"
    }
   },
   {
@@ -146,9 +146,9 @@
     "lat": -23.8513,
     "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-07T18:05:09+00:00",
-    "sog": 0.3,
-    "rumo": 53,
+    "visto_em": "2026-12-07T18:11:12+00:00",
+    "sog": 0.2,
+    "rumo": 58,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
