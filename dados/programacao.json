@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T05:04:20-03:00",
- "lido_em": "2026-12-07T04:52:21-03:00",
+ "atualizado_em": "2026-12-07T05:09:35-03:00",
+ "lido_em": "2026-12-07T05:09:35-03:00",
  "total": 16,
  "navios": [
   {
@@ -170,17 +170,17 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 11.2 mn)",
-    "lat": -23.657,
-    "lon": -45.2857,
-    "dist_mn": 11.2,
-    "visto_em": "2026-12-07T07:48:21+00:00",
-    "sog": 0.4,
-    "rumo": 120,
+    "situacao": "caminho",
+    "texto": "navegando a 13.7 nós, a 11 mn · destino São Sebastião",
+    "lat": -23.685,
+    "lon": -45.2578,
+    "dist_mn": 10.9,
+    "visto_em": "2026-12-07T08:08:18+00:00",
+    "sog": 13.7,
+    "rumo": 139,
     "calado": 7.7,
     "imo": 9186390,
-    "status_ais": "fundeado",
+    "status_ais": "navegando",
     "destino": "BRSSO",
     "destino_aqui": true,
     "eta": "2026-12-04T12:00+00:00"
