@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T18:23:15-03:00",
+ "atualizado_em": "2026-12-07T18:26:07-03:00",
  "lido_em": "2026-12-07T18:15:30-03:00",
  "total": 16,
  "navios": [
@@ -88,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T09:55:52+00:00"
+    "visto_em": "2026-12-07T10:26:07+00:00"
    }
   },
   {
@@ -228,17 +228,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 5.5 nós · sem destino declarado · último porto Montevideo Anch., Uruguay",
+    "texto": "navegando a 10.3 nós · sem destino declarado · último porto Montevideo Anch., Uruguay",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
-    "sog": 5.5,
+    "sog": 10.3,
     "calado": "7.0 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-07T19:08+00:00",
     "imo": 9393450,
     "mmsi": 256243000,
     "status_ais": "navegando",
-    "visto_em": "2026-12-07T20:54:52+00:00"
+    "visto_em": "2026-12-07T21:26:07+00:00"
    }
   },
   {
@@ -301,12 +301,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.1 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.2 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 9.1,
+    "sog": 9.2,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -314,7 +314,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T20:55:52+00:00"
+    "visto_em": "2026-12-07T21:26:07+00:00"
    }
   },
   {
