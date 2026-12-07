@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T21:34:44-03:00",
+ "atualizado_em": "2026-12-06T21:36:57-03:00",
  "lido_em": "2026-12-06T21:34:44-03:00",
  "total": 16,
  "navios": [
@@ -103,17 +103,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 2.4 nós · sem destino declarado · último porto Antofagasta Anch., Chile",
+    "texto": "navegando · sem destino declarado · último porto Antofagasta Anch., Chile",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
-    "sog": 2.4,
+    "sog": 0.0,
     "calado": "8.9 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "navegando",
-    "visto_em": "2026-12-07T00:04:24+00:00"
+    "visto_em": "2026-12-07T00:35:57+00:00"
    }
   },
   {
