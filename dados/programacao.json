@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T20:02:37-03:00",
+ "atualizado_em": "2026-12-07T20:07:56-03:00",
  "lido_em": "2026-12-07T19:54:24-03:00",
  "total": 16,
  "navios": [
@@ -279,7 +279,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T18:37:24+00:00"
+    "visto_em": "2026-12-07T19:07:56+00:00"
    }
   },
   {
@@ -345,7 +345,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T21:47:24+00:00"
+    "visto_em": "2026-12-07T22:07:56+00:00"
    }
   },
   {
