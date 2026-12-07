@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T07:50:51-03:00",
- "lido_em": "2026-12-07T07:37:05-03:00",
+ "atualizado_em": "2026-12-07T07:53:31-03:00",
+ "lido_em": "2026-12-07T07:53:31-03:00",
  "total": 16,
  "navios": [
   {
@@ -88,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T09:56:23+00:00"
+    "visto_em": "2026-12-07T09:56:37+00:00"
    }
   },
   {
@@ -242,7 +242,7 @@
     "mmsi": 256243000,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T10:19:23+00:00"
+    "visto_em": "2026-12-07T10:49:37+00:00"
    }
   },
   {
@@ -305,12 +305,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.3 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.2 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 9.3,
+    "sog": 9.2,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -318,7 +318,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T10:17:23+00:00"
+    "visto_em": "2026-12-07T10:52:37+00:00"
    }
   },
   {
