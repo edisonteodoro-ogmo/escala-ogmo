@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T08:09:16-03:00",
+ "atualizado_em": "2026-12-07T08:12:16-03:00",
  "lido_em": "2026-12-07T08:09:16-03:00",
  "total": 16,
  "navios": [
@@ -52,9 +52,9 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T10:55:12+00:00",
+    "visto_em": "2026-12-07T11:04:13+00:00",
     "sog": 0,
-    "rumo": 226,
+    "rumo": 227,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -170,14 +170,14 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "parado na área do porto (a 9.1 mn)",
-    "lat": -23.9343,
-    "lon": -45.4958,
-    "dist_mn": 9.1,
-    "visto_em": "2026-12-07T10:58:36+00:00",
-    "sog": 0.3,
-    "rumo": 285,
+    "situacao": "caminho",
+    "texto": "navegando a 1.3 nós, a 9 mn · destino São Sebastião",
+    "lat": -23.9363,
+    "lon": -45.4977,
+    "dist_mn": 9.2,
+    "visto_em": "2026-12-07T11:06:05+00:00",
+    "sog": 1.3,
+    "rumo": 321,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "navegando",
@@ -361,7 +361,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 10 h",
+    "texto": "sem sinal há 11 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -374,7 +374,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T00:39:35+00:00"
+    "visto_em": "2026-12-07T00:12:16+00:00"
    }
   },
   {
