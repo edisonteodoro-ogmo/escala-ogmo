@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T09:41:05-03:00",
+ "atualizado_em": "2026-12-07T09:44:01-03:00",
  "lido_em": "2026-12-07T09:34:06-03:00",
  "total": 16,
  "navios": [
@@ -23,9 +23,9 @@
     "lat": -23.8115,
     "lon": -45.3974,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T12:21:09+00:00",
+    "visto_em": "2026-12-07T12:39:09+00:00",
     "sog": 0,
-    "rumo": 222,
+    "rumo": 223,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "atracado",
@@ -143,12 +143,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8515,
-    "lon": -45.446,
+    "lat": -23.8514,
+    "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-07T11:53:13+00:00",
-    "sog": 0.2,
-    "rumo": 52,
+    "visto_em": "2026-12-07T12:32:10+00:00",
+    "sog": 0.1,
+    "rumo": 51,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -270,7 +270,7 @@
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
-    "eta": "2026-12-08T04:00+00:00",
+    "eta": "2026-12-08T03:01+00:00",
     "sog": 11.7,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
@@ -279,7 +279,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T11:11:32+00:00"
+    "visto_em": "2026-12-07T10:44:01+00:00"
    }
   },
   {
@@ -345,7 +345,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T09:11:32+00:00"
+    "visto_em": "2026-12-07T09:44:01+00:00"
    }
   },
   {
@@ -391,12 +391,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.715,
+    "lat": -23.7149,
     "lon": -45.296,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-07T12:21:22+00:00",
-    "sog": 0.2,
-    "rumo": 127,
+    "visto_em": "2026-12-07T12:33:25+00:00",
+    "sog": 0.1,
+    "rumo": 132,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
