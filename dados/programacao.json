@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T04:52:21-03:00",
+ "atualizado_em": "2026-12-07T04:54:33-03:00",
  "lido_em": "2026-12-07T04:52:21-03:00",
  "total": 16,
  "navios": [
@@ -102,8 +102,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "atracado em Antofagasta Anch., Chile",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "sog": 0.0,
@@ -113,7 +113,7 @@
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "atracado",
-    "visto_em": "2026-12-07T04:23:31+00:00"
+    "visto_em": "2026-12-07T03:54:33+00:00"
    }
   },
   {
