@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T11:39:14-03:00",
+ "atualizado_em": "2026-12-07T11:44:10-03:00",
  "lido_em": "2026-12-07T11:39:14-03:00",
  "total": 16,
  "navios": [
@@ -49,12 +49,12 @@
     "nome_ais": "ANEMOS",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8105,
+    "lat": -23.8104,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-07T13:43:09+00:00",
+    "visto_em": "2026-12-07T14:34:14+00:00",
     "sog": 0,
-    "rumo": 228,
+    "rumo": 227,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -143,12 +143,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8515,
+    "lat": -23.8514,
     "lon": -45.4461,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-07T14:23:12+00:00",
-    "sog": 0,
-    "rumo": 45,
+    "visto_em": "2026-12-07T14:35:10+00:00",
+    "sog": 0.2,
+    "rumo": 53,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -174,9 +174,9 @@
     "lat": -23.8417,
     "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-07T14:28:05+00:00",
-    "sog": 0.1,
-    "rumo": 60,
+    "visto_em": "2026-12-07T14:37:06+00:00",
+    "sog": 0,
+    "rumo": 61,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -265,8 +265,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando a 11.7 nós · destino Bahia Blanca, Argentina",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
@@ -279,7 +279,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T11:11:54+00:00"
+    "visto_em": "2026-12-07T10:44:10+00:00"
    }
   },
   {
@@ -345,7 +345,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T13:11:54+00:00"
+    "visto_em": "2026-12-07T12:44:10+00:00"
    }
   },
   {
