@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-08T08:11:13-03:00",
- "lido_em": "2026-12-08T07:57:12-03:00",
+ "atualizado_em": "2026-12-08T08:13:45-03:00",
+ "lido_em": "2026-12-08T08:13:44-03:00",
  "total": 16,
  "navios": [
   {
@@ -52,7 +52,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T10:52:15+00:00",
+    "visto_em": "2026-12-08T11:13:20+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -146,12 +146,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.3 mn)",
-    "lat": -23.8501,
-    "lon": -45.4438,
+    "lat": -23.8502,
+    "lon": -45.4437,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-08T10:57:11+00:00",
+    "visto_em": "2026-12-08T11:06:10+00:00",
     "sog": 0.3,
-    "rumo": 237,
+    "rumo": 247,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -274,7 +274,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca Anch., Argentina",
     "chegou": "2026-12-08T03:16+00:00",
-    "sog": 0.1,
+    "sog": 0.2,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
@@ -282,7 +282,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T10:39:49+00:00"
+    "visto_em": "2026-12-08T11:12:51+00:00"
    }
   },
   {
@@ -335,12 +335,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 6.4 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 7.0 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 6.4,
+    "sog": 7.0,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -348,7 +348,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T10:42:49+00:00"
+    "visto_em": "2026-12-08T11:13:51+00:00"
    }
   },
   {
@@ -414,12 +414,12 @@
   "saindo": [
    {
     "navio": "BANA",
-    "horario": "08/12 10:30"
+    "horario": "08/12 12:00"
    }
   ],
   "proximo": {
    "navio": "PACIFICA",
-   "horario": "08/12 12:00"
+   "horario": "08/12 15:00"
   },
   "depois": []
  },
