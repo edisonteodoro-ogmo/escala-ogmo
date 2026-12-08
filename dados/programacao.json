@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-08T02:55:04-03:00",
- "lido_em": "2026-12-08T02:40:50-03:00",
+ "atualizado_em": "2026-12-08T02:57:51-03:00",
+ "lido_em": "2026-12-08T02:57:51-03:00",
  "total": 16,
  "navios": [
   {
@@ -23,9 +23,9 @@
     "lat": -23.8116,
     "lon": -45.3974,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T05:27:10+00:00",
+    "visto_em": "2026-12-08T05:48:09+00:00",
     "sog": 0,
-    "rumo": 224,
+    "rumo": 223,
     "calado": 8.1,
     "imo": 8417625,
     "status_ais": "atracado",
@@ -52,7 +52,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T05:25:17+00:00",
+    "visto_em": "2026-12-08T05:55:15+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -149,9 +149,9 @@
     "lat": -23.8515,
     "lon": -45.4454,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-08T05:34:11+00:00",
-    "sog": 0.3,
-    "rumo": 41,
+    "visto_em": "2026-12-08T05:52:10+00:00",
+    "sog": 0.2,
+    "rumo": 28,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -174,12 +174,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.842,
-    "lon": -45.4298,
+    "lat": -23.8417,
+    "lon": -45.4299,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-08T05:43:32+00:00",
-    "sog": 0.1,
-    "rumo": 40,
+    "visto_em": "2026-12-08T05:55:32+00:00",
+    "sog": 0.2,
+    "rumo": 52,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -282,7 +282,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T05:24:53+00:00"
+    "visto_em": "2026-12-08T05:54:51+00:00"
    }
   },
   {
@@ -348,7 +348,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T05:11:53+00:00"
+    "visto_em": "2026-12-08T05:53:51+00:00"
    }
   },
   {
@@ -394,12 +394,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7154,
+    "lat": -23.7151,
     "lon": -45.2957,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-08T05:12:25+00:00",
-    "sog": 0.2,
-    "rumo": 74,
+    "visto_em": "2026-12-08T05:51:22+00:00",
+    "sog": 0,
+    "rumo": 92,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
