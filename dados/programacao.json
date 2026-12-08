@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T23:46:02-03:00",
+ "atualizado_em": "2026-12-07T23:48:31-03:00",
  "lido_em": "2026-12-07T23:43:16-03:00",
  "total": 16,
  "navios": [
@@ -52,7 +52,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T02:31:20+00:00",
+    "visto_em": "2026-12-08T02:43:21+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -174,9 +174,9 @@
     "lat": -23.8419,
     "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-08T02:34:28+00:00",
-    "sog": 0.1,
-    "rumo": 57,
+    "visto_em": "2026-12-08T02:46:27+00:00",
+    "sog": 0,
+    "rumo": 52,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -202,12 +202,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8455,
-    "lon": -45.4386,
+    "lat": -23.8452,
+    "lon": -45.4387,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-08T02:35:01+00:00",
+    "visto_em": "2026-12-08T02:44:02+00:00",
     "sog": 0.1,
-    "rumo": 58,
+    "rumo": 42,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -266,12 +266,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.1 nós · destino Bahia Blanca, Argentina",
+    "texto": "navegando a 1.6 nós · destino Bahia Blanca, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca, Argentina",
     "eta": "2026-12-08T03:01+00:00",
-    "sog": 8.1,
+    "sog": 1.6,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
@@ -279,7 +279,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T02:16:03+00:00"
+    "visto_em": "2026-12-08T02:48:31+00:00"
    }
   },
   {
@@ -332,7 +332,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
@@ -345,7 +345,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-07T22:16:03+00:00"
+    "visto_em": "2026-12-07T21:48:31+00:00"
    }
   },
   {
