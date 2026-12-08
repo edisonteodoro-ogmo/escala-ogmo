@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-08T07:32:44-03:00",
- "lido_em": "2026-12-08T07:23:36-03:00",
+ "atualizado_em": "2026-12-08T07:40:24-03:00",
+ "lido_em": "2026-12-08T07:40:24-03:00",
  "total": 16,
  "navios": [
   {
@@ -52,7 +52,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T10:16:18+00:00",
+    "visto_em": "2026-12-08T10:31:18+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -116,7 +116,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T04:07:45+00:00"
+    "visto_em": "2026-12-07T04:40:24+00:00"
    }
   },
   {
@@ -149,9 +149,9 @@
     "lat": -23.8502,
     "lon": -45.4437,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-08T10:27:09+00:00",
-    "sog": 0.1,
-    "rumo": 248,
+    "visto_em": "2026-12-08T10:30:10+00:00",
+    "sog": 0.3,
+    "rumo": 247,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -205,12 +205,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8448,
+    "lat": -23.8447,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-08T10:23:02+00:00",
+    "visto_em": "2026-12-08T10:38:04+00:00",
     "sog": 0,
-    "rumo": 244,
+    "rumo": 245,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -307,12 +307,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.2 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 9.7,
+    "sog": 9.2,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -320,7 +320,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T10:02:45+00:00"
+    "visto_em": "2026-12-08T10:38:24+00:00"
    }
   },
   {
