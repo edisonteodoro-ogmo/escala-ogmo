@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T06:37:22-03:00",
+ "atualizado_em": "2026-12-08T06:40:19-03:00",
  "lido_em": "2026-12-08T06:35:10-03:00",
  "total": 16,
  "navios": [
@@ -52,9 +52,9 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T09:19:15+00:00",
+    "visto_em": "2026-12-08T09:37:19+00:00",
     "sog": 0,
-    "rumo": 228,
+    "rumo": 227,
     "calado": 4.6,
     "imo": 9982938,
     "status_ais": "atracado",
@@ -174,12 +174,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8404,
-    "lon": -45.428,
+    "lat": -23.8407,
+    "lon": -45.4279,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-08T09:04:38+00:00",
-    "sog": 0.1,
-    "rumo": 240,
+    "visto_em": "2026-12-08T09:28:47+00:00",
+    "sog": 0,
+    "rumo": 250,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -274,7 +274,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca Anch., Argentina",
     "chegou": "2026-12-08T03:16+00:00",
-    "sog": 0.3,
+    "sog": 0.7,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
@@ -282,7 +282,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T09:06:47+00:00"
+    "visto_em": "2026-12-08T09:37:19+00:00"
    }
   },
   {
@@ -335,12 +335,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.0 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 13.2 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 13.0,
+    "sog": 13.2,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -348,7 +348,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T08:58:47+00:00"
+    "visto_em": "2026-12-08T09:39:19+00:00"
    }
   },
   {
