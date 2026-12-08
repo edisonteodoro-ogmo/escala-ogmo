@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T16:36:01-03:00",
+ "atualizado_em": "2026-12-08T17:00:32-03:00",
  "dias": [
   {
    "data": "2026-12-08",
@@ -45,6 +45,20 @@
    "data": "2026-12-09",
    "periodos": {
     "1": [
+     {
+      "req": 61683,
+      "navio": "MARAN LAMBADA",
+      "operador": "IRV",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P1 08/12 17:30"
+     },
      {
       "req": 61669,
       "navio": "PACIFICA",
