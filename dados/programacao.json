@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07T22:03:12-03:00",
- "lido_em": "2026-12-07T21:48:22-03:00",
+ "atualizado_em": "2026-12-07T22:06:28-03:00",
+ "lido_em": "2026-12-07T22:06:28-03:00",
  "total": 16,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8116,
     "lon": -45.3974,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T00:54:10+00:00",
+    "visto_em": "2026-12-08T01:03:10+00:00",
     "sog": 0,
     "rumo": 224,
     "calado": 8.1,
@@ -103,7 +103,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 20 h",
+    "texto": "sem sinal há 21 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "sog": 0.0,
@@ -113,7 +113,7 @@
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "-",
-    "visto_em": "2026-12-07T04:35:36+00:00"
+    "visto_em": "2026-12-07T04:06:28+00:00"
    }
   },
   {
@@ -174,9 +174,9 @@
     "lat": -23.8418,
     "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-08T00:43:24+00:00",
-    "sog": 0.1,
-    "rumo": 58,
+    "visto_em": "2026-12-08T01:04:24+00:00",
+    "sog": 0,
+    "rumo": 62,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
