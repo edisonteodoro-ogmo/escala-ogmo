@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T02:50:09-03:00",
+ "atualizado_em": "2026-12-08T02:55:04-03:00",
  "lido_em": "2026-12-08T02:40:50-03:00",
  "total": 16,
  "navios": [
@@ -103,7 +103,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 25 h",
+    "texto": "sem sinal há 26 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -116,7 +116,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T04:24:25+00:00"
+    "visto_em": "2026-12-07T03:55:04+00:00"
    }
   },
   {
@@ -307,12 +307,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.5 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.3 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T05:00+00:00",
-    "sog": 8.5,
+    "sog": 9.3,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -320,7 +320,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T05:23:25+00:00"
+    "visto_em": "2026-12-08T05:54:04+00:00"
    }
   },
   {
