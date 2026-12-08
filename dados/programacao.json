@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T21:00:38-03:00",
+ "atualizado_em": "2026-12-07T21:05:17-03:00",
  "lido_em": "2026-12-07T20:58:05-03:00",
  "total": 16,
  "navios": [
@@ -103,7 +103,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h",
+    "texto": "sem sinal há 20 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "sog": 0.0,
@@ -113,7 +113,7 @@
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "-",
-    "visto_em": "2026-12-07T04:33:10+00:00"
+    "visto_em": "2026-12-07T04:05:17+00:00"
    }
   },
   {
