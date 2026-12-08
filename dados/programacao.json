@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-08T06:40:19-03:00",
- "lido_em": "2026-12-08T06:35:10-03:00",
+ "atualizado_em": "2026-12-08T06:52:35-03:00",
+ "lido_em": "2026-12-08T06:52:35-03:00",
  "total": 16,
  "navios": [
   {
@@ -52,7 +52,7 @@
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-08T09:37:19+00:00",
+    "visto_em": "2026-12-08T09:52:26+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 4.6,
@@ -146,12 +146,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.3 mn)",
-    "lat": -23.8501,
-    "lon": -45.4438,
+    "lat": -23.85,
+    "lon": -45.4439,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-08T09:19:12+00:00",
-    "sog": 0.1,
-    "rumo": 241,
+    "visto_em": "2026-12-08T09:49:12+00:00",
+    "sog": 0,
+    "rumo": 236,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -174,12 +174,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8407,
+    "lat": -23.8408,
     "lon": -45.4279,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-08T09:28:47+00:00",
+    "visto_em": "2026-12-08T09:52:40+00:00",
     "sog": 0,
-    "rumo": 250,
+    "rumo": 256,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -376,7 +376,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T09:19:47+00:00"
+    "visto_em": "2026-12-08T09:49:35+00:00"
    }
   },
   {
