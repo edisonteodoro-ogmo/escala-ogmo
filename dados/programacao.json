@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T13:52:52-03:00",
+ "atualizado_em": "2026-12-08T13:55:40-03:00",
  "lido_em": "2026-12-08T13:43:02-03:00",
  "total": 15,
  "navios": [
@@ -16,8 +16,8 @@
     "link": "https://www.vesselfinder.com/?imo=7901265",
     "mmsi": "228439900",
     "nome_ais": "ANEMOS",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 0 mn)",
     "lat": -23.8105,
     "lon": -45.3972,
     "dist_mn": 0.2,
@@ -276,12 +276,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.9 nós · destino Palamos, Spain",
+    "texto": "navegando a 10.5 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
-    "eta": "2026-12-10T05:00+00:00",
-    "sog": 9.9,
+    "eta": "2026-12-10T04:30+00:00",
+    "sog": 10.5,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -289,7 +289,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T16:21:45+00:00"
+    "visto_em": "2026-12-08T16:54:40+00:00"
    }
   },
   {
@@ -362,7 +362,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 8 mn)",
+    "texto": "sem sinal há 5 h (última posição a 8 mn)",
     "lat": -23.7147,
     "lon": -45.2955,
     "dist_mn": 8.2,
