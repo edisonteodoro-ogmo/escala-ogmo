@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-08T15:33:26-03:00",
- "lido_em": "2026-12-08T15:18:36-03:00",
+ "atualizado_em": "2026-12-08T15:36:34-03:00",
+ "lido_em": "2026-12-08T15:36:34-03:00",
  "total": 14,
  "navios": [
   {
@@ -87,7 +87,7 @@
     "mmsi": "341515002",
     "nome_ais": "BLUE OCEAN A",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 3 mn)",
+    "texto": "sem sinal há 5 h (última posição a 3 mn)",
     "lat": -23.8499,
     "lon": -45.4438,
     "dist_mn": 3.3,
