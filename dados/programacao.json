@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T09:59:49-03:00",
+ "atualizado_em": "2026-12-08T10:02:17-03:00",
  "lido_em": "2026-12-08T09:52:52-03:00",
  "total": 16,
  "navios": [
@@ -413,7 +413,7 @@
   "saindo": [
    {
     "navio": "BANA",
-    "horario": "08/12 12:00"
+    "horario": "08/12 11:30"
    }
   ],
   "proximo": {
