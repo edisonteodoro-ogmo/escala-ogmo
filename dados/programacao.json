@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T16:25:39-03:00",
+ "atualizado_em": "2026-12-08T16:28:13-03:00",
  "lido_em": "2026-12-08T16:25:39-03:00",
  "total": 14,
  "navios": [
@@ -16,12 +16,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 12.2 nós",
+    "texto": "a caminho de São Sebastião a 12.3 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-09T20:00+00:00",
-    "sog": 12.2,
+    "sog": 12.3,
     "calado": "9.8 m",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
@@ -29,7 +29,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-08T18:56:37+00:00"
+    "visto_em": "2026-12-08T19:27:19+00:00"
    }
   },
   {
@@ -58,7 +58,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T03:56:37+00:00"
+    "visto_em": "2026-12-07T04:28:19+00:00"
    }
   },
   {
@@ -178,7 +178,7 @@
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Montevideo, Uruguay",
     "chegou": "2026-12-07T22:11+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.0 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-07T19:08+00:00",
@@ -186,7 +186,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T18:53:37+00:00"
+    "visto_em": "2026-12-08T19:27:19+00:00"
    }
   },
   {
@@ -352,6 +352,15 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "PACIFICA",
+    "horario": "09/12 15:00"
+   }
+  ]
+ },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
