@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T15:56:37-03:00",
+ "atualizado_em": "2026-12-08T15:59:02-03:00",
  "lido_em": "2026-12-08T15:51:39-03:00",
  "total": 14,
  "navios": [
@@ -250,12 +250,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.7 nós · destino Palamos, Spain",
+    "texto": "navegando a 10.0 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T04:30+00:00",
-    "sog": 10.7,
+    "sog": 10.0,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -263,7 +263,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T18:27:16+00:00"
+    "visto_em": "2026-12-08T18:58:02+00:00"
    }
   },
   {
@@ -336,7 +336,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 8 mn)",
+    "texto": "sem sinal há 7 h (última posição a 8 mn)",
     "lat": -23.7147,
     "lon": -45.2955,
     "dist_mn": 8.2,
