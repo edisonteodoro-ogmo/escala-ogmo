@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T13:35:11-03:00",
+ "atualizado_em": "2026-12-08T13:37:24-03:00",
  "lido_em": "2026-12-08T13:27:30-03:00",
  "total": 15,
  "navios": [
@@ -380,12 +380,6 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "BANA",
-    "horario": "08/12 11:30"
-   }
-  ],
   "proximo": {
    "navio": "PACIFICA",
    "horario": "08/12 13:30"
