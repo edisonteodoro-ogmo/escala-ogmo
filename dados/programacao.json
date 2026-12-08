@@ -1,37 +1,8 @@
 {
- "atualizado_em": "2026-12-08T14:57:05-03:00",
- "lido_em": "2026-12-08T14:45:39-03:00",
- "total": 15,
+ "atualizado_em": "2026-12-08T15:01:42-03:00",
+ "lido_em": "2026-12-08T15:01:41-03:00",
+ "total": 14,
  "navios": [
-  {
-   "nome": "ANEMOS",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "03/12/2026",
-   "carga": "CAFE",
-   "qtd": "600 t",
-   "operador": "PRONAVE",
-   "local": "ARMAZEM CDSS",
-   "situacao": "OPERANDO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=7901265",
-    "mmsi": "228439900",
-    "nome_ais": "ANEMOS",
-    "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 0 mn)",
-    "lat": -23.8105,
-    "lon": -45.3972,
-    "dist_mn": 0.2,
-    "visto_em": "2026-12-08T13:55:21+00:00",
-    "sog": 0,
-    "rumo": 227,
-    "calado": 4.6,
-    "imo": 9982938,
-    "status_ais": "atracado",
-    "destino": "BR SSO FR FEC",
-    "destino_aqui": true,
-    "eta": "2026-12-03T17:00+00:00"
-   }
-  },
   {
    "nome": "V ISALOS",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -253,7 +224,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T17:30:46+00:00"
+    "visto_em": "2026-12-08T17:30:48+00:00"
    }
   },
   {
@@ -307,12 +278,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.0 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 13.3 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 13.0,
+    "sog": 13.3,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -320,7 +291,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T17:31:46+00:00"
+    "visto_em": "2026-12-08T18:01:48+00:00"
    }
   },
   {
@@ -365,7 +336,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h (última posição a 8 mn)",
+    "texto": "sem sinal há 6 h (última posição a 8 mn)",
     "lat": -23.7147,
     "lon": -45.2955,
     "dist_mn": 8.2,
@@ -381,7 +352,7 @@
    }
   }
  ],
- "ais_navios": 12,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
