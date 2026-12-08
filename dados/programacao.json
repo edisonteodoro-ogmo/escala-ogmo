@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T13:58:38-03:00",
+ "atualizado_em": "2026-12-08T14:00:58-03:00",
  "lido_em": "2026-12-08T13:58:38-03:00",
  "total": 15,
  "navios": [
@@ -243,7 +243,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Bahia Blanca Anch., Argentina",
     "chegou": "2026-12-08T03:16+00:00",
-    "sog": 0.7,
+    "sog": 0.2,
     "calado": "5.8 m",
     "ultimo_porto": "Rio de Janeiro, Brazil",
     "saida": "2026-12-02T21:24+00:00",
@@ -251,7 +251,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T16:28:04+00:00"
+    "visto_em": "2026-12-08T16:57:58+00:00"
    }
   },
   {
@@ -304,12 +304,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.5 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 13.1 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 12.5,
+    "sog": 13.1,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -317,7 +317,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T16:29:04+00:00"
+    "visto_em": "2026-12-08T16:59:58+00:00"
    }
   },
   {
