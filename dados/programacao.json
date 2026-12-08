@@ -1,39 +1,8 @@
 {
- "atualizado_em": "2026-12-08T12:00:05-03:00",
- "lido_em": "2026-12-08T11:45:38-03:00",
- "total": 16,
+ "atualizado_em": "2026-12-08T12:02:55-03:00",
+ "lido_em": "2026-12-08T12:02:51-03:00",
+ "total": 15,
  "navios": [
-  {
-   "nome": "BANA",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "01/12/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "8.000 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "OPERANDO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=8417625",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-06T22:37+00:00",
-    "mmsi": "370141000",
-    "nome_ais": "BANA",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
-    "lat": -23.8116,
-    "lon": -45.3974,
-    "dist_mn": 0.2,
-    "visto_em": "2026-12-08T14:18:09+00:00",
-    "sog": 0,
-    "rumo": 224,
-    "calado": 8.1,
-    "imo": 8417625,
-    "status_ais": "atracado",
-    "destino": "BR SSO",
-    "destino_aqui": true,
-    "eta": "2026-12-01T12:00+00:00"
-   }
-  },
   {
    "nome": "ANEMOS",
    "faixa": "NAVIOS OPERANDO",
@@ -423,7 +392,7 @@
   },
   "depois": []
  },
- "ais_navios": 13,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
