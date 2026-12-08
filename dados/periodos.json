@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T09:08:17-03:00",
+ "atualizado_em": "2026-12-08T09:13:48-03:00",
  "dias": [
   {
    "data": "2026-12-08",
@@ -44,7 +44,19 @@
   {
    "data": "2026-12-09",
    "periodos": {
-    "1": [],
+    "1": [
+     {
+      "req": 61669,
+      "navio": "PACIFICA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
     "2": [],
     "3": [],
     "4": []
