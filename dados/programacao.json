@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T00:42:37-03:00",
+ "atualizado_em": "2026-12-08T00:44:55-03:00",
  "lido_em": "2026-12-08T00:32:39-03:00",
  "total": 16,
  "navios": [
@@ -75,7 +75,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 17 h",
+    "texto": "sem sinal há 18 h",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
@@ -88,7 +88,7 @@
     "mmsi": 538007973,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T10:13:17+00:00"
+    "visto_em": "2026-12-07T09:44:55+00:00"
    }
   },
   {
@@ -241,7 +241,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T03:13:17+00:00"
+    "visto_em": "2026-12-08T03:42:55+00:00"
    }
   },
   {
