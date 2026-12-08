@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T09:08:00-03:00",
+ "atualizado_em": "2026-12-08T09:10:53-03:00",
  "lido_em": "2026-12-08T09:02:38-03:00",
  "total": 16,
  "navios": [
@@ -146,12 +146,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.3 mn)",
-    "lat": -23.8501,
+    "lat": -23.85,
     "lon": -45.4438,
     "dist_mn": 3.3,
-    "visto_em": "2026-12-08T11:27:12+00:00",
-    "sog": 0.1,
-    "rumo": 237,
+    "visto_em": "2026-12-08T12:09:11+00:00",
+    "sog": 0.2,
+    "rumo": 232,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
