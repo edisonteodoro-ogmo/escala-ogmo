@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:20:27-03:00",
+ "atualizado_em": "2026-12-09T12:23:04-03:00",
  "lido_em": "2026-12-09T12:20:26-03:00",
  "total": 14,
  "navios": [
@@ -159,7 +159,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 2 dias",
+    "nome_ais": "TAIBA",
+    "link": "https://www.vesselfinder.com/?imo=7708807",
+    "destino": "Tuzla, Turkey",
+    "chegou": "2026-11-26T08:58+00:00",
+    "sog": 0.0,
+    "calado": "5.7 m",
+    "ultimo_porto": "Tuzla Anch., Turkey",
+    "saida": "2026-11-26T08:32+00:00",
+    "imo": 7708807,
+    "mmsi": 677098300,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-07T15:23:04+00:00"
+   }
   },
   {
    "nome": "S.ARAS",
@@ -181,7 +199,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 31 h",
+    "nome_ais": "YOSOR",
+    "link": "https://www.vesselfinder.com/?imo=7819113",
+    "destino": "Cartagena, Spain",
+    "eta": "2026-12-11T12:00+00:00",
+    "sog": 9.9,
+    "calado": "8.3 m",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-11-21T22:18+00:00",
+    "imo": 7819113,
+    "mmsi": 677031200,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-08T08:23:04+00:00"
+   }
   },
   {
    "nome": "YOSOR",
@@ -191,7 +227,25 @@
    "qtd": "5.500 UN",
    "operador": "PRONAVE",
    "local": "DIRETO",
-   "situacao": ""
+   "situacao": "",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 31 h",
+    "nome_ais": "YOSOR",
+    "link": "https://www.vesselfinder.com/?imo=7819113",
+    "destino": "Cartagena, Spain",
+    "eta": "2026-12-11T12:00+00:00",
+    "sog": 9.9,
+    "calado": "8.3 m",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-11-21T22:18+00:00",
+    "imo": 7819113,
+    "mmsi": 677031200,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-08T08:23:04+00:00"
+   }
   },
   {
    "nome": "BANA",
@@ -204,6 +258,9 @@
    "situacao": "",
    "marca": "novo",
    "ais": {
+    "link": "https://www.vesselfinder.com/?imo=8417625",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-12-08T14:54+00:00",
     "mmsi": "370141000",
     "nome_ais": "BANA",
     "situacao": "outro",
@@ -294,7 +351,7 @@
    }
   ]
  },
- "ais_navios": 6,
+ "ais_navios": 8,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
