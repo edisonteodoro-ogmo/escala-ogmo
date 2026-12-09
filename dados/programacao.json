@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:23:04-03:00",
+ "atualizado_em": "2026-12-09T12:25:39-03:00",
  "lido_em": "2026-12-09T12:20:26-03:00",
  "total": 14,
  "navios": [
@@ -288,7 +288,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 14 h",
+    "nome_ais": "BULLION TRADER",
+    "link": "https://www.vesselfinder.com/?imo=1093690",
+    "destino": "Portland, Oregon, United States (USA)",
+    "eta": "2026-12-16T22:00+00:00",
+    "sog": 11.5,
+    "calado": "7.3 m",
+    "ultimo_porto": "Acajutla, El Salvador",
+    "saida": "2026-12-05T07:03+00:00",
+    "imo": 1093690,
+    "mmsi": 548818000,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-09T01:25:39+00:00"
+   }
   },
   {
    "nome": "QUEENSLAND",
@@ -328,7 +346,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 6 dias",
+    "nome_ais": "ONEGO MISTRAL",
+    "link": "https://www.vesselfinder.com/?imo=9371919",
+    "destino": "Ehoala, Madagascar",
+    "eta": "2026-12-09T13:00+00:00",
+    "sog": 11.5,
+    "calado": "6.6 m",
+    "ultimo_porto": "Port Louis, Mauritius",
+    "saida": "2026-12-01T19:54+00:00",
+    "imo": 9371919,
+    "mmsi": 210203000,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-03T15:25:39+00:00"
+   }
   },
   {
    "nome": "APOGEE ENDEAVOUR",
@@ -339,7 +375,22 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "outro",
+    "texto": "atracado em Paranagua, Brazil",
+    "nome_ais": "APOGEE ENDEAVOUR",
+    "link": "https://www.vesselfinder.com/?imo=9553141",
+    "sog": 0.0,
+    "calado": "10.3 m",
+    "ultimo_porto": "Paranagua, Brazil",
+    "saida": "2026-12-08T18:27+00:00",
+    "imo": 9553141,
+    "mmsi": 372612000,
+    "status_ais": "atracado",
+    "visto_em": "2026-12-09T15:23:39+00:00"
+   }
   }
  ],
  "cais": {
@@ -351,7 +402,7 @@
    }
   ]
  },
- "ais_navios": 8,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
