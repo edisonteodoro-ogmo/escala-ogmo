@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:03:32-03:00",
+ "atualizado_em": "2026-12-09T12:08:23-03:00",
  "lido_em": "2026-12-09T12:03:32-03:00",
  "total": 14,
  "navios": [
@@ -58,7 +58,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T14:36:27+00:00"
+    "visto_em": "2026-12-07T15:08:23+00:00"
    }
   },
   {
@@ -116,12 +116,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8424,
-    "lon": -45.4292,
+    "lat": -23.8425,
+    "lon": -45.4291,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-09T14:38:29+00:00",
-    "sog": 0,
-    "rumo": 22,
+    "visto_em": "2026-12-09T15:08:29+00:00",
+    "sog": 0.2,
+    "rumo": 21,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -147,12 +147,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8458,
-    "lon": -45.4378,
+    "lat": -23.8455,
+    "lon": -45.4385,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-09T14:50:12+00:00",
-    "sog": 0.3,
-    "rumo": 38,
+    "visto_em": "2026-12-09T15:02:12+00:00",
+    "sog": 0.2,
+    "rumo": 48,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -186,7 +186,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T14:35:27+00:00"
+    "visto_em": "2026-12-09T15:03:23+00:00"
    }
   },
   {
@@ -202,13 +202,13 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "caminho",
-    "texto": "navegando a 11.8 nós, a 281 mn · sem destino declarado",
-    "lat": -22.1758,
-    "lon": -40.6387,
-    "dist_mn": 280.9,
-    "visto_em": "2026-12-09T12:23:10+00:00",
+    "texto": "navegando a 11.8 nós, a 251 mn · sem destino declarado",
+    "lat": -22.5634,
+    "lon": -41.0682,
+    "dist_mn": 250.6,
+    "visto_em": "2026-12-09T15:06:41+00:00",
     "sog": 11.8,
-    "rumo": 220,
+    "rumo": 224,
     "status_ais": "navegando"
    }
   },
@@ -263,12 +263,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 5.8 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.0 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T04:00+00:00",
-    "sog": 5.8,
+    "sog": 9.0,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -276,7 +276,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T14:34:27+00:00"
+    "visto_em": "2026-12-09T15:04:23+00:00"
    }
   },
   {
@@ -350,12 +350,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7152,
+    "lat": -23.7155,
     "lon": -45.2961,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-09T14:54:37+00:00",
-    "sog": 0.3,
-    "rumo": 111,
+    "visto_em": "2026-12-09T15:00:37+00:00",
+    "sog": 0.1,
+    "rumo": 75,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
