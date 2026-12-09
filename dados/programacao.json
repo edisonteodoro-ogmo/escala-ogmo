@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T09:01:18-03:00",
+ "atualizado_em": "2026-12-09T09:06:10-03:00",
  "lido_em": "2026-12-09T09:01:18-03:00",
  "total": 14,
  "navios": [
@@ -224,7 +224,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T11:33:27+00:00"
+    "visto_em": "2026-12-09T12:03:10+00:00"
    }
   },
   {
@@ -278,12 +278,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.2 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 9.0 nós · destino San Lorenzo, Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-05T11:00+00:00",
-    "sog": 9.2,
+    "sog": 9.0,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -291,7 +291,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T11:29:27+00:00"
+    "visto_em": "2026-12-09T12:05:10+00:00"
    }
   },
   {
