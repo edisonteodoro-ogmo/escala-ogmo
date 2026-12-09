@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T17:33:11-03:00",
+ "atualizado_em": "2026-12-09T18:05:11-03:00",
  "dias": [
   {
    "data": "2026-12-09",
@@ -73,18 +73,6 @@
     ],
     "3": [
      {
-      "req": 61701,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
       "req": 61705,
       "navio": "PACIFICA",
       "operador": "LOG LOGISTICA",
@@ -96,18 +84,6 @@
      }
     ],
     "4": [
-     {
-      "req": 61702,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
      {
       "req": 61704,
       "navio": "BLUE OCEAN A - CONSUMÍVEIS",
