@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:37:57-03:00",
+ "atualizado_em": "2026-12-09T12:40:47-03:00",
  "lido_em": "2026-12-09T12:37:56-03:00",
  "total": 14,
  "navios": [
@@ -90,12 +90,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8518,
-    "lon": -45.4457,
+    "lat": -23.8519,
+    "lon": -45.4456,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-09T15:28:09+00:00",
+    "visto_em": "2026-12-09T15:40:11+00:00",
     "sog": 0.2,
-    "rumo": 46,
+    "rumo": 37,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -142,7 +142,28 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=7615309",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-11-18T16:42+00:00",
+    "mmsi": "450430000",
+    "nome_ais": "WHITE PEARL",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "lat": -23.8455,
+    "lon": -45.4384,
+    "dist_mn": 2.9,
+    "visto_em": "2026-12-09T15:35:08+00:00",
+    "sog": 0,
+    "rumo": 23,
+    "calado": 5,
+    "imo": 7615309,
+    "status_ais": "fundeado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-11-18T16:00+00:00"
+   }
   },
   {
    "nome": "DRAWSKO",
@@ -153,7 +174,25 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "outro",
+    "texto": "atracado em Montevideo, Uruguay",
+    "nome_ais": "DRAWSKO",
+    "link": "https://www.vesselfinder.com/?imo=9393450",
+    "destino": "Montevideo, Uruguay",
+    "chegou": "2026-12-07T22:11+00:00",
+    "sog": 0.0,
+    "calado": "7.0 m",
+    "ultimo_porto": "Montevideo Anch., Uruguay",
+    "saida": "2026-12-07T19:08+00:00",
+    "imo": 9393450,
+    "mmsi": 256243000,
+    "status_ais": "atracado",
+    "destino_aqui": false,
+    "visto_em": "2026-12-09T15:39:47+00:00"
+   }
   },
   {
    "nome": "ADRIATIC ROSE",
@@ -164,7 +203,20 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "mmsi": "341277002",
+    "nome_ais": "MV:ADRIATIC ROSE",
+    "situacao": "caminho",
+    "texto": "navegando a 11.8 nós, a 251 mn · sem destino declarado",
+    "lat": -22.5634,
+    "lon": -41.0682,
+    "dist_mn": 250.6,
+    "visto_em": "2026-12-09T15:06:41+00:00",
+    "sog": 11.8,
+    "rumo": 224,
+    "status_ais": "navegando"
+   }
   },
   {
    "nome": "DISCOVERER",
@@ -231,7 +283,25 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "novo",
-   "fundeado": true
+   "fundeado": true,
+   "ais": {
+    "mmsi": "341460002",
+    "nome_ais": "DANUBE 1",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 8.1 mn)",
+    "lat": -23.7155,
+    "lon": -45.2961,
+    "dist_mn": 8.1,
+    "visto_em": "2026-12-09T15:00:37+00:00",
+    "sog": 0.1,
+    "rumo": 75,
+    "calado": 6.7,
+    "imo": 9190987,
+    "status_ais": "fundeado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-01T09:00+00:00"
+   }
   }
  ],
  "cais": {
@@ -243,7 +313,7 @@
    }
   ]
  },
- "ais_navios": 4,
+ "ais_navios": 8,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
