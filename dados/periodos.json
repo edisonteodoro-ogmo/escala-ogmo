@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T17:04:46-03:00",
+ "atualizado_em": "2026-12-09T17:33:11-03:00",
  "dias": [
   {
    "data": "2026-12-09",
@@ -17,7 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
-      "extra": "📍 sai 10/12 05:00",
+      "extra": "📍 sai 10/12 06:00",
       "cargas": [
        {
         "carga": "EMBARQUE RANCHO",
@@ -56,7 +56,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
-      "extra": "📍 sai 10/12 01:30",
+      "extra": "📍 sai 10/12 04:30",
       "obs": "TOTAL A SER MOVIMENTADO: RANCHO = 5.300 KGS TAMBORES = 7.942 KGS BALDES = 300 KGS TOTALIZANDO = 13.542 KGS"
      },
      {
@@ -183,6 +183,7 @@
       ],
       "rancho": true,
       "posicao": "P4",
+      "extra": "📍 sai 11/12 10:00",
       "cargas": [
        {
         "carga": "ENTREGA MATERIAL",
