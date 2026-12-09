@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-09T20:35:50-03:00",
- "lido_em": "2026-12-09T20:30:46-03:00",
+ "atualizado_em": "2026-12-09T20:46:03-03:00",
+ "lido_em": "2026-12-09T20:46:03-03:00",
  "total": 14,
  "navios": [
   {
@@ -22,12 +22,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.1 mn)",
-    "lat": -23.8868,
-    "lon": -45.5442,
+    "lat": -23.8863,
+    "lon": -45.5439,
     "dist_mn": 9.1,
-    "visto_em": "2026-12-09T22:48:27+00:00",
+    "visto_em": "2026-12-09T23:39:31+00:00",
     "sog": 0.1,
-    "rumo": 335,
+    "rumo": 308,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -86,6 +86,7 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
+   "cais": "10/12 02:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9045089",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -123,12 +124,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8419,
-    "lon": -45.4299,
+    "lat": -23.8417,
+    "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-09T23:23:44+00:00",
+    "visto_em": "2026-12-09T23:41:45+00:00",
     "sog": 0,
-    "rumo": 59,
+    "rumo": 77,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -365,12 +366,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7147,
-    "lon": -45.2959,
+    "lat": -23.715,
+    "lon": -45.2954,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-09T22:42:35+00:00",
-    "sog": 0.2,
-    "rumo": 127,
+    "visto_em": "2026-12-09T23:42:39+00:00",
+    "sog": 1.1,
+    "rumo": 73,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -387,7 +388,12 @@
     "navio": "PACIFICA",
     "horario": "10/12 01:00"
    }
-  ]
+  ],
+  "proximo": {
+   "navio": "BLUE OCEAN A",
+   "horario": "10/12 02:00"
+  },
+  "depois": []
  },
  "ais_navios": 12,
  "porto": {
