@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T13:34:39-03:00",
+ "atualizado_em": "2026-12-09T13:39:35-03:00",
  "lido_em": "2026-12-09T13:25:06-03:00",
  "total": 14,
  "navios": [
@@ -15,8 +15,8 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "situacao": "caminho",
+    "texto": "a caminho de São Sebastião a 10.9 nós",
     "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "destino": "Sao Sebastiao, Brazil",
@@ -29,7 +29,7 @@
     "mmsi": 538007973,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-09T10:09:28+00:00"
+    "visto_em": "2026-12-09T16:38:35+00:00"
    }
   },
   {
@@ -45,7 +45,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 2 dias",
+    "texto": "sem sinal há 3 dias",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -58,7 +58,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T16:09:28+00:00"
+    "visto_em": "2026-12-06T16:39:35+00:00"
    }
   },
   {
