@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T16:41:28-03:00",
+ "atualizado_em": "2026-12-09T17:04:46-03:00",
  "dias": [
   {
    "data": "2026-12-09",
@@ -170,6 +170,26 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61711,
+      "navio": "STI JARDINS",
+      "operador": "AQUARIUS",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P4",
+      "cargas": [
+       {
+        "carga": "ENTREGA MATERIAL",
+        "tons": 673,
+        "qtd": 1
+       }
+      ]
      }
     ],
     "3": [],
