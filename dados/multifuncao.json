@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T19:04:19-03:00",
+ "atualizado_em": "2026-12-09T19:09:33-03:00",
  "atual": "09/12 1h",
  "anterior": "09/12 19h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 13,
+   "agora": 14,
    "6h": 2,
-   "11h": 49
+   "11h": 48
   },
   "Arrumador": {
    "agora": 30,
@@ -804,7 +804,7 @@
    "num": 419,
    "nome": "ALEXANDRE GETULIO DOS SANTOS",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 50
   },
   {
