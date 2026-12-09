@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T06:58:57-03:00",
+ "atualizado_em": "2026-12-09T07:02:10-03:00",
  "lido_em": "2026-12-09T06:50:09-03:00",
  "total": 14,
  "navios": [
@@ -114,14 +114,14 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "velho",
-    "texto": "sem sinal há 20 h (última posição a 2 mn)",
-    "lat": -23.8404,
-    "lon": -45.4279,
-    "dist_mn": 2.3,
-    "visto_em": "2026-12-08T13:43:47+00:00",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 2.5 mn)",
+    "lat": -23.8424,
+    "lon": -45.4289,
+    "dist_mn": 2.5,
+    "visto_em": "2026-12-09T09:56:20+00:00",
     "sog": 0,
-    "rumo": 245,
+    "rumo": 4,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -306,12 +306,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.4 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 13.6 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 14.4,
+    "sog": 13.6,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -319,7 +319,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-08T20:18:30+00:00"
+    "visto_em": "2026-12-09T09:56:10+00:00"
    }
   },
   {
@@ -336,7 +336,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 21 h (última posição a 8 mn)",
+    "texto": "sem sinal há 22 h (última posição a 8 mn)",
     "lat": -23.7147,
     "lon": -45.2955,
     "dist_mn": 8.2,
