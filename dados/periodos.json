@@ -1,17 +1,42 @@
 {
- "atualizado_em": "2026-12-08T17:00:32-03:00",
+ "atualizado_em": "2026-12-09T07:02:26-03:00",
  "dias": [
   {
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "periodos": {
     "1": [
      {
-      "req": 61600,
-      "navio": "BANA-GADO",
-      "operador": "LOG LOGISTICA",
+      "req": 61683,
+      "navio": "MARAN LAMBADA",
+      "operador": "IRV",
       "ternos": 1,
       "categorias": [
        "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P1",
+      "extra": "📍 sai 10/12 04:00",
+      "cargas": [
+       {
+        "carga": "EMBARQUE RANCHO",
+        "tons": 4600,
+        "qtd": 1
+       },
+       {
+        "carga": "RETIRADA DTA'S",
+        "tons": 50,
+        "qtd": 1
+       }
+      ]
+     },
+     {
+      "req": 61669,
+      "navio": "PACIFICA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
        "Conferente",
        "Estivador"
       ],
@@ -20,7 +45,7 @@
     ],
     "2": [
      {
-      "req": 61668,
+      "req": 61684,
       "navio": "PACIFICA",
       "operador": "LOG LOGISTICA",
       "ternos": 1,
@@ -42,35 +67,9 @@
    }
   },
   {
-   "data": "2026-12-09",
+   "data": "2026-12-10",
    "periodos": {
-    "1": [
-     {
-      "req": 61683,
-      "navio": "MARAN LAMBADA",
-      "operador": "IRV",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "aguardando",
-      "extra": "📍 entra P1 08/12 17:30"
-     },
-     {
-      "req": 61669,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
+    "1": [],
     "2": [],
     "3": [],
     "4": []
