@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T08:03:26-03:00",
+ "atualizado_em": "2026-12-09T08:06:23-03:00",
  "lido_em": "2026-12-09T07:55:49-03:00",
  "total": 14,
  "navios": [
@@ -306,12 +306,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.1 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 14.3 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 14.1,
+    "sog": 14.3,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -319,7 +319,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T10:32:44+00:00"
+    "visto_em": "2026-12-09T11:01:23+00:00"
    }
   },
   {
