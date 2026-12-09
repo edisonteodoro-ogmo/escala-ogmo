@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T14:31:27-03:00",
+ "atualizado_em": "2026-12-09T14:56:07-03:00",
  "dias": [
   {
    "data": "2026-12-09",
@@ -71,8 +71,34 @@
       "rancho": false
      }
     ],
-    "3": [],
-    "4": []
+    "3": [
+     {
+      "req": 61701,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "4": [
+     {
+      "req": 61702,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
@@ -84,7 +110,20 @@
   {
    "data": "2026-12-10",
    "periodos": {
-    "1": [],
+    "1": [
+     {
+      "req": 61703,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
     "2": [],
     "3": [],
     "4": []
