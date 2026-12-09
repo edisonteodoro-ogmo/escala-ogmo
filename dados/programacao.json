@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T08:11:29-03:00",
+ "atualizado_em": "2026-12-09T08:23:09-03:00",
  "lido_em": "2026-12-09T08:11:29-03:00",
  "total": 14,
  "navios": [
@@ -88,12 +88,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8517,
-    "lon": -45.4457,
+    "lat": -23.8516,
+    "lon": -45.4459,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-09T11:02:10+00:00",
-    "sog": 0.1,
-    "rumo": 24,
+    "visto_em": "2026-12-09T11:14:11+00:00",
+    "sog": 0,
+    "rumo": 55,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -357,7 +357,7 @@
   "saindo": [
    {
     "navio": "PACIFICA",
-    "horario": "09/12 15:00"
+    "horario": "09/12 22:00"
    }
   ]
  },
