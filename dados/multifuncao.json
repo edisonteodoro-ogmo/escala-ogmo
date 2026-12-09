@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:59:03-03:00",
+ "atualizado_em": "2026-12-09T13:04:09-03:00",
  "atual": "09/12 13h",
  "anterior": "09/12 7h",
  "categorias": [
@@ -16,9 +16,9 @@
    "11h": 27
   },
   "Arrumador": {
-   "agora": 26,
+   "agora": 27,
    "6h": 20,
-   "11h": 16
+   "11h": 15
   },
   "Consertador": {
    "agora": 1,
@@ -486,7 +486,7 @@
    "num": 370,
    "nome": "MARCO AURELIO POMBO BOKERMAN",
    "cat": "Arrumador",
-   "st": "11h"
+   "st": "agora"
   },
   {
    "num": 371,
