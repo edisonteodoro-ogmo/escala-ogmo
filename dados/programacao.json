@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-09T14:53:37-03:00",
- "lido_em": "2026-12-09T14:48:07-03:00",
+ "atualizado_em": "2026-12-09T15:03:51-03:00",
+ "lido_em": "2026-12-09T15:03:51-03:00",
  "total": 14,
  "navios": [
   {
@@ -20,12 +20,12 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "caminho",
-    "texto": "navegando a 11.6 nós, a 15 mn · destino São Sebastião",
-    "lat": -23.9394,
-    "lon": -45.6314,
-    "dist_mn": 14.8,
-    "visto_em": "2026-12-09T17:52:21+00:00",
-    "sog": 11.6,
+    "texto": "navegando a 8.8 nós, a 13 mn · destino São Sebastião",
+    "lat": -23.9191,
+    "lon": -45.6038,
+    "dist_mn": 12.9,
+    "visto_em": "2026-12-09T18:02:50+00:00",
+    "sog": 8.8,
     "rumo": 50,
     "calado": 9.8,
     "imo": 9474254,
