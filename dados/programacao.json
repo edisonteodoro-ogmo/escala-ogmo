@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T12:43:25-03:00",
+ "atualizado_em": "2026-12-09T12:46:09-03:00",
  "lido_em": "2026-12-09T12:37:56-03:00",
  "total": 14,
  "navios": [
@@ -325,7 +325,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "movimento",
+    "texto": "navegando a 14.6 nós · destino Dumyat (Damietta), Egypt",
+    "nome_ais": "BALHA ONE",
+    "link": "https://www.vesselfinder.com/?imo=9336282",
+    "destino": "Dumyat (Damietta), Egypt",
+    "eta": "2026-12-14T10:00+00:00",
+    "sog": 14.6,
+    "calado": "7.6 m",
+    "ultimo_porto": "Vila do Conde, Brazil",
+    "saida": "2026-11-27T15:42+00:00",
+    "imo": 9336282,
+    "mmsi": 341573002,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-09T15:27:09+00:00"
+   }
   },
   {
    "nome": "DANUBE 1",
@@ -367,7 +385,7 @@
    }
   ]
  },
- "ais_navios": 11,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
