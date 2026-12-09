@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T09:27:42-03:00",
+ "atualizado_em": "2026-12-09T09:32:26-03:00",
  "lido_em": "2026-12-09T09:18:06-03:00",
  "total": 14,
  "navios": [
@@ -58,7 +58,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T12:01:18+00:00"
+    "visto_em": "2026-12-07T12:32:26+00:00"
    }
   },
   {
@@ -116,12 +116,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8423,
-    "lon": -45.4294,
+    "lat": -23.8424,
+    "lon": -45.4293,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-09T12:17:24+00:00",
-    "sog": 0.2,
-    "rumo": 32,
+    "visto_em": "2026-12-09T12:32:25+00:00",
+    "sog": 0,
+    "rumo": 26,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -186,7 +186,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T11:59:18+00:00"
+    "visto_em": "2026-12-09T12:29:26+00:00"
    }
   },
   {
@@ -197,7 +197,20 @@
    "qtd": "5.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "PROGRAMADO"
+   "situacao": "PROGRAMADO",
+   "ais": {
+    "mmsi": "341277002",
+    "nome_ais": "MV:ADRIATIC ROSE",
+    "situacao": "caminho",
+    "texto": "navegando a 11.8 nós, a 281 mn · sem destino declarado",
+    "lat": -22.1758,
+    "lon": -40.6387,
+    "dist_mn": 280.9,
+    "visto_em": "2026-12-09T12:23:10+00:00",
+    "sog": 11.8,
+    "rumo": 220,
+    "status_ais": "navegando"
+   }
   },
   {
    "nome": "DISCOVERER",
@@ -250,12 +263,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino Palamos, Spain",
+    "texto": "navegando a 9.8 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T04:30+00:00",
-    "sog": 9.7,
+    "sog": 9.8,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -263,7 +276,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T11:58:18+00:00"
+    "visto_em": "2026-12-09T12:27:26+00:00"
    }
   },
   {
@@ -337,12 +350,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7148,
+    "lat": -23.7151,
     "lon": -45.2961,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-09T12:09:49+00:00",
-    "sog": 0,
-    "rumo": 117,
+    "visto_em": "2026-12-09T12:21:35+00:00",
+    "sog": 0.4,
+    "rumo": 76,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -361,7 +374,7 @@
    }
   ]
  },
- "ais_navios": 11,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
