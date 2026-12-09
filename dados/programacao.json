@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T20:25:30-03:00",
+ "atualizado_em": "2026-12-09T20:28:15-03:00",
  "lido_em": "2026-12-09T20:14:50-03:00",
  "total": 14,
  "navios": [
@@ -275,12 +275,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.1 nós · destino Palamos, Spain",
+    "texto": "navegando a 6.4 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T04:00+00:00",
-    "sog": 9.1,
+    "sog": 6.4,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -288,7 +288,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T22:54:13+00:00"
+    "visto_em": "2026-12-09T23:27:15+00:00"
    }
   },
   {
@@ -309,7 +309,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -317,7 +317,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T22:51:13+00:00"
+    "visto_em": "2026-12-09T23:27:15+00:00"
    }
   },
   {
