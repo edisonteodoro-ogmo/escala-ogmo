@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T14:23:56-03:00",
+ "atualizado_em": "2026-12-10T14:58:34-03:00",
  "dias": [
   {
    "data": "2026-12-10",
@@ -58,6 +58,18 @@
       "req": 61725,
       "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
       "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     },
+     {
+      "req": 61768,
+      "navio": "BLUE OCEAN A - CONSUMÍVEIS",
+      "operador": "LOG LOGISTICA",
       "ternos": 1,
       "categorias": [
        "Arrumador",
