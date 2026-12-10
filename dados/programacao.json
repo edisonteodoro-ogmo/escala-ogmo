@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T12:34:04-03:00",
+ "atualizado_em": "2026-12-10T12:36:49-03:00",
  "lido_em": "2026-12-10T12:22:02-03:00",
  "total": 14,
  "navios": [
@@ -24,8 +24,8 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-10T15:21:20+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-10T15:30:22+00:00",
+    "sog": 0.1,
     "rumo": 44,
     "calado": 6.7,
     "imo": 9045089,
@@ -94,7 +94,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T08:06:30+00:00"
+    "visto_em": "2026-12-10T08:36:55+00:00"
    }
   },
   {
@@ -122,13 +122,13 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.84,
-    "lon": -45.4287,
-    "dist_mn": 2.3,
-    "visto_em": "2026-12-10T15:15:13+00:00",
-    "sog": 0.3,
-    "rumo": 196,
+    "texto": "fundeado na área do porto (a 2.4 mn)",
+    "lat": -23.841,
+    "lon": -45.4304,
+    "dist_mn": 2.4,
+    "visto_em": "2026-12-10T15:36:14+00:00",
+    "sog": 0.7,
+    "rumo": 104,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -155,12 +155,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8452,
+    "lat": -23.8455,
     "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-10T15:26:14+00:00",
+    "visto_em": "2026-12-10T15:35:15+00:00",
     "sog": 0.2,
-    "rumo": 137,
+    "rumo": 84,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -211,14 +211,14 @@
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
-    "situacao": "caminho",
-    "texto": "navegando a 0.7 nós, a 7 mn · destino São Sebastião",
-    "lat": -23.8724,
-    "lon": -45.4988,
+    "situacao": "fundeado",
+    "texto": "parado na área do porto (a 6.5 mn)",
+    "lat": -23.872,
+    "lon": -45.4987,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-10T15:25:23+00:00",
-    "sog": 0.7,
-    "rumo": 211,
+    "visto_em": "2026-12-10T15:30:12+00:00",
+    "sog": 0.4,
+    "rumo": 201,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "navegando",
@@ -313,7 +313,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -321,7 +321,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T15:03:30+00:00"
+    "visto_em": "2026-12-10T15:35:55+00:00"
    }
   },
   {
@@ -337,7 +337,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 21 h",
+    "texto": "sem sinal há 22 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -350,7 +350,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T18:06:30+00:00"
+    "visto_em": "2026-12-09T17:36:55+00:00"
    }
   },
   {
