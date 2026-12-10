@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10T10:38:23-03:00",
- "lido_em": "2026-12-10T10:23:36-03:00",
+ "atualizado_em": "2026-12-10T10:41:29-03:00",
+ "lido_em": "2026-12-10T10:41:29-03:00",
  "total": 14,
  "navios": [
   {
@@ -81,7 +81,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h",
+    "texto": "sem sinal há 6 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -94,7 +94,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T08:11:01+00:00"
+    "visto_em": "2026-12-10T07:41:35+00:00"
    }
   },
   {
@@ -158,9 +158,9 @@
     "lat": -23.8448,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-10T13:26:17+00:00",
-    "sog": 0.3,
-    "rumo": 194,
+    "visto_em": "2026-12-10T13:35:15+00:00",
+    "sog": 0,
+    "rumo": 193,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -308,7 +308,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -316,7 +316,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T13:09:01+00:00"
+    "visto_em": "2026-12-10T13:39:35+00:00"
    }
   },
   {
@@ -332,7 +332,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h",
+    "texto": "sem sinal há 20 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -345,7 +345,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T18:11:01+00:00"
+    "visto_em": "2026-12-09T17:41:35+00:00"
    }
   },
   {
