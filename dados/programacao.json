@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10T15:16:10-03:00",
- "lido_em": "2026-12-10T15:08:42-03:00",
+ "atualizado_em": "2026-12-10T20:02:48-03:00",
+ "lido_em": "2026-12-10T20:02:47-03:00",
  "total": 14,
  "navios": [
   {
@@ -19,8 +19,8 @@
     "saida": "2026-11-25T10:59+00:00",
     "mmsi": "341515002",
     "nome_ais": "BLUE OCEAN A",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h (última posição a 0 mn)",
     "lat": -23.8114,
     "lon": -45.3972,
     "dist_mn": 0.2,
@@ -46,14 +46,15 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
+   "cais": "11/12 17:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Petrobras 75, Brazil",
     "saida": "2026-12-05T04:11+00:00",
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 9.1 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h (última posição a 9 mn)",
     "lat": -23.8846,
     "lon": -45.5465,
     "dist_mn": 9.1,
@@ -121,14 +122,14 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.5 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h (última posição a 2 mn)",
     "lat": -23.8419,
     "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-10T17:48:17+00:00",
-    "sog": 0,
-    "rumo": 54,
+    "visto_em": "2026-12-10T18:18:18+00:00",
+    "sog": 0.1,
+    "rumo": 55,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -153,8 +154,8 @@
     "saida": "2026-11-18T16:42+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 5 h (última posição a 3 mn)",
     "lat": -23.8454,
     "lon": -45.4387,
     "dist_mn": 2.9,
@@ -208,17 +209,18 @@
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
    "marca": "novo",
+   "fundeado": true,
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8726,
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h (última posição a 7 mn)",
+    "lat": -23.8723,
     "lon": -45.4997,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-10T18:15:09+00:00",
-    "sog": 0,
-    "rumo": 77,
+    "visto_em": "2026-12-10T18:18:15+00:00",
+    "sog": 0.2,
+    "rumo": 71,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -367,8 +369,8 @@
    "ais": {
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.1 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 5 h (última posição a 8 mn)",
     "lat": -23.7154,
     "lon": -45.296,
     "dist_mn": 8.1,
@@ -389,9 +391,14 @@
   "saindo": [
    {
     "navio": "BLUE OCEAN A",
-    "horario": "12/12 14:00"
+    "horario": "11/12 16:00"
    }
-  ]
+  ],
+  "proximo": {
+   "navio": "V ISALOS",
+   "horario": "11/12 17:00"
+  },
+  "depois": []
  },
  "ais_navios": 12,
  "porto": {
