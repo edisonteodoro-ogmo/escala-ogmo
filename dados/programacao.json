@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T21:26:43-03:00",
+ "atualizado_em": "2026-12-09T21:29:27-03:00",
  "lido_em": "2026-12-09T21:17:20-03:00",
  "total": 14,
  "navios": [
@@ -156,12 +156,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8456,
+    "lat": -23.8457,
     "lon": -45.4384,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-09T23:35:10+00:00",
-    "sog": 0,
-    "rumo": 67,
+    "visto_em": "2026-12-10T00:29:14+00:00",
+    "sog": 0.1,
+    "rumo": 71,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -276,12 +276,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 6.4 nós · destino Palamos, Spain",
+    "texto": "navegando a 6.5 nós · destino Palamos, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Palamos, Spain",
     "eta": "2026-12-10T04:00+00:00",
-    "sog": 6.4,
+    "sog": 6.5,
     "calado": "12.0 m",
     "ultimo_porto": "Paranagua, Brazil",
     "saida": "2026-11-17T22:22+00:00",
@@ -289,7 +289,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T23:59:06+00:00"
+    "visto_em": "2026-12-10T00:29:27+00:00"
    }
   },
   {
@@ -318,7 +318,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T23:57:06+00:00"
+    "visto_em": "2026-12-10T00:27:27+00:00"
    }
   },
   {
