@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T04:26:02-03:00",
+ "atualizado_em": "2026-12-10T04:32:42-03:00",
  "lido_em": "2026-12-10T04:26:01-03:00",
  "total": 14,
  "navios": [
@@ -32,7 +32,7 @@
     "status_ais": "atracado",
     "destino": "BRSSO",
     "destino_aqui": true,
-    "eta": "2026-12-10T02:35+00:00"
+    "eta": "2026-12-10T02:50+00:00"
    }
   },
   {
@@ -55,11 +55,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.2 mn)",
     "lat": -23.8881,
-    "lon": -45.5464,
+    "lon": -45.5462,
     "dist_mn": 9.2,
-    "visto_em": "2026-12-10T07:03:35+00:00",
-    "sog": 0.1,
-    "rumo": 14,
+    "visto_em": "2026-12-10T07:24:34+00:00",
+    "sog": 0.2,
+    "rumo": 4,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -124,11 +124,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
     "lat": -23.842,
-    "lon": -45.4299,
+    "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-10T07:11:58+00:00",
+    "visto_em": "2026-12-10T07:30:00+00:00",
     "sog": 0,
-    "rumo": 54,
+    "rumo": 53,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
