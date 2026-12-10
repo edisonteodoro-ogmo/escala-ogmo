@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T10:07:59-03:00",
+ "atualizado_em": "2026-12-10T10:10:54-03:00",
  "lido_em": "2026-12-10T10:07:59-03:00",
  "total": 14,
  "navios": [
@@ -81,7 +81,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -94,7 +94,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T08:38:33+00:00"
+    "visto_em": "2026-12-10T08:11:01+00:00"
    }
   },
   {
@@ -308,7 +308,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -316,7 +316,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T12:36:33+00:00"
+    "visto_em": "2026-12-10T13:09:01+00:00"
    }
   },
   {
@@ -345,7 +345,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T17:38:33+00:00"
+    "visto_em": "2026-12-09T18:11:01+00:00"
    }
   },
   {
