@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T02:27:14-03:00",
+ "atualizado_em": "2026-12-10T02:38:00-03:00",
  "lido_em": "2026-12-10T02:14:59-03:00",
  "total": 14,
  "navios": [
@@ -22,12 +22,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.3 mn)",
-    "lat": -23.8872,
-    "lon": -45.5482,
+    "lat": -23.8874,
+    "lon": -45.548,
     "dist_mn": 9.3,
-    "visto_em": "2026-12-10T04:48:33+00:00",
-    "sog": 0.1,
-    "rumo": 68,
+    "visto_em": "2026-12-10T05:33:31+00:00",
+    "sog": 0.2,
+    "rumo": 59,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -93,17 +93,17 @@
     "saida": "2026-11-25T10:59+00:00",
     "mmsi": "341515002",
     "nome_ais": "BLUE OCEAN A",
-    "situacao": "caminho",
-    "texto": "navegando a 1.7 nós, a 0 mn · destino São Sebastião",
-    "lat": -23.8125,
-    "lon": -45.3968,
-    "dist_mn": 0.3,
-    "visto_em": "2026-12-10T05:23:12+00:00",
-    "sog": 1.7,
-    "rumo": 20,
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8115,
+    "lon": -45.3972,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-10T05:37:42+00:00",
+    "sog": 0,
+    "rumo": 44,
     "calado": 6.7,
     "imo": 9045089,
-    "status_ais": "navegando a vela",
+    "status_ais": "atracado",
     "destino": "BRSSO",
     "destino_aqui": true,
     "eta": "2026-11-18T22:30+00:00"
@@ -159,9 +159,9 @@
     "lat": -23.8452,
     "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-10T05:05:13+00:00",
+    "visto_em": "2026-12-10T05:35:13+00:00",
     "sog": 0.1,
-    "rumo": 50,
+    "rumo": 55,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -196,7 +196,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T05:04:22+00:00"
+    "visto_em": "2026-12-10T05:35:06+00:00"
    }
   },
   {
@@ -249,7 +249,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T05:06:22+00:00"
+    "visto_em": "2026-12-10T05:36:06+00:00"
    }
   },
   {
