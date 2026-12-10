@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T14:12:42-03:00",
+ "atualizado_em": "2026-12-10T14:15:26-03:00",
  "lido_em": "2026-12-10T14:00:45-03:00",
  "total": 14,
  "navios": [
@@ -195,7 +195,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T16:41:06+00:00"
+    "visto_em": "2026-12-10T17:10:32+00:00"
    }
   },
   {
@@ -384,15 +384,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "BLUE OCEAN A",
-    "horario": "12/12 14:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
