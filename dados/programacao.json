@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T22:23:10-03:00",
+ "atualizado_em": "2026-12-09T22:28:03-03:00",
  "lido_em": "2026-12-09T22:23:10-03:00",
  "total": 14,
  "navios": [
@@ -22,12 +22,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.1 mn)",
-    "lat": -23.8857,
-    "lon": -45.544,
+    "lat": -23.8856,
+    "lon": -45.5451,
     "dist_mn": 9.1,
-    "visto_em": "2026-12-10T00:48:35+00:00",
-    "sog": 0.1,
-    "rumo": 250,
+    "visto_em": "2026-12-10T01:18:35+00:00",
+    "sog": 0.2,
+    "rumo": 197,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -155,13 +155,13 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "texto": "fundeado na área do porto (a 3.0 mn)",
     "lat": -23.8457,
-    "lon": -45.4384,
-    "dist_mn": 2.9,
-    "visto_em": "2026-12-10T01:05:13+00:00",
-    "sog": 0.1,
-    "rumo": 66,
+    "lon": -45.4385,
+    "dist_mn": 3.0,
+    "visto_em": "2026-12-10T01:26:13+00:00",
+    "sog": 0.4,
+    "rumo": 79,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -196,7 +196,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T00:52:36+00:00"
+    "visto_em": "2026-12-10T01:28:09+00:00"
    }
   },
   {
@@ -249,7 +249,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T00:57:36+00:00"
+    "visto_em": "2026-12-10T01:27:09+00:00"
    }
   },
   {
