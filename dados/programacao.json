@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T04:15:17-03:00",
+ "atualizado_em": "2026-12-10T04:20:32-03:00",
  "lido_em": "2026-12-10T02:14:59-03:00",
  "total": 14,
  "navios": [
@@ -48,21 +48,21 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 3 dias",
+    "situacao": "caminho",
+    "texto": "a caminho de São Sebastião a 3.1 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-24T18:00+00:00",
-    "sog": 0.0,
+    "sog": 3.1,
     "calado": "7.0 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T06:48:43+00:00"
+    "visto_em": "2026-12-10T07:19:38+00:00"
    }
   },
   {
@@ -94,10 +94,10 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8115,
+    "lat": -23.8114,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-10T07:03:18+00:00",
+    "visto_em": "2026-12-10T07:18:20+00:00",
     "sog": 0,
     "rumo": 44,
     "calado": 6.7,
@@ -123,12 +123,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8419,
-    "lon": -45.43,
+    "lat": -23.842,
+    "lon": -45.4299,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-10T06:56:58+00:00",
+    "visto_em": "2026-12-10T07:11:58+00:00",
     "sog": 0,
-    "rumo": 57,
+    "rumo": 54,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -345,7 +345,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T17:48:43+00:00"
+    "visto_em": "2026-12-09T18:20:38+00:00"
    }
   },
   {
