@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T11:18:12-03:00",
+ "atualizado_em": "2026-12-10T11:28:13-03:00",
  "lido_em": "2026-12-10T11:15:33-03:00",
  "total": 14,
  "navios": [
@@ -212,14 +212,19 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "caminho",
-    "texto": "navegando a 9.4 nós, a 10 mn · sem destino declarado",
-    "lat": -23.956,
-    "lon": -45.4765,
-    "dist_mn": 9.7,
-    "visto_em": "2026-12-10T14:18:01+00:00",
-    "sog": 9.4,
-    "rumo": 303,
-    "status_ais": "navegando"
+    "texto": "navegando a 8.4 nós, a 9 mn · destino São Sebastião",
+    "lat": -23.9418,
+    "lon": -45.4975,
+    "dist_mn": 9.5,
+    "visto_em": "2026-12-10T14:28:11+00:00",
+    "sog": 8.4,
+    "rumo": 309,
+    "calado": 4.6,
+    "imo": 9115949,
+    "status_ais": "navegando",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-12-10T05:00+00:00"
    }
   },
   {
