@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T06:07:33-03:00",
+ "atualizado_em": "2026-12-10T06:19:30-03:00",
  "lido_em": "2026-12-10T06:05:00-03:00",
  "total": 14,
  "navios": [
@@ -24,7 +24,7 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-10T08:42:21+00:00",
+    "visto_em": "2026-12-10T09:15:18+00:00",
     "sog": 0,
     "rumo": 44,
     "calado": 6.7,
@@ -54,12 +54,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.1 mn)",
-    "lat": -23.8872,
-    "lon": -45.5447,
+    "lat": -23.8871,
+    "lon": -45.5446,
     "dist_mn": 9.1,
-    "visto_em": "2026-12-10T09:00:35+00:00",
-    "sog": 0.4,
-    "rumo": 310,
+    "visto_em": "2026-12-10T09:15:36+00:00",
+    "sog": 0.1,
+    "rumo": 297,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -195,7 +195,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T08:47:00+00:00"
+    "visto_em": "2026-12-10T09:16:30+00:00"
    }
   },
   {
@@ -248,7 +248,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T08:45:00+00:00"
+    "visto_em": "2026-12-10T09:18:30+00:00"
    }
   },
   {
