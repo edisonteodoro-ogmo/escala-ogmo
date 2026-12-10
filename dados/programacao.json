@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T09:33:30-03:00",
+ "atualizado_em": "2026-12-10T09:35:55-03:00",
  "lido_em": "2026-12-10T09:33:30-03:00",
  "total": 14,
  "navios": [
@@ -24,7 +24,7 @@
     "lat": -23.8114,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-10T12:24:19+00:00",
+    "visto_em": "2026-12-10T12:30:19+00:00",
     "sog": 0,
     "rumo": 44,
     "calado": 6.7,
@@ -123,12 +123,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.4 mn)",
-    "lat": -23.8413,
-    "lon": -45.4298,
+    "lat": -23.841,
+    "lon": -45.43,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-10T12:03:08+00:00",
-    "sog": 0.2,
-    "rumo": 71,
+    "visto_em": "2026-12-10T12:33:08+00:00",
+    "sog": 0,
+    "rumo": 119,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -212,13 +212,13 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "caminho",
-    "texto": "navegando a 11.5 nós, a 20 mn · sem destino declarado",
-    "lat": -24.0088,
-    "lon": -45.1178,
-    "dist_mn": 19.6,
-    "visto_em": "2026-12-10T12:23:02+00:00",
-    "sog": 11.5,
-    "rumo": 259,
+    "texto": "navegando a 11.4 nós, a 19 mn · sem destino declarado",
+    "lat": -24.0097,
+    "lon": -45.1241,
+    "dist_mn": 19.3,
+    "visto_em": "2026-12-10T12:24:51+00:00",
+    "sog": 11.4,
+    "rumo": 258,
     "status_ais": "navegando"
    }
   },
@@ -248,7 +248,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T12:03:18+00:00"
+    "visto_em": "2026-12-10T12:32:55+00:00"
    }
   },
   {
@@ -287,7 +287,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T12:01:18+00:00"
+    "visto_em": "2026-12-10T12:33:55+00:00"
    }
   },
   {
@@ -364,12 +364,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.1 mn)",
-    "lat": -23.7148,
-    "lon": -45.2959,
+    "lat": -23.7149,
+    "lon": -45.296,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-10T11:48:36+00:00",
-    "sog": 0.2,
-    "rumo": 134,
+    "visto_em": "2026-12-10T12:27:39+00:00",
+    "sog": 0.1,
+    "rumo": 96,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
