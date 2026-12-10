@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T04:47:04-03:00",
+ "atualizado_em": "2026-12-10T04:51:48-03:00",
  "lido_em": "2026-12-10T04:41:47-03:00",
  "total": 14,
  "navios": [
@@ -81,12 +81,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 3.1 nós",
+    "texto": "a caminho de São Sebastião a 12.6 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
-    "eta": "2026-12-24T18:00+00:00",
-    "sog": 3.1,
+    "eta": "2026-12-25T08:00+00:00",
+    "sog": 12.6,
     "calado": "7.0 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -94,7 +94,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T07:19:38+00:00"
+    "visto_em": "2026-12-10T07:50:48+00:00"
    }
   },
   {
@@ -332,7 +332,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 13 h",
+    "texto": "sem sinal há 14 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -345,7 +345,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T18:20:38+00:00"
+    "visto_em": "2026-12-09T17:51:48+00:00"
    }
   },
   {
