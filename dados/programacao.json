@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T11:34:01-03:00",
+ "atualizado_em": "2026-12-10T11:38:45-03:00",
  "lido_em": "2026-12-10T11:31:07-03:00",
  "total": 14,
  "navios": [
@@ -54,12 +54,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.1 mn)",
-    "lat": -23.8861,
+    "lat": -23.8859,
     "lon": -45.5445,
     "dist_mn": 9.1,
-    "visto_em": "2026-12-10T14:09:38+00:00",
-    "sog": 0.1,
-    "rumo": 259,
+    "visto_em": "2026-12-10T14:33:32+00:00",
+    "sog": 0.8,
+    "rumo": 251,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -195,7 +195,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T14:05:00+00:00"
+    "visto_em": "2026-12-10T14:34:45+00:00"
    }
   },
   {
@@ -212,13 +212,13 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "caminho",
-    "texto": "navegando a 8.4 nós, a 9 mn · destino São Sebastião",
-    "lat": -23.9418,
-    "lon": -45.4975,
-    "dist_mn": 9.5,
-    "visto_em": "2026-12-10T14:28:11+00:00",
-    "sog": 8.4,
-    "rumo": 309,
+    "texto": "navegando a 7.6 nós, a 8 mn · destino São Sebastião",
+    "lat": -23.9196,
+    "lon": -45.4994,
+    "dist_mn": 8.5,
+    "visto_em": "2026-12-10T14:38:32+00:00",
+    "sog": 7.6,
+    "rumo": 5,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "navegando",
