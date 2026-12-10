@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T00:05:53-03:00",
+ "atualizado_em": "2026-12-10T00:08:38-03:00",
  "lido_em": "2026-12-10T00:00:10-03:00",
  "total": 14,
  "navios": [
@@ -86,7 +86,6 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "10/12 02:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9045089",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -95,12 +94,12 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8517,
-    "lon": -45.4458,
+    "lat": -23.8519,
+    "lon": -45.4457,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-10T02:52:11+00:00",
-    "sog": 0.4,
-    "rumo": 31,
+    "visto_em": "2026-12-10T03:03:13+00:00",
+    "sog": 0.3,
+    "rumo": 35,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "fundeado",
@@ -213,7 +212,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 11 h (última posição a 251 mn)",
+    "texto": "sem sinal há 12 h (última posição a 251 mn)",
     "lat": -22.5634,
     "lon": -41.0682,
     "dist_mn": 250.6,
@@ -369,9 +368,9 @@
     "lat": -23.7152,
     "lon": -45.2959,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-10T02:42:36+00:00",
+    "visto_em": "2026-12-10T03:00:39+00:00",
     "sog": 0.2,
-    "rumo": 94,
+    "rumo": 97,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -381,20 +380,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "PACIFICA",
-    "horario": "10/12 01:00"
-   }
-  ],
-  "proximo": {
-   "navio": "BLUE OCEAN A",
-   "horario": "10/12 02:00"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
