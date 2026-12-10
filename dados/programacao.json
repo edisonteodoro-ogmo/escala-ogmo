@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T00:36:29-03:00",
+ "atualizado_em": "2026-12-10T00:41:25-03:00",
  "lido_em": "2026-12-10T00:34:05-03:00",
  "total": 14,
  "navios": [
@@ -62,7 +62,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-07T03:11:18+00:00"
+    "visto_em": "2026-12-07T03:41:25+00:00"
    }
   },
   {
@@ -156,12 +156,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.845,
-    "lon": -45.4387,
+    "lat": -23.8451,
+    "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-10T02:47:17+00:00",
+    "visto_em": "2026-12-10T03:35:14+00:00",
     "sog": 0.1,
-    "rumo": 52,
+    "rumo": 57,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -334,7 +334,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 9 h",
+    "texto": "sem sinal há 10 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -347,7 +347,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T18:11:18+00:00"
+    "visto_em": "2026-12-09T17:41:25+00:00"
    }
   },
   {
