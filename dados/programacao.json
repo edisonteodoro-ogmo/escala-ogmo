@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10T10:18:24-03:00",
- "lido_em": "2026-12-10T10:07:59-03:00",
+ "atualizado_em": "2026-12-10T10:23:36-03:00",
+ "lido_em": "2026-12-10T10:23:36-03:00",
  "total": 14,
  "navios": [
   {
@@ -379,15 +379,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "BLUE OCEAN A",
-    "horario": "12/12 14:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
