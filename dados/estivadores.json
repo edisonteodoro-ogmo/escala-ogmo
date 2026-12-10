@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T02:49:58-03:00",
+ "atualizado_em": "2026-12-10T06:29:33-03:00",
  "total": 64,
  "resumo": {
   "total": 64,
@@ -503,7 +503,7 @@
    "guin": null,
    "emp": 10,
    "pte": null,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 51,
@@ -593,7 +593,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 60,
