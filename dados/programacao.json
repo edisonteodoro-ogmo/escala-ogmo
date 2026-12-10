@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T14:18:56-03:00",
+ "atualizado_em": "2026-12-10T14:21:26-03:00",
  "lido_em": "2026-12-10T14:18:56-03:00",
  "total": 14,
  "navios": [
@@ -53,13 +53,13 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 9.1 mn)",
-    "lat": -23.8855,
-    "lon": -45.546,
-    "dist_mn": 9.1,
-    "visto_em": "2026-12-10T16:54:34+00:00",
-    "sog": 0.1,
-    "rumo": 193,
+    "texto": "fundeado na área do porto (a 9.2 mn)",
+    "lat": -23.8853,
+    "lon": -45.5467,
+    "dist_mn": 9.2,
+    "visto_em": "2026-12-10T17:18:33+00:00",
+    "sog": 0.2,
+    "rumo": 174,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -372,9 +372,9 @@
     "lat": -23.7154,
     "lon": -45.296,
     "dist_mn": 8.1,
-    "visto_em": "2026-12-10T17:03:38+00:00",
+    "visto_em": "2026-12-10T17:18:40+00:00",
     "sog": 0,
-    "rumo": 69,
+    "rumo": 70,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -384,6 +384,15 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "BLUE OCEAN A",
+    "horario": "12/12 14:00"
+   }
+  ]
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
