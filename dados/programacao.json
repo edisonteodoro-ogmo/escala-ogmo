@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T15:11:04-03:00",
+ "atualizado_em": "2026-12-10T15:13:32-03:00",
  "lido_em": "2026-12-10T15:08:42-03:00",
  "total": 14,
  "navios": [
@@ -94,7 +94,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T07:43:11+00:00"
+    "visto_em": "2026-12-10T08:13:32+00:00"
    }
   },
   {
@@ -313,7 +313,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "6.5 m",
     "ultimo_porto": "Recalada Anch., Argentina",
     "saida": "2026-12-08T08:44+00:00",
@@ -321,7 +321,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T17:42:11+00:00"
+    "visto_em": "2026-12-10T18:09:32+00:00"
    }
   },
   {
@@ -336,21 +336,21 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 24 h",
+    "situacao": "movimento",
+    "texto": "navegando a 14.8 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 13.7,
+    "sog": 14.8,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-09T17:43:11+00:00"
+    "visto_em": "2026-12-10T18:07:32+00:00"
    }
   },
   {
