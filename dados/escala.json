@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-09T19:01:22-03:00",
- "titulo": "09/12/2026 · 01/07",
- "imagem": "planilha/20261209_190122_952779.png",
+ "atualizado_em": "2026-12-10T06:29:16-03:00",
+ "titulo": "Atualização manual",
+ "imagem": "planilha/20261210_062916_201501.png",
  "historico": [
+  {
+   "quando": "2026-12-10T06:29:16-03:00",
+   "titulo": "Atualização manual",
+   "imagem": "planilha/20261210_062916_201501.png"
+  },
   {
    "quando": "2026-12-09T19:01:22-03:00",
    "titulo": "09/12/2026 · 01/07",
@@ -72,11 +77,6 @@
    "quando": "2026-12-06T09:17:55-03:00",
    "titulo": "06/12/2026 · 09/13",
    "imagem": "planilha/20261206_091755_617663.png"
-  },
-  {
-   "quando": "2026-12-06T09:15:55-03:00",
-   "titulo": "Atualização manual",
-   "imagem": "planilha/20261206_091555_774055.png"
   },
   {
    "quando": "2026-12-06T06:57:59-03:00",
