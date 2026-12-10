@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T20:02:48-03:00",
+ "atualizado_em": "2026-12-10T20:10:53-03:00",
  "lido_em": "2026-12-10T20:02:47-03:00",
  "total": 14,
  "navios": [
@@ -81,13 +81,13 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 10 h",
+    "situacao": "caminho",
+    "texto": "a caminho de São Sebastião a 11.7 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T08:00+00:00",
-    "sog": 11.9,
+    "sog": 11.7,
     "calado": "7.0 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -95,7 +95,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T08:13:32+00:00"
+    "visto_em": "2026-12-10T20:11:00+00:00"
    }
   },
   {
@@ -255,7 +255,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T18:09:04+00:00"
+    "visto_em": "2026-12-10T23:09:00+00:00"
    }
   },
   {
@@ -294,7 +294,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T18:10:04+00:00"
+    "visto_em": "2026-12-10T23:10:00+00:00"
    }
   },
   {
