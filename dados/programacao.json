@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T02:40:33-03:00",
+ "atualizado_em": "2026-12-10T02:43:09-03:00",
  "lido_em": "2026-12-10T02:14:59-03:00",
  "total": 14,
  "navios": [
@@ -86,7 +86,6 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "10/12 02:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9045089",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -380,14 +379,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "BLUE OCEAN A",
-   "horario": "10/12 02:00"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
