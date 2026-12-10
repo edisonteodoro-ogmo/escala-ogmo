@@ -1,102 +1,10 @@
 {
- "atualizado_em": "2026-12-09T23:55:30-03:00",
+ "atualizado_em": "2026-12-10T07:07:20-03:00",
  "dias": [
-  {
-   "data": "2026-12-09",
-   "periodos": {
-    "1": [
-     {
-      "req": 61683,
-      "navio": "MARAN LAMBADA",
-      "operador": "IRV",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 10/12 08:30"
-     },
-     {
-      "req": 61669,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [
-     {
-      "req": 61688,
-      "navio": "ELKA PARANA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P2",
-      "extra": "📍 sai 10/12 07:00"
-     },
-     {
-      "req": 61684,
-      "navio": "PACIFICA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "3": [],
-    "4": [
-     {
-      "req": 61704,
-      "navio": "BLUE OCEAN A - CONSUMÍVEIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-10",
    "periodos": {
     "1": [
-     {
-      "req": 61703,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
      {
       "req": 61708,
       "navio": "BLUE OCEAN A - CONSUMÍVEIS",
@@ -145,6 +53,21 @@
       ]
      }
     ],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-11",
+   "periodos": {
+    "1": [],
+    "2": [],
     "3": [],
     "4": []
    },
