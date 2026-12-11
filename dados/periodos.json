@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T14:58:41-03:00",
+ "atualizado_em": "2026-12-11T15:02:22-03:00",
  "dias": [
   {
    "data": "2026-12-11",
@@ -44,6 +44,20 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61796,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
      }
     ],
     "4": [
@@ -58,6 +72,20 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61798,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
      }
     ]
    },
@@ -83,6 +111,20 @@
        "Estivador"
       ],
       "rancho": false
+     },
+     {
+      "req": 61799,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
      }
     ],
     "2": [
@@ -107,10 +149,54 @@
        }
       ],
       "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 824 KG"
+     },
+     {
+      "req": 61800,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
      }
     ],
-    "3": [],
-    "4": []
+    "3": [
+     {
+      "req": 61801,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "4": [
+     {
+      "req": 61802,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ fundeado em São Sebastião",
+      "onde": true
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
