@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-11T12:06:04-03:00",
- "titulo": "Atualização manual",
- "imagem": "planilha/20261211_120604_719816.png",
+ "atualizado_em": "2026-12-11T12:56:08-03:00",
+ "titulo": "11/12/2026 · 13/19",
+ "imagem": "planilha/20261211_125608_743842.png",
  "historico": [
+  {
+   "quando": "2026-12-11T12:56:08-03:00",
+   "titulo": "11/12/2026 · 13/19",
+   "imagem": "planilha/20261211_125608_743842.png"
+  },
   {
    "quando": "2026-12-11T12:06:04-03:00",
    "titulo": "Atualização manual",
@@ -197,11 +202,6 @@
    "quando": "2026-11-30T19:00:58-03:00",
    "titulo": "30/11/2026 · 01/07",
    "imagem": "planilha/20261130_190058_264478.png"
-  },
-  {
-   "quando": "2026-11-30T18:58:03-03:00",
-   "titulo": "Planilha: período sem trabalho",
-   "imagem": "planilha/20261130_185803_670338.png"
   }
  ]
 }
