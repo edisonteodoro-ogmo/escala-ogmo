@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T11:59:50-03:00",
+ "atualizado_em": "2026-12-11T12:04:14-03:00",
  "atual": "11/12 7h",
  "anterior": "10/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 1,
+   "agora": 9,
    "6h": 8,
-   "11h": 55
+   "11h": 47
   },
   "Arrumador": {
    "agora": 16,
@@ -402,7 +402,7 @@
    "num": 357,
    "nome": "CARLOS APARECIDO DA SILVA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 19
   },
   {
@@ -415,7 +415,7 @@
    "num": 359,
    "nome": "JOSE MARIA DA SILVA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 20
   },
   {
@@ -531,7 +531,7 @@
    "num": 377,
    "nome": "GILMAR BAPTISTA DE OLIVEIRA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 29
   },
   {
@@ -557,7 +557,7 @@
    "num": 381,
    "nome": "ENOCH DIAS DE MOURA",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 31
   },
   {
@@ -570,7 +570,7 @@
    "num": 383,
    "nome": "MARCELINO MIGLIORINI",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 32
   },
   {
@@ -609,7 +609,7 @@
    "num": 389,
    "nome": "MARCOS ANTONIO DE SOUZA JANUARIO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 35
   },
   {
@@ -635,7 +635,7 @@
    "num": 393,
    "nome": "VITOR MIGLIORINI",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 37
   },
   {
@@ -648,7 +648,7 @@
    "num": 395,
    "nome": "JURANDIR RODRIGUES DE MORAIS",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 38
   },
   {
@@ -977,6 +977,5 @@
    "st": "11h",
    "est": 63
   }
- ],
- "sem_servico": true
+ ]
 }
