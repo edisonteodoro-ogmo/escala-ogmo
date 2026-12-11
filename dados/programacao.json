@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T00:40:58-03:00",
+ "atualizado_em": "2026-12-11T00:43:14-03:00",
  "lido_em": "2026-12-11T00:40:58-03:00",
  "total": 14,
  "navios": [
@@ -24,8 +24,8 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-11T03:09:19+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-11T03:33:18+00:00",
+    "sog": 0.1,
     "rumo": 44,
     "calado": 6.7,
     "imo": 9045089,
@@ -54,12 +54,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.3 mn)",
-    "lat": -23.8867,
+    "lat": -23.8866,
     "lon": -45.5484,
     "dist_mn": 9.3,
-    "visto_em": "2026-12-11T03:24:37+00:00",
-    "sog": 0.4,
-    "rumo": 81,
+    "visto_em": "2026-12-11T03:36:36+00:00",
+    "sog": 0.5,
+    "rumo": 84,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -353,25 +353,7 @@
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "fundeado": true,
-   "ais": {
-    "mmsi": "341460002",
-    "nome_ais": "DANUBE 1",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7152,
-    "lon": -45.2953,
-    "dist_mn": 8.2,
-    "visto_em": "2026-12-11T00:45:38+00:00",
-    "sog": 0.1,
-    "rumo": 72,
-    "calado": 6.7,
-    "imo": 9190987,
-    "status_ais": "fundeado",
-    "destino": "BR SSO",
-    "destino_aqui": true,
-    "eta": "2026-12-01T09:00+00:00"
-   }
+   "fundeado": true
   }
  ],
  "cais": {
@@ -388,7 +370,7 @@
   },
   "depois": []
  },
- "ais_navios": 12,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
