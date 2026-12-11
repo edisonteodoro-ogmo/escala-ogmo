@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T17:42:46-03:00",
+ "atualizado_em": "2026-12-11T17:52:27-03:00",
  "dias": [
   {
    "data": "2026-12-11",
@@ -32,62 +32,8 @@
       "rancho": false
      }
     ],
-    "3": [
-     {
-      "req": 61789,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
-      "req": 61796,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61794,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
-      "req": 61798,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
-      "onde": true
-     }
-    ]
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
