@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T13:06:15-03:00",
+ "atualizado_em": "2026-12-11T13:10:46-03:00",
  "lido_em": "2026-12-11T13:03:43-03:00",
  "total": 14,
  "navios": [
@@ -80,7 +80,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h",
+    "texto": "sem sinal há 20 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -93,7 +93,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:39:04+00:00"
+    "visto_em": "2026-12-10T20:10:46+00:00"
    }
   },
   {
@@ -234,12 +234,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.0 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 10.4 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
-    "eta": "2026-12-13T11:00+00:00",
-    "sog": 10.0,
+    "eta": "2026-12-13T12:00+00:00",
+    "sog": 10.4,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -247,7 +247,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T15:38:04+00:00"
+    "visto_em": "2026-12-11T16:09:46+00:00"
    }
   },
   {
@@ -272,20 +272,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 1.3 nós · destino Sete, France",
+    "texto": "navegando a 11.3 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 1.3,
+    "sog": 11.3,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
-    "saida": "2026-12-10T04:38+00:00",
+    "saida": "2026-12-11T15:40+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T15:38:04+00:00"
+    "visto_em": "2026-12-11T16:09:46+00:00"
    }
   },
   {
