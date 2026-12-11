@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T21:06:10-03:00",
+ "atualizado_em": "2026-12-10T21:13:47-03:00",
  "lido_em": "2026-12-10T21:06:10-03:00",
  "total": 14,
  "navios": [
@@ -56,11 +56,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.3 mn)",
     "lat": -23.8871,
-    "lon": -45.5483,
+    "lon": -45.5482,
     "dist_mn": 9.3,
-    "visto_em": "2026-12-10T23:45:37+00:00",
-    "sog": 0.9,
-    "rumo": 70,
+    "visto_em": "2026-12-11T00:12:37+00:00",
+    "sog": 0.3,
+    "rumo": 72,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -81,8 +81,8 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 11.7 nós",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -95,7 +95,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:43:14+00:00"
+    "visto_em": "2026-12-10T20:13:53+00:00"
    }
   },
   {
@@ -127,9 +127,9 @@
     "lat": -23.8418,
     "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-11T00:00:27+00:00",
+    "visto_em": "2026-12-11T00:12:27+00:00",
     "sog": 0,
-    "rumo": 61,
+    "rumo": 60,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -156,12 +156,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8455,
-    "lon": -45.4386,
+    "lat": -23.8454,
+    "lon": -45.4387,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-11T00:02:18+00:00",
+    "visto_em": "2026-12-11T00:08:17+00:00",
     "sog": 0.2,
-    "rumo": 70,
+    "rumo": 48,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -215,12 +215,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8727,
-    "lon": -45.4997,
+    "lat": -23.8726,
+    "lon": -45.4998,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-11T00:00:14+00:00",
-    "sog": 0.1,
-    "rumo": 74,
+    "visto_em": "2026-12-11T00:09:14+00:00",
+    "sog": 0.2,
+    "rumo": 80,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -255,7 +255,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T23:42:14+00:00"
+    "visto_em": "2026-12-11T00:12:53+00:00"
    }
   },
   {
@@ -294,7 +294,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-10T23:43:14+00:00"
+    "visto_em": "2026-12-11T00:12:53+00:00"
    }
   },
   {
