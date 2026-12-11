@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T18:30:46-03:00",
+ "atualizado_em": "2026-12-11T18:33:13-03:00",
  "lido_em": "2026-12-11T18:27:52-03:00",
  "total": 14,
  "navios": [
@@ -190,7 +190,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T20:58:51+00:00"
+    "visto_em": "2026-12-11T21:29:20+00:00"
    }
   },
   {
@@ -379,7 +379,7 @@
   "saindo": [
    {
     "navio": "BLUE OCEAN A",
-    "horario": "11/12 20:00"
+    "horario": "11/12 21:00"
    }
   ],
   "proximo": {
