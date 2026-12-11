@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T12:53:49-03:00",
+ "atualizado_em": "2026-12-11T12:58:51-03:00",
  "lido_em": "2026-12-11T12:46:58-03:00",
  "total": 14,
  "navios": [
@@ -45,7 +45,6 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "11/12 22:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Petrobras 75, Brazil",
@@ -374,20 +373,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "BLUE OCEAN A",
-    "horario": "11/12 21:00"
-   }
-  ],
-  "proximo": {
-   "navio": "V ISALOS",
-   "horario": "11/12 22:00"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
