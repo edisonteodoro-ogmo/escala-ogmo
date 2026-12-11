@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T00:08:15-03:00",
+ "atualizado_em": "2026-12-11T00:20:04-03:00",
  "lido_em": "2026-12-11T00:08:15-03:00",
  "total": 14,
  "navios": [
@@ -21,10 +21,10 @@
     "nome_ais": "BLUE OCEAN A",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8114,
+    "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-11T02:33:20+00:00",
+    "visto_em": "2026-12-11T03:09:19+00:00",
     "sog": 0,
     "rumo": 44,
     "calado": 6.7,
@@ -55,9 +55,9 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.3 mn)",
     "lat": -23.8868,
-    "lon": -45.5483,
+    "lon": -45.5484,
     "dist_mn": 9.3,
-    "visto_em": "2026-12-11T03:03:38+00:00",
+    "visto_em": "2026-12-11T03:18:37+00:00",
     "sog": 0.4,
     "rumo": 79,
     "calado": 9.8,
@@ -80,7 +80,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "texto": "sem sinal há 7 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -93,7 +93,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:49:17+00:00"
+    "visto_em": "2026-12-10T20:20:10+00:00"
    }
   },
   {
@@ -123,9 +123,9 @@
     "lat": -23.8418,
     "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-11T03:06:33+00:00",
+    "visto_em": "2026-12-11T03:15:33+00:00",
     "sog": 0,
-    "rumo": 66,
+    "rumo": 63,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -211,9 +211,9 @@
     "lat": -23.8727,
     "lon": -45.4997,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-11T03:03:13+00:00",
-    "sog": 0,
-    "rumo": 70,
+    "visto_em": "2026-12-11T03:15:11+00:00",
+    "sog": 0.1,
+    "rumo": 68,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -247,7 +247,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T02:48:17+00:00"
+    "visto_em": "2026-12-11T03:18:10+00:00"
    }
   },
   {
@@ -285,7 +285,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T02:46:17+00:00"
+    "visto_em": "2026-12-11T03:19:10+00:00"
    }
   },
   {
