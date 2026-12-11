@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T15:47:59-03:00",
+ "atualizado_em": "2026-12-11T15:50:25-03:00",
  "lido_em": "2026-12-11T15:47:59-03:00",
  "total": 14,
  "navios": [
@@ -24,9 +24,9 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-11T18:37:21+00:00",
+    "visto_em": "2026-12-11T18:49:19+00:00",
     "sog": 0,
-    "rumo": 43,
+    "rumo": 45,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "atracado",
@@ -123,9 +123,9 @@
     "lat": -23.8418,
     "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-11T18:37:00+00:00",
+    "visto_em": "2026-12-11T18:46:00+00:00",
     "sog": 0,
-    "rumo": 50,
+    "rumo": 51,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -152,11 +152,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
     "lat": -23.8454,
-    "lon": -45.4387,
+    "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-11T18:20:22+00:00",
+    "visto_em": "2026-12-11T18:41:23+00:00",
     "sog": 0,
-    "rumo": 54,
+    "rumo": 46,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -313,7 +313,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T18:18:08+00:00"
+    "visto_em": "2026-12-11T18:48:31+00:00"
    }
   },
   {
@@ -328,12 +328,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 1.8 nós · destino Dumyat (Damietta), Egypt",
+    "texto": "navegando a 1.7 nós · destino Dumyat (Damietta), Egypt",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
     "eta": "2026-12-14T10:00+00:00",
-    "sog": 1.8,
+    "sog": 1.7,
     "calado": "7.6 m",
     "ultimo_porto": "Vila do Conde, Brazil",
     "saida": "2026-11-27T15:42+00:00",
@@ -341,7 +341,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T18:15:08+00:00"
+    "visto_em": "2026-12-11T18:44:31+00:00"
    }
   },
   {
