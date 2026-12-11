@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T13:03:43-03:00",
+ "atualizado_em": "2026-12-11T13:06:15-03:00",
  "lido_em": "2026-12-11T13:03:43-03:00",
  "total": 14,
  "navios": [
@@ -24,7 +24,7 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-11T15:19:21+00:00",
+    "visto_em": "2026-12-11T15:55:20+00:00",
     "sog": 0,
     "rumo": 43,
     "calado": 6.7,
@@ -45,6 +45,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
+   "cais": "11/12 22:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Petrobras 75, Brazil",
@@ -120,11 +121,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
     "lat": -23.8418,
-    "lon": -45.4301,
+    "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-11T15:36:54+00:00",
-    "sog": 0.1,
-    "rumo": 59,
+    "visto_em": "2026-12-11T16:00:55+00:00",
+    "sog": 0,
+    "rumo": 54,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -207,12 +208,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8725,
-    "lon": -45.4998,
+    "lat": -23.8728,
+    "lon": -45.4994,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-11T15:00:17+00:00",
+    "visto_em": "2026-12-11T16:03:17+00:00",
     "sog": 0,
-    "rumo": 88,
+    "rumo": 1,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -373,6 +374,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "BLUE OCEAN A",
+    "horario": "11/12 21:00"
+   }
+  ],
+  "proximo": {
+   "navio": "V ISALOS",
+   "horario": "11/12 22:00"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
