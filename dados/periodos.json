@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T17:08:11-03:00",
+ "atualizado_em": "2026-12-11T17:42:46-03:00",
  "dias": [
   {
    "data": "2026-12-11",
@@ -128,28 +128,6 @@
      }
     ],
     "2": [
-     {
-      "req": 61786,
-      "navio": "ANGRA DOS REIS",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "aguardando",
-      "extra": "📍 entra P2 12/12 05:00",
-      "cargas": [
-       {
-        "carga": "EMBARQUE DTA'S",
-        "tons": 824,
-        "qtd": 0
-       }
-      ],
-      "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 824 KG"
-     },
      {
       "req": 61800,
       "navio": "V ISALOS",
