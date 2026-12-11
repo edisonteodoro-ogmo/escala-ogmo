@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T17:10:35-03:00",
+ "atualizado_em": "2026-12-11T17:20:46-03:00",
  "lido_em": "2026-12-11T17:10:35-03:00",
  "total": 14,
  "navios": [
@@ -54,12 +54,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.0 mn)",
-    "lat": -23.8845,
-    "lon": -45.5436,
+    "lat": -23.8843,
+    "lon": -45.5437,
     "dist_mn": 9.0,
-    "visto_em": "2026-12-11T20:03:42+00:00",
-    "sog": 0.4,
-    "rumo": 246,
+    "visto_em": "2026-12-11T20:12:41+00:00",
+    "sog": 0.1,
+    "rumo": 242,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -80,7 +80,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 23 h",
+    "texto": "sem sinal há 24 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -93,7 +93,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:50:36+00:00"
+    "visto_em": "2026-12-10T20:20:52+00:00"
    }
   },
   {
@@ -208,12 +208,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.5 mn)",
-    "lat": -23.8722,
-    "lon": -45.4973,
+    "lat": -23.8723,
+    "lon": -45.4974,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-11T20:06:21+00:00",
-    "sog": 0,
-    "rumo": 289,
+    "visto_em": "2026-12-11T20:18:11+00:00",
+    "sog": 0.2,
+    "rumo": 280,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -234,12 +234,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.4 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 9.3 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-13T12:00+00:00",
-    "sog": 9.4,
+    "sog": 9.3,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -247,7 +247,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T19:24:36+00:00"
+    "visto_em": "2026-12-11T20:19:52+00:00"
    }
   },
   {
@@ -272,12 +272,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.4 nós · destino Sete, France",
+    "texto": "navegando a 7.9 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 8.4,
+    "sog": 7.9,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
     "saida": "2026-12-11T15:40+00:00",
@@ -285,7 +285,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T19:50:36+00:00"
+    "visto_em": "2026-12-11T20:20:52+00:00"
    }
   },
   {
