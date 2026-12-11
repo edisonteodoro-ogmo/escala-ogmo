@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T17:52:06-03:00",
+ "atualizado_em": "2026-12-11T17:54:59-03:00",
  "lido_em": "2026-12-11T17:42:26-03:00",
  "total": 14,
  "navios": [
@@ -45,7 +45,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "12/12 01:00",
+   "cais": "12/12 01:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Petrobras 75, Brazil",
@@ -384,7 +384,7 @@
   ],
   "proximo": {
    "navio": "V ISALOS",
-   "horario": "12/12 01:00"
+   "horario": "12/12 01:30"
   },
   "depois": []
  },
