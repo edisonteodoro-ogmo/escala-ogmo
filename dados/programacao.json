@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T13:35:40-03:00",
+ "atualizado_em": "2026-12-11T13:42:40-03:00",
  "lido_em": "2026-12-11T13:35:40-03:00",
  "total": 14,
  "navios": [
@@ -24,9 +24,9 @@
     "lat": -23.8115,
     "lon": -45.3972,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-11T16:16:19+00:00",
+    "visto_em": "2026-12-11T16:40:21+00:00",
     "sog": 0,
-    "rumo": 44,
+    "rumo": 43,
     "calado": 6.7,
     "imo": 9045089,
     "status_ais": "atracado",
@@ -54,12 +54,12 @@
     "nome_ais": "V ISALOS",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 9.2 mn)",
-    "lat": -23.8849,
-    "lon": -45.5477,
+    "lat": -23.885,
+    "lon": -45.5475,
     "dist_mn": 9.2,
-    "visto_em": "2026-12-11T16:12:36+00:00",
-    "sog": 0.1,
-    "rumo": 151,
+    "visto_em": "2026-12-11T16:42:40+00:00",
+    "sog": 0,
+    "rumo": 166,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "fundeado",
@@ -93,7 +93,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:10:46+00:00"
+    "visto_em": "2026-12-10T20:42:40+00:00"
    }
   },
   {
@@ -120,12 +120,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8419,
-    "lon": -45.4299,
+    "lat": -23.8418,
+    "lon": -45.43,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-11T16:24:56+00:00",
+    "visto_em": "2026-12-11T16:36:56+00:00",
     "sog": 0,
-    "rumo": 47,
+    "rumo": 53,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -151,12 +151,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8453,
-    "lon": -45.4387,
+    "lat": -23.8452,
+    "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-11T16:29:26+00:00",
-    "sog": 0,
-    "rumo": 70,
+    "visto_em": "2026-12-11T16:41:23+00:00",
+    "sog": 0.2,
+    "rumo": 58,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -247,7 +247,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T16:09:46+00:00"
+    "visto_em": "2026-12-11T16:41:40+00:00"
    }
   },
   {
@@ -272,12 +272,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.3 nós · destino Sete, France",
+    "texto": "navegando a 9.1 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 11.3,
+    "sog": 9.1,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
     "saida": "2026-12-11T15:40+00:00",
@@ -285,7 +285,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T16:09:46+00:00"
+    "visto_em": "2026-12-11T16:41:40+00:00"
    }
   },
   {
