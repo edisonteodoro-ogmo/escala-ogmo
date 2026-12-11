@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-11T15:38:28-03:00",
- "lido_em": "2026-12-11T15:30:58-03:00",
+ "atualizado_em": "2026-12-11T15:47:59-03:00",
+ "lido_em": "2026-12-11T15:47:59-03:00",
  "total": 14,
  "navios": [
   {
@@ -93,7 +93,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:16:42+00:00"
+    "visto_em": "2026-12-10T20:47:59+00:00"
    }
   },
   {
@@ -234,12 +234,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.6 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 9.5 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-13T12:00+00:00",
-    "sog": 9.6,
+    "sog": 9.5,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -247,7 +247,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T18:15:42+00:00"
+    "visto_em": "2026-12-11T18:47:59+00:00"
    }
   },
   {
@@ -271,10 +271,12 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "navegando a 7.7 nós · sem destino declarado · último porto Palamos, Spain",
+    "situacao": "movimento",
+    "texto": "navegando a 7.7 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
+    "destino": "Sete, France",
+    "eta": "2026-12-12T03:00+00:00",
     "sog": 7.7,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
@@ -282,7 +284,8 @@
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "navegando",
-    "visto_em": "2026-12-11T18:15:42+00:00"
+    "destino_aqui": false,
+    "visto_em": "2026-12-11T18:47:59+00:00"
    }
   },
   {
