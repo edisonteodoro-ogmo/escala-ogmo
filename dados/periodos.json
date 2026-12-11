@@ -1,87 +1,6 @@
 {
- "atualizado_em": "2026-12-10T22:58:11-03:00",
+ "atualizado_em": "2026-12-11T12:00:43-03:00",
  "dias": [
-  {
-   "data": "2026-12-10",
-   "periodos": {
-    "1": [
-     {
-      "req": 61708,
-      "navio": "BLUE OCEAN A - CONSUMÍVEIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [
-     {
-      "req": 61710,
-      "navio": "BLUE OCEAN A - CONSUMÍVEIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
-      "req": 61711,
-      "navio": "STI JARDINS",
-      "operador": "AQUARIUS",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P4",
-      "extra": "📍 sai 11/12 12:30"
-     }
-    ],
-    "3": [
-     {
-      "req": 61725,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "4": [
-     {
-      "req": 61726,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-11",
    "periodos": {
@@ -99,6 +18,34 @@
       "rancho": false
      }
     ],
+    "2": [
+     {
+      "req": 61774,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "periodos": {
+    "1": [],
     "2": [],
     "3": [],
     "4": []
