@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10T21:50:54-03:00",
- "lido_em": "2026-12-10T21:41:03-03:00",
+ "atualizado_em": "2026-12-10T21:57:57-03:00",
+ "lido_em": "2026-12-10T21:57:53-03:00",
  "total": 14,
  "navios": [
   {
@@ -8,7 +8,7 @@
    "faixa": "NAVIOS OPERANDO",
    "previsao": "18/11/2026",
    "carga": "ANIMAIS VIVOS",
-   "qtd": "4.500 UN",
+   "qtd": "3.483 UN",
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "OPERANDO",
@@ -44,7 +44,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
-   "marca": "novo",
    "fundeado": true,
    "cais": "11/12 17:00",
    "ais": {
@@ -78,7 +77,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
@@ -106,8 +104,7 @@
    "qtd": "25.000 t",
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
-   "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "situacao": "PROGRAMADO"
   },
   {
    "nome": "QUEENSLAND",
@@ -118,7 +115,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "alterado",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -147,7 +143,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "novo",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=7615309",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -179,7 +174,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -208,7 +202,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "fundeado": true,
    "ais": {
     "mmsi": "341277002",
@@ -238,7 +231,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -277,7 +269,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -306,7 +297,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -335,7 +325,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
@@ -364,7 +353,6 @@
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "novo",
    "fundeado": true,
    "ais": {
     "mmsi": "341460002",
