@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T14:04:48-03:00",
+ "atualizado_em": "2026-12-11T14:58:41-03:00",
  "dias": [
   {
    "data": "2026-12-11",
@@ -32,8 +32,34 @@
       "rancho": false
      }
     ],
-    "3": [],
-    "4": []
+    "3": [
+     {
+      "req": 61789,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "4": [
+     {
+      "req": 61794,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
@@ -45,8 +71,44 @@
   {
    "data": "2026-12-12",
    "periodos": {
-    "1": [],
-    "2": [],
+    "1": [
+     {
+      "req": 61795,
+      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
+      "operador": "PRONAVE",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "2": [
+     {
+      "req": 61786,
+      "navio": "ANGRA DOS REIS",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P2 12/12 05:00",
+      "cargas": [
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 824,
+        "qtd": 0
+       }
+      ],
+      "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 824 KG"
+     }
+    ],
     "3": [],
     "4": []
    },
