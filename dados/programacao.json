@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T11:59:11-03:00",
+ "atualizado_em": "2026-12-11T12:06:59-03:00",
  "lido_em": "2026-12-11T11:59:10-03:00",
  "total": 14,
  "navios": [
@@ -80,7 +80,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h",
+    "texto": "sem sinal há 18 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -91,9 +91,9 @@
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
-    "status_ais": "navegando",
+    "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:21:52+00:00"
+    "visto_em": "2026-12-10T21:07:05+00:00"
    }
   },
   {
@@ -233,21 +233,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "atracado em Bahia Blanca, Argentina",
+    "situacao": "movimento",
+    "texto": "navegando a 11.5 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
-    "destino": "Bahia Blanca, Argentina",
-    "chegou": "2026-12-09T05:04+00:00",
-    "sog": 0.0,
-    "calado": "5.8 m",
-    "ultimo_porto": "Bahia Blanca Anch., Argentina",
-    "saida": "2026-12-09T00:45+00:00",
+    "destino": "San Nicolas, Argentina",
+    "eta": "2026-12-13T11:00+00:00",
+    "sog": 11.5,
+    "calado": "10.2 m",
+    "ultimo_porto": "Bahia Blanca, Argentina",
+    "saida": "2026-12-11T11:15+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
-    "status_ais": "atracado",
+    "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T04:18:52+00:00"
+    "visto_em": "2026-12-11T15:06:05+00:00"
    }
   },
   {
@@ -272,20 +272,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em Palamos, Spain",
+    "texto": "atracado em Palamos, Spain · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
-    "destino": "Palamos, Spain",
-    "chegou": "2026-12-10T04:38+00:00",
+    "destino": "Sete, France",
+    "eta": "2026-12-12T03:00+00:00",
     "sog": 0.0,
-    "calado": "12.0 m",
-    "ultimo_porto": "Paranagua, Brazil",
-    "saida": "2026-11-17T22:22+00:00",
+    "calado": "10.7 m",
+    "ultimo_porto": "Palamos, Spain",
+    "saida": "2026-12-10T04:38+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T04:20:52+00:00"
+    "visto_em": "2026-12-11T15:04:05+00:00"
    }
   },
   {
