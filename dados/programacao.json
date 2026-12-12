@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T10:28:25-03:00",
+ "atualizado_em": "2026-12-12T10:33:36-03:00",
  "lido_em": "2026-12-12T10:23:43-03:00",
  "total": 13,
  "navios": [
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8444,
-    "lon": -45.4364,
+    "lat": -23.8441,
+    "lon": -45.4365,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-12T13:23:28+00:00",
-    "sog": 0.4,
-    "rumo": 228,
+    "visto_em": "2026-12-12T13:29:28+00:00",
+    "sog": 0.1,
+    "rumo": 252,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.4 mn)",
-    "lat": -23.8718,
-    "lon": -45.4972,
+    "lat": -23.8721,
+    "lon": -45.4971,
     "dist_mn": 6.4,
-    "visto_em": "2026-12-12T12:54:24+00:00",
-    "sog": 0.4,
-    "rumo": 276,
+    "visto_em": "2026-12-12T13:30:21+00:00",
+    "sog": 0.1,
+    "rumo": 271,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -217,16 +217,16 @@
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
-    "eta": "2026-12-13T12:00+00:00",
+    "eta": "2026-12-13T14:00+00:00",
     "sog": 10.3,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
-    "status_ais": "navegando",
+    "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T01:03:44+00:00"
+    "visto_em": "2026-12-12T01:33:45+00:00"
    }
   },
   {
@@ -264,7 +264,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T13:02:44+00:00"
+    "visto_em": "2026-12-12T13:32:45+00:00"
    }
   },
   {
@@ -353,6 +353,15 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "V ISALOS",
+    "horario": "15/12 12:00"
+   }
+  ]
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
