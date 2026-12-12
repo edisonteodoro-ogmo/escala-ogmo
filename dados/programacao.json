@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T10:08:41-03:00",
+ "atualizado_em": "2026-12-12T10:13:28-03:00",
  "lido_em": "2026-12-12T10:08:41-03:00",
  "total": 13,
  "navios": [
@@ -338,12 +338,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7151,
-    "lon": -45.295,
+    "lat": -23.7153,
+    "lon": -45.2951,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-12T12:45:37+00:00",
+    "visto_em": "2026-12-12T13:12:38+00:00",
     "sog": 0.1,
-    "rumo": 102,
+    "rumo": 75,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
