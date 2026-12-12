@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T07:05:37-03:00",
+ "atualizado_em": "2026-12-12T07:08:06-03:00",
  "atual": "12/12 7h",
  "anterior": "11/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 19,
+   "agora": 20,
    "6h": 1,
-   "11h": 44
+   "11h": 43
   },
   "Arrumador": {
    "agora": 34,
@@ -583,7 +583,7 @@
    "num": 385,
    "nome": "JOSE CIRILO DO PRADO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 33
   },
   {
