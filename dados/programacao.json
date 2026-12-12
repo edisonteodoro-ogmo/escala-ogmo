@@ -1,40 +1,8 @@
 {
- "atualizado_em": "2026-12-11T21:22:42-03:00",
- "lido_em": "2026-12-11T21:08:17-03:00",
- "total": 14,
+ "atualizado_em": "2026-12-11T21:25:31-03:00",
+ "lido_em": "2026-12-11T21:25:27-03:00",
+ "total": 13,
  "navios": [
-  {
-   "nome": "BLUE OCEAN A",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "18/11/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "3.483 UN",
-   "operador": "PRONAVE",
-   "local": "DIRETO",
-   "situacao": "OPERANDO",
-   "marca": "alterado",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9045089",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-11T23:58+00:00",
-    "mmsi": "341515002",
-    "nome_ais": "BLUE OCEAN A",
-    "situacao": "caminho",
-    "texto": "navegando a 12.7 nós, a 3 mn · destino São Sebastião",
-    "lat": -23.8572,
-    "lon": -45.4368,
-    "dist_mn": 3.4,
-    "visto_em": "2026-12-12T00:21:03+00:00",
-    "sog": 12.7,
-    "rumo": 225,
-    "calado": 6.7,
-    "imo": 9045089,
-    "status_ais": "navegando",
-    "destino": "BRSSO",
-    "destino_aqui": true,
-    "eta": "2026-12-10T02:50+00:00"
-   }
-  },
   {
    "nome": "V ISALOS",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -382,7 +350,7 @@
   },
   "depois": []
  },
- "ais_navios": 12,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
