@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T11:43:34-03:00",
+ "atualizado_em": "2026-12-12T11:53:39-03:00",
  "lido_em": "2026-12-12T11:43:34-03:00",
  "total": 13,
  "navios": [
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8442,
-    "lon": -45.4362,
+    "lat": -23.8439,
+    "lon": -45.4363,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-12T14:41:31+00:00",
-    "sog": 0.4,
-    "rumo": 266,
+    "visto_em": "2026-12-12T14:53:32+00:00",
+    "sog": 0.3,
+    "rumo": 257,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -169,7 +169,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T14:20:36+00:00"
+    "visto_em": "2026-12-12T14:50:39+00:00"
    }
   },
   {
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.4 mn)",
-    "lat": -23.8722,
+    "lat": -23.8721,
     "lon": -45.4971,
     "dist_mn": 6.4,
-    "visto_em": "2026-12-12T14:18:24+00:00",
+    "visto_em": "2026-12-12T14:45:25+00:00",
     "sog": 0.1,
-    "rumo": 271,
+    "rumo": 267,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
