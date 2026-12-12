@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T21:10:59-03:00",
+ "atualizado_em": "2026-12-11T21:20:24-03:00",
  "lido_em": "2026-12-11T21:08:17-03:00",
  "total": 14,
  "navios": [
@@ -376,12 +376,6 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "BLUE OCEAN A",
-    "horario": "11/12 20:45"
-   }
-  ],
   "proximo": {
    "navio": "V ISALOS",
    "horario": "12/12 01:30"
