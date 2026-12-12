@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T17:07:39-03:00",
+ "atualizado_em": "2026-12-12T17:09:52-03:00",
  "lido_em": "2026-12-12T17:07:39-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-12T19:39:14+00:00",
+    "visto_em": "2026-12-12T20:03:16+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -75,7 +75,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 240 mn)",
+    "texto": "sem sinal há 8 h (última posição a 240 mn)",
     "lat": -27.0172,
     "lon": -48.0463,
     "dist_mn": 240.1,
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.844,
-    "lon": -45.4362,
+    "lat": -23.8441,
+    "lon": -45.4361,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-12T19:05:30+00:00",
-    "sog": 0.2,
-    "rumo": 245,
+    "visto_em": "2026-12-12T20:05:33+00:00",
+    "sog": 0.1,
+    "rumo": 233,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -169,7 +169,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T19:32:43+00:00"
+    "visto_em": "2026-12-12T20:08:52+00:00"
    }
   },
   {
