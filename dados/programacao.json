@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T11:03:50-03:00",
+ "atualizado_em": "2026-12-12T11:08:23-03:00",
  "lido_em": "2026-12-12T10:56:26-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-12T13:51:13+00:00",
+    "visto_em": "2026-12-12T14:03:12+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 9.8,
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8396,
+    "lat": -23.8397,
     "lon": -45.4272,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-12T13:55:34+00:00",
+    "visto_em": "2026-12-12T14:04:35+00:00",
     "sog": 0,
-    "rumo": 235,
+    "rumo": 240,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8441,
-    "lon": -45.4365,
+    "lat": -23.8444,
+    "lon": -45.4364,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-12T13:29:28+00:00",
-    "sog": 0.1,
-    "rumo": 252,
+    "visto_em": "2026-12-12T13:56:28+00:00",
+    "sog": 0.3,
+    "rumo": 225,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T13:35:28+00:00"
+    "visto_em": "2026-12-12T14:05:30+00:00"
    }
   },
   {
@@ -307,7 +307,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 15 h",
+    "texto": "sem sinal há 16 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -320,7 +320,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T22:36:28+00:00"
+    "visto_em": "2026-12-11T22:08:30+00:00"
    }
   },
   {
@@ -338,12 +338,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7152,
-    "lon": -45.2951,
+    "lat": -23.715,
+    "lon": -45.2952,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-12T13:45:37+00:00",
+    "visto_em": "2026-12-12T13:57:38+00:00",
     "sog": 0,
-    "rumo": 83,
+    "rumo": 97,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
