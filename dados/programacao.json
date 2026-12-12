@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T00:09:56-03:00",
+ "atualizado_em": "2026-12-12T00:15:20-03:00",
  "lido_em": "2026-12-12T00:07:02-03:00",
  "total": 13,
  "navios": [
@@ -268,20 +268,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "fundeado em San Lorenzo Anch., Argentina",
+    "texto": "navegando a 3.1 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
-    "destino": "San Lorenzo Anch., Argentina",
-    "chegou": "2026-12-09T17:51+00:00",
-    "sog": 0.3,
+    "sog": 3.1,
     "calado": "6.5 m",
-    "ultimo_porto": "Recalada Anch., Argentina",
-    "saida": "2026-12-08T08:44+00:00",
+    "ultimo_porto": "San Lorenzo Anch., Argentina",
+    "saida": "2026-12-12T02:53+00:00",
     "imo": 9474204,
     "mmsi": 538010087,
-    "status_ais": "fundeado",
-    "destino_aqui": false,
-    "visto_em": "2026-12-12T02:42:51+00:00"
+    "status_ais": "navegando",
+    "visto_em": "2026-12-12T03:15:20+00:00"
    }
   },
   {
@@ -296,7 +293,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -309,7 +306,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T22:43:51+00:00"
+    "visto_em": "2026-12-11T22:15:20+00:00"
    }
   },
   {
