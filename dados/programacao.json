@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T06:02:16-03:00",
+ "atualizado_em": "2026-12-12T06:11:49-03:00",
  "lido_em": "2026-12-12T06:02:16-03:00",
  "total": 13,
  "navios": [
@@ -89,7 +89,7 @@
     "lat": -23.8396,
     "lon": -45.4273,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-12T08:49:25+00:00",
+    "visto_em": "2026-12-12T09:10:26+00:00",
     "sog": 0,
     "rumo": 245,
     "calado": 7.7,
@@ -156,7 +156,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T08:32:24+00:00"
+    "visto_em": "2026-12-12T09:08:56+00:00"
    }
   },
   {
@@ -174,12 +174,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.4 mn)",
-    "lat": -23.872,
+    "lat": -23.8719,
     "lon": -45.4972,
     "dist_mn": 6.4,
-    "visto_em": "2026-12-12T08:39:19+00:00",
+    "visto_em": "2026-12-12T09:06:22+00:00",
     "sog": 0,
-    "rumo": 274,
+    "rumo": 281,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -325,12 +325,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7144,
+    "lat": -23.7145,
     "lon": -45.2941,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-12T08:57:39+00:00",
-    "sog": 0.2,
-    "rumo": 191,
+    "visto_em": "2026-12-12T09:00:38+00:00",
+    "sog": 0,
+    "rumo": 195,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
