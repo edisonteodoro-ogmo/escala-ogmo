@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T11:30:45-03:00",
+ "atualizado_em": "2026-12-12T11:33:13-03:00",
  "lido_em": "2026-12-12T11:28:32-03:00",
  "total": 13,
  "navios": [
@@ -100,11 +100,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.8397,
-    "lon": -45.4272,
+    "lon": -45.4271,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-12T14:19:36+00:00",
+    "visto_em": "2026-12-12T14:28:36+00:00",
     "sog": 0,
-    "rumo": 247,
+    "rumo": 245,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
