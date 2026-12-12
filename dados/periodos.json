@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T17:20:22-03:00",
+ "atualizado_em": "2026-12-12T17:25:36-03:00",
  "dias": [
   {
    "data": "2026-12-12",
@@ -80,6 +80,18 @@
    "data": "2026-12-13",
    "periodos": {
     "1": [
+     {
+      "req": 61819,
+      "navio": "Baltic Champion",
+      "operador": "PONTOS",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     },
      {
       "req": 61803,
       "navio": "V ISALOS",
