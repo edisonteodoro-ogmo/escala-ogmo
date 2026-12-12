@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T21:57:35-03:00",
+ "atualizado_em": "2026-12-11T22:02:01-03:00",
  "lido_em": "2026-12-11T21:57:35-03:00",
  "total": 13,
  "navios": [
@@ -13,7 +13,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "12/12 01:30",
+   "cais": "12/12 01:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Petrobras 75, Brazil",
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:30:23+00:00"
+    "visto_em": "2026-12-10T21:02:07+00:00"
    }
   },
   {
@@ -202,12 +202,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.3 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 10.2 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-13T12:00+00:00",
-    "sog": 10.3,
+    "sog": 10.2,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -215,7 +215,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T00:29:23+00:00"
+    "visto_em": "2026-12-12T01:00:07+00:00"
    }
   },
   {
@@ -240,12 +240,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.3 nós · destino Sete, France",
+    "texto": "navegando a 9.8 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 9.3,
+    "sog": 9.8,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
     "saida": "2026-12-11T15:40+00:00",
@@ -253,7 +253,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T00:30:23+00:00"
+    "visto_em": "2026-12-12T01:02:07+00:00"
    }
   },
   {
@@ -346,7 +346,7 @@
   "fonte": "praticagem",
   "proximo": {
    "navio": "V ISALOS",
-   "horario": "12/12 01:30"
+   "horario": "12/12 01:00"
   },
   "depois": []
  },
