@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T07:00:31-03:00",
+ "atualizado_em": "2026-12-12T07:02:44-03:00",
  "atual": "12/12 7h",
  "anterior": "11/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 19,
+   "agora": 20,
    "6h": 1,
-   "11h": 44
+   "11h": 43
   },
   "Arrumador": {
    "agora": 34,
@@ -209,7 +209,7 @@
    "num": 327,
    "nome": "SANDRO DOS SANTOS FAUSTINO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 6
   },
   {
