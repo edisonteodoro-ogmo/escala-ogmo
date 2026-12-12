@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-12T07:08:16-03:00",
- "titulo": "Planilha: troca na Multifunção",
- "imagem": "planilha/20261212_070816_097281.png",
+ "atualizado_em": "2026-12-12T12:57:07-03:00",
+ "titulo": "12/12/2026 · 13/19",
+ "imagem": "planilha/20261212_125707_400016.png",
  "historico": [
+  {
+   "quando": "2026-12-12T12:57:07-03:00",
+   "titulo": "12/12/2026 · 13/19",
+   "imagem": "planilha/20261212_125707_400016.png"
+  },
   {
    "quando": "2026-12-12T07:08:16-03:00",
    "titulo": "Planilha: troca na Multifunção",
@@ -197,11 +202,6 @@
    "quando": "2026-12-02T12:55:54-03:00",
    "titulo": "02/12/2026 · 13/19",
    "imagem": "planilha/20261202_125554_880871.png"
-  },
-  {
-   "quando": "2026-12-02T06:58:53-03:00",
-   "titulo": "Planilha: período sem trabalho",
-   "imagem": "planilha/20261202_065853_630739.png"
   }
  ]
 }
