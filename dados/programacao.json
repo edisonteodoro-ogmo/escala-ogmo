@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T10:03:44-03:00",
+ "atualizado_em": "2026-12-12T10:06:07-03:00",
  "lido_em": "2026-12-12T09:52:16-03:00",
  "total": 13,
  "navios": [
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T12:32:44+00:00"
+    "visto_em": "2026-12-12T13:03:07+00:00"
    }
   },
   {
@@ -307,7 +307,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 14 h",
+    "texto": "sem sinal há 15 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -320,7 +320,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T22:34:44+00:00"
+    "visto_em": "2026-12-11T22:06:07+00:00"
    }
   },
   {
