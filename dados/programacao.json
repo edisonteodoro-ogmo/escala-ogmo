@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T01:02:49-03:00",
+ "atualizado_em": "2026-12-12T01:05:08-03:00",
  "lido_em": "2026-12-12T00:55:35-03:00",
  "total": 13,
  "navios": [
@@ -16,8 +16,8 @@
    "cais": "12/12 01:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "ultimo_porto": "Petrobras 75, Brazil",
-    "saida": "2026-12-05T04:11+00:00",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-12-12T03:48+00:00",
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "caminho",
