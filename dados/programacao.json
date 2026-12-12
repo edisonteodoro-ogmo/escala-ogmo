@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T01:39:52-03:00",
+ "atualizado_em": "2026-12-12T01:42:27-03:00",
  "lido_em": "2026-12-12T01:30:32-03:00",
  "total": 13,
  "navios": [
@@ -215,7 +215,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T01:10:33+00:00"
+    "visto_em": "2026-12-12T01:42:27+00:00"
    }
   },
   {
@@ -240,12 +240,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 3.8 nós · destino Sete, France",
+    "texto": "navegando a 4.7 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 3.8,
+    "sog": 4.7,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
     "saida": "2026-12-11T15:40+00:00",
@@ -253,7 +253,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T04:10:33+00:00"
+    "visto_em": "2026-12-12T04:41:27+00:00"
    }
   },
   {
