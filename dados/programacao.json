@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T00:40:14-03:00",
+ "atualizado_em": "2026-12-12T00:45:30-03:00",
  "lido_em": "2026-12-12T00:40:14-03:00",
  "total": 13,
  "navios": [
@@ -268,17 +268,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 3.1 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
+    "texto": "navegando a 1.0 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
-    "sog": 3.1,
+    "sog": 1.0,
     "calado": "6.5 m",
     "ultimo_porto": "San Lorenzo Anch., Argentina",
     "saida": "2026-12-12T02:53+00:00",
     "imo": 9474204,
     "mmsi": 538010087,
     "status_ais": "navegando",
-    "visto_em": "2026-12-12T03:15:20+00:00"
+    "visto_em": "2026-12-12T03:44:30+00:00"
    }
   },
   {
@@ -306,7 +306,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-11T22:15:20+00:00"
+    "visto_em": "2026-12-11T22:45:30+00:00"
    }
   },
   {
