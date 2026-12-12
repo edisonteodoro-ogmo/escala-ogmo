@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T02:04:35-03:00",
+ "atualizado_em": "2026-12-12T02:11:17-03:00",
  "lido_em": "2026-12-12T02:04:35-03:00",
  "total": 13,
  "navios": [
@@ -12,8 +12,6 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
-   "fundeado": true,
-   "cais": "12/12 01:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -48,7 +46,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 32 h",
+    "texto": "sem sinal há 33 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -61,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:39:52+00:00"
+    "visto_em": "2026-12-10T20:11:24+00:00"
    }
   },
   {
@@ -342,14 +340,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "V ISALOS",
-   "horario": "12/12 01:00"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
