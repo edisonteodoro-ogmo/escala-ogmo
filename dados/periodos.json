@@ -1,47 +1,6 @@
 {
- "atualizado_em": "2026-12-11T23:04:35-03:00",
+ "atualizado_em": "2026-12-12T07:08:33-03:00",
  "dias": [
-  {
-   "data": "2026-12-11",
-   "periodos": {
-    "1": [
-     {
-      "req": 61727,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [
-     {
-      "req": 61774,
-      "navio": "BLUE OCEAN A - ANIMAIS VIVOS",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "3": [],
-    "4": []
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-12",
    "periodos": {
@@ -50,14 +9,14 @@
       "req": 61799,
       "navio": "V ISALOS",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
     ],
@@ -73,7 +32,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
     ],
@@ -89,7 +48,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
     ],
@@ -105,7 +64,82 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ]
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-13",
+   "periodos": {
+    "1": [
+     {
+      "req": 61803,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "2": [
+     {
+      "req": 61804,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "3": [
+     {
+      "req": 61805,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "4": [
+     {
+      "req": 61806,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
     ]
