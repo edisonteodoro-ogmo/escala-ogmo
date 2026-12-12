@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T23:33:34-03:00",
+ "atualizado_em": "2026-12-11T23:36:21-03:00",
  "lido_em": "2026-12-11T23:33:34-03:00",
  "total": 13,
  "navios": [
@@ -48,7 +48,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 29 h",
+    "texto": "sem sinal há 30 h",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T21:04:16+00:00"
+    "visto_em": "2026-12-10T20:36:21+00:00"
    }
   },
   {
@@ -215,7 +215,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T01:19:16+00:00"
+    "visto_em": "2026-12-12T01:36:21+00:00"
    }
   },
   {
@@ -240,12 +240,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.2 nós · destino Sete, France",
+    "texto": "navegando a 6.0 nós · destino Sete, France",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Sete, France",
     "eta": "2026-12-12T03:00+00:00",
-    "sog": 9.2,
+    "sog": 6.0,
     "calado": "10.7 m",
     "ultimo_porto": "Palamos, Spain",
     "saida": "2026-12-11T15:40+00:00",
@@ -253,7 +253,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T02:03:16+00:00"
+    "visto_em": "2026-12-12T02:35:21+00:00"
    }
   },
   {
