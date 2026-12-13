@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T17:26:59-03:00",
+ "atualizado_em": "2026-12-13T17:50:53-03:00",
  "dias": [
   {
    "data": "2026-12-13",
@@ -49,7 +49,6 @@
       ],
       "rancho": true,
       "posicao": "P3",
-      "extra": "📍 sai 14/12 00:00",
       "cargas": [
        {
         "carga": "RANCHO RANCHO",
