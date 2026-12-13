@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T07:57:44-03:00",
+ "atualizado_em": "2026-12-13T08:05:19-03:00",
  "lido_em": "2026-12-13T07:55:18-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 22 h (última posição a 240 mn)",
+    "texto": "sem sinal há 23 h (última posição a 240 mn)",
     "lat": -27.0172,
     "lon": -48.0463,
     "dist_mn": 240.1,
@@ -131,11 +131,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
     "lat": -23.8441,
-    "lon": -45.4362,
+    "lon": -45.4363,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-13T10:47:34+00:00",
-    "sog": 0.2,
-    "rumo": 255,
+    "visto_em": "2026-12-13T10:59:33+00:00",
+    "sog": 0.1,
+    "rumo": 243,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -188,11 +188,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.5 mn)",
     "lat": -23.8731,
-    "lon": -45.4977,
+    "lon": -45.4976,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-13T10:30:31+00:00",
+    "visto_em": "2026-12-13T10:57:27+00:00",
     "sog": 0,
-    "rumo": 294,
+    "rumo": 288,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T10:30:14+00:00"
+    "visto_em": "2026-12-13T11:03:19+00:00"
    }
   },
   {
