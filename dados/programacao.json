@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-13T15:12:23-03:00",
- "lido_em": "2026-12-13T14:57:36-03:00",
+ "atualizado_em": "2026-12-13T15:14:58-03:00",
+ "lido_em": "2026-12-13T15:14:58-03:00",
  "total": 13,
  "navios": [
   {
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T17:42:41+00:00"
+    "visto_em": "2026-12-10T18:14:58+00:00"
    }
   },
   {
@@ -213,7 +213,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 12 h",
+    "texto": "sem sinal há 13 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T05:42:41+00:00"
+    "visto_em": "2026-12-13T05:14:58+00:00"
    }
   },
   {
