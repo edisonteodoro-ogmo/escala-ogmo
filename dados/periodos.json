@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T14:22:47-03:00",
+ "atualizado_em": "2026-12-13T14:37:28-03:00",
  "dias": [
   {
    "data": "2026-12-13",
@@ -39,7 +39,7 @@
     "3": [
      {
       "req": 61820,
-      "navio": "Baltic Champion",
+      "navio": "",
       "operador": "PONTOS",
       "ternos": 1,
       "categorias": [
@@ -48,17 +48,15 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P3",
-      "extra": "📍 sai 14/12 01:30",
       "cargas": [
        {
         "carga": "RANCHO RANCHO",
-        "tons": 1550601,
+        "tons": 1550,
         "qtd": 148
        },
        {
         "carga": "RANCHO MATERIAL",
-        "tons": 303001,
+        "tons": 303,
         "qtd": 37
        }
       ]
