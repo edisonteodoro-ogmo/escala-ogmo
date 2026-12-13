@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T00:36:11-03:00",
+ "atualizado_em": "2026-12-13T00:43:10-03:00",
  "lido_em": "2026-12-13T00:28:56-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-13T03:24:21+00:00",
+    "visto_em": "2026-12-13T03:39:21+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.2 mn)",
-    "lat": -23.8394,
+    "lat": -23.8395,
     "lon": -45.4267,
     "dist_mn": 2.2,
-    "visto_em": "2026-12-13T03:07:59+00:00",
+    "visto_em": "2026-12-13T03:41:00+00:00",
     "sog": 0,
-    "rumo": 230,
+    "rumo": 236,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -353,15 +353,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "15/12 12:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
