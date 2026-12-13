@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T21:57:13-03:00",
+ "atualizado_em": "2026-12-12T21:59:41-03:00",
  "lido_em": "2026-12-12T21:49:47-03:00",
  "total": 13,
  "navios": [
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.2 mn)",
-    "lat": -23.8397,
-    "lon": -45.4266,
+    "lat": -23.8398,
+    "lon": -45.4265,
     "dist_mn": 2.2,
-    "visto_em": "2026-12-13T00:34:54+00:00",
+    "visto_em": "2026-12-13T00:58:55+00:00",
     "sog": 0,
-    "rumo": 232,
+    "rumo": 239,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -130,11 +130,11 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8443,
-    "lon": -45.4361,
+    "lat": -23.8442,
+    "lon": -45.4362,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-13T00:41:35+00:00",
-    "sog": 0.1,
+    "visto_em": "2026-12-13T00:56:35+00:00",
+    "sog": 0.2,
     "rumo": 239,
     "calado": 5,
     "imo": 7615309,
@@ -213,12 +213,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.2 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 8.6 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-13T14:00+00:00",
-    "sog": 9.2,
+    "sog": 8.6,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-12T23:55:15+00:00"
+    "visto_em": "2026-12-13T00:30:41+00:00"
    }
   },
   {
@@ -264,7 +264,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T00:27:15+00:00"
+    "visto_em": "2026-12-13T00:56:41+00:00"
    }
   },
   {
@@ -338,12 +338,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7148,
-    "lon": -45.2934,
+    "lat": -23.7146,
+    "lon": -45.2951,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-12T23:51:37+00:00",
+    "visto_em": "2026-12-13T00:51:37+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 140,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
