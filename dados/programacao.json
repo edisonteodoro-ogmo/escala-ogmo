@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T22:57:01-03:00",
+ "atualizado_em": "2026-12-12T22:59:46-03:00",
  "lido_em": "2026-12-12T22:54:28-03:00",
  "total": 13,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T01:27:49+00:00"
+    "visto_em": "2026-12-11T01:59:46+00:00"
    }
   },
   {
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.2 mn)",
-    "lat": -23.8397,
-    "lon": -45.4266,
+    "lat": -23.8395,
+    "lon": -45.4267,
     "dist_mn": 2.2,
-    "visto_em": "2026-12-13T01:43:56+00:00",
-    "sog": 0.1,
-    "rumo": 237,
+    "visto_em": "2026-12-13T01:52:56+00:00",
+    "sog": 0,
+    "rumo": 225,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -341,9 +341,9 @@
     "lat": -23.715,
     "lon": -45.2954,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-13T01:18:38+00:00",
-    "sog": 0.1,
-    "rumo": 102,
+    "visto_em": "2026-12-13T01:48:39+00:00",
+    "sog": 0,
+    "rumo": 92,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
