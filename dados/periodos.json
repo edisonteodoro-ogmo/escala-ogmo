@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T19:22:59-03:00",
+ "atualizado_em": "2026-12-13T19:37:44-03:00",
  "dias": [
   {
    "data": "2026-12-13",
@@ -49,19 +49,7 @@
       ],
       "rancho": true,
       "posicao": "P3",
-      "extra": "📍 sai 14/12 00:00",
-      "cargas": [
-       {
-        "carga": "RANCHO RANCHO",
-        "tons": 1550,
-        "qtd": 148
-       },
-       {
-        "carga": "RANCHO MATERIAL",
-        "tons": 303,
-        "qtd": 37
-       }
-      ]
+      "extra": "📍 sai 14/12 00:00"
      },
      {
       "req": 61805,
