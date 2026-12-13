@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T08:36:16-03:00",
+ "atualizado_em": "2026-12-13T08:38:40-03:00",
  "lido_em": "2026-12-13T08:26:43-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-13T11:15:18+00:00",
+    "visto_em": "2026-12-13T11:36:20+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8396,
+    "lat": -23.8394,
     "lon": -45.4271,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-13T11:23:11+00:00",
+    "visto_em": "2026-12-13T11:32:11+00:00",
     "sog": 0.1,
-    "rumo": 276,
+    "rumo": 259,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.5 mn)",
-    "lat": -23.8728,
-    "lon": -45.4975,
+    "lat": -23.8725,
+    "lon": -45.4976,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-13T11:09:26+00:00",
+    "visto_em": "2026-12-13T11:36:27+00:00",
     "sog": 0.1,
-    "rumo": 300,
+    "rumo": 241,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -320,7 +320,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:05:39+00:00"
+    "visto_em": "2026-12-13T11:17:40+00:00"
    }
   },
   {
