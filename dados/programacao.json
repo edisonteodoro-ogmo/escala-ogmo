@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T09:56:58-03:00",
+ "atualizado_em": "2026-12-13T09:59:17-03:00",
  "lido_em": "2026-12-13T09:49:46-03:00",
  "total": 13,
  "navios": [
@@ -21,9 +21,9 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8109,
-    "lon": -45.3966,
+    "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-13T12:42:19+00:00",
+    "visto_em": "2026-12-13T12:57:16+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T12:27:11+00:00"
+    "visto_em": "2026-12-10T12:59:24+00:00"
    }
   },
   {
@@ -102,9 +102,9 @@
     "lat": -23.8395,
     "lon": -45.4267,
     "dist_mn": 2.2,
-    "visto_em": "2026-12-13T12:38:13+00:00",
+    "visto_em": "2026-12-13T12:50:14+00:00",
     "sog": 0,
-    "rumo": 261,
+    "rumo": 262,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8441,
+    "lat": -23.8442,
     "lon": -45.4362,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-13T12:41:38+00:00",
+    "visto_em": "2026-12-13T12:47:38+00:00",
     "sog": 0,
-    "rumo": 258,
+    "rumo": 261,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -213,7 +213,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h",
+    "texto": "sem sinal há 8 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T05:27:11+00:00"
+    "visto_em": "2026-12-13T04:59:24+00:00"
    }
   },
   {
@@ -338,12 +338,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7145,
+    "lat": -23.7146,
     "lon": -45.2952,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-13T12:10:25+00:00",
+    "visto_em": "2026-12-13T12:55:25+00:00",
     "sog": 0.1,
-    "rumo": 136,
+    "rumo": 128,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
