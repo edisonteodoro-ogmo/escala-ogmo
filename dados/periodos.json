@@ -1,116 +1,15 @@
 {
- "atualizado_em": "2026-12-12T23:19:13-03:00",
+ "atualizado_em": "2026-12-13T07:10:21-03:00",
  "dias": [
-  {
-   "data": "2026-12-12",
-   "periodos": {
-    "1": [
-     {
-      "req": 61799,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 61800,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "3": [
-     {
-      "req": 61801,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61802,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-13",
    "periodos": {
     "1": [
      {
-      "req": 61819,
-      "navio": "Baltic Champion",
-      "operador": "PONTOS",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P3",
-      "extra": "📍 sai 14/12 02:00",
-      "cargas": [
-       {
-        "carga": "RANCHO RANCHO",
-        "tons": 1550601,
-        "qtd": 148
-       },
-       {
-        "carga": "RANCHO MATERIAL",
-        "tons": 303001,
-        "qtd": 37
-       }
-      ]
-     },
-     {
       "req": 61803,
       "navio": "V ISALOS",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 4,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -169,6 +68,36 @@
       "onde": true
      }
     ]
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "periodos": {
+    "1": [
+     {
+      "req": 61807,
+      "navio": "V ISALOS",
+      "operador": "PRONAVE",
+      "ternos": 6,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "2": [],
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
