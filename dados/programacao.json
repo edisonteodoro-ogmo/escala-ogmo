@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T04:52:36-03:00",
+ "atualizado_em": "2026-12-13T04:55:32-03:00",
  "lido_em": "2026-12-13T04:52:36-03:00",
  "total": 13,
  "navios": [
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8441,
-    "lon": -45.4362,
+    "lat": -23.844,
+    "lon": -45.4363,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-13T07:08:32+00:00",
-    "sog": 0.1,
-    "rumo": 244,
+    "visto_em": "2026-12-13T07:50:33+00:00",
+    "sog": 0,
+    "rumo": 250,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T07:21:21+00:00"
+    "visto_em": "2026-12-13T07:50:32+00:00"
    }
   },
   {
