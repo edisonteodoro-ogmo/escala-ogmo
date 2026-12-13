@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T23:31:18-03:00",
+ "atualizado_em": "2026-12-12T23:34:05-03:00",
  "lido_em": "2026-12-12T23:26:18-03:00",
  "total": 13,
  "navios": [
@@ -130,12 +130,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8441,
+    "lat": -23.8442,
     "lon": -45.4362,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-13T02:23:35+00:00",
-    "sog": 0.1,
-    "rumo": 247,
+    "visto_em": "2026-12-13T02:32:35+00:00",
+    "sog": 0,
+    "rumo": 243,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.5 mn)",
-    "lat": -23.8729,
+    "lat": -23.873,
     "lon": -45.4974,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-13T02:18:25+00:00",
-    "sog": 0.3,
-    "rumo": 268,
+    "visto_em": "2026-12-13T02:33:25+00:00",
+    "sog": 0,
+    "rumo": 261,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -213,12 +213,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.6 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 8.5 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-13T14:00+00:00",
-    "sog": 8.6,
+    "sog": 8.5,
     "calado": "10.2 m",
     "ultimo_porto": "Bahia Blanca, Argentina",
     "saida": "2026-12-11T11:15+00:00",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T00:02:06+00:00"
+    "visto_em": "2026-12-13T02:15:05+00:00"
    }
   },
   {
@@ -264,7 +264,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T02:01:06+00:00"
+    "visto_em": "2026-12-13T02:33:05+00:00"
    }
   },
   {
