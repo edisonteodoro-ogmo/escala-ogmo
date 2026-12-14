@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T08:34:01-03:00",
+ "atualizado_em": "2026-12-14T08:59:21-03:00",
  "atual": "14/12 7h",
  "anterior": "13/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 29,
+   "agora": 31,
    "6h": 11,
-   "11h": 24
+   "11h": 22
   },
   "Arrumador": {
    "agora": 31,
@@ -830,7 +830,7 @@
    "num": 423,
    "nome": "JOAQUIM REGINALDO FAUSTINO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 51
   },
   {
@@ -856,7 +856,7 @@
    "num": 427,
    "nome": "FRANCISCO DE PAULO GALDINO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 53
   },
   {
