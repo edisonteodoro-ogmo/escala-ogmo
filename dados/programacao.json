@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T16:43:00-03:00",
+ "atualizado_em": "2026-12-14T16:46:09-03:00",
  "lido_em": "2026-12-14T16:36:28-03:00",
  "total": 14,
  "navios": [
@@ -369,7 +369,25 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 9 h",
+    "nome_ais": "APOGEE ENDEAVOUR",
+    "link": "https://www.vesselfinder.com/?imo=9553141",
+    "destino": "Rosario, Argentina",
+    "eta": "2026-12-16T11:00+00:00",
+    "sog": 13.6,
+    "calado": "5.6 m",
+    "ultimo_porto": "Paranagua, Brazil",
+    "saida": "2026-12-08T18:27+00:00",
+    "imo": 9553141,
+    "mmsi": 372612000,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T10:46:09+00:00"
+   }
   }
  ],
  "cais": {
@@ -381,7 +399,7 @@
    }
   ]
  },
- "ais_navios": 10,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
