@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T16:39:55-03:00",
+ "atualizado_em": "2026-12-14T16:43:00-03:00",
  "lido_em": "2026-12-14T16:36:28-03:00",
  "total": 14,
  "navios": [
@@ -253,7 +253,25 @@
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 dias",
+    "nome_ais": "BANA",
+    "link": "https://www.vesselfinder.com/?imo=8417625",
+    "destino": "Iskenderun, Turkey",
+    "eta": "2026-12-29T12:00+00:00",
+    "sog": 13.1,
+    "calado": "8.3 m",
+    "ultimo_porto": "Rio de Janeiro Anch., Brazil",
+    "saida": "2026-12-09T22:02+00:00",
+    "imo": 8417625,
+    "mmsi": 370141000,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-10T19:43:07+00:00"
+   }
   },
   {
    "nome": "BULLION TRADER",
@@ -264,7 +282,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 10 h",
+    "nome_ais": "BULLION TRADER",
+    "link": "https://www.vesselfinder.com/?imo=1093690",
+    "destino": "Portland, Oregon, United States (USA)",
+    "eta": "2026-12-16T22:00+00:00",
+    "sog": 9.8,
+    "calado": "7.3 m",
+    "ultimo_porto": "Acajutla, El Salvador",
+    "saida": "2026-12-05T07:03+00:00",
+    "imo": 1093690,
+    "mmsi": 548818000,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T09:43:07+00:00"
+   }
   },
   {
    "nome": "QUEENSLAND",
@@ -304,7 +340,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 11 dias",
+    "nome_ais": "ONEGO MISTRAL",
+    "link": "https://www.vesselfinder.com/?imo=9371919",
+    "destino": "Toamasina, Madagascar",
+    "eta": "2026-12-14T06:00+00:00",
+    "sog": 11.5,
+    "calado": "6.5 m",
+    "ultimo_porto": "Port Louis, Mauritius",
+    "saida": "2026-12-01T19:54+00:00",
+    "imo": 9371919,
+    "mmsi": 210203000,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-03T19:43:07+00:00"
+   }
   },
   {
    "nome": "APOGEE ENDEAVOUR",
@@ -327,7 +381,7 @@
    }
   ]
  },
- "ais_navios": 7,
+ "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
