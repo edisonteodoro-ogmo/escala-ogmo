@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T17:56:28-03:00",
+ "atualizado_em": "2026-12-14T18:01:18-03:00",
  "lido_em": "2026-12-14T17:56:28-03:00",
  "total": 13,
  "navios": [
@@ -137,6 +137,9 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9917957",
+    "ultimo_porto": "Panama Canal Anch. Pacific, Panama",
+    "saida": "2026-11-20T03:22+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
@@ -164,7 +167,25 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "outro",
+    "texto": "atracado em Montevideo, Uruguay",
+    "nome_ais": "DRAWSKO",
+    "link": "https://www.vesselfinder.com/?imo=9393450",
+    "destino": "Montevideo, Uruguay",
+    "chegou": "2026-12-07T22:11+00:00",
+    "sog": 0.0,
+    "calado": "7.0 m",
+    "ultimo_porto": "Montevideo Anch., Uruguay",
+    "saida": "2026-12-07T19:08+00:00",
+    "imo": 9393450,
+    "mmsi": 256243000,
+    "status_ais": "atracado",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T21:00:18+00:00"
+   }
   },
   {
    "nome": "ADRIATIC ROSE",
@@ -291,7 +312,7 @@
    }
   ]
  },
- "ais_navios": 7,
+ "ais_navios": 8,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
