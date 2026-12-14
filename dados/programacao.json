@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T20:38:03-03:00",
+ "atualizado_em": "2026-12-14T20:41:16-03:00",
  "lido_em": "2026-12-14T20:38:03-03:00",
  "total": 13,
  "navios": [
@@ -270,12 +270,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 7.2 nós · destino Livorno, Italy",
+    "texto": "navegando a 9.1 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 7.2,
+    "sog": 9.1,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -283,7 +283,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T23:07:52+00:00"
+    "visto_em": "2026-12-14T23:40:23+00:00"
    }
   },
   {
@@ -299,20 +299,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em San Lorenzo, Argentina",
+    "texto": "atracado em San Lorenzo, Argentina · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
-    "destino": "San Lorenzo, Argentina",
-    "chegou": "2026-12-12T03:38+00:00",
+    "destino": "Paranagua, Brazil",
+    "eta": "2026-12-18T11:00+00:00",
     "sog": 0.0,
-    "calado": "6.5 m",
-    "ultimo_porto": "San Lorenzo Anch., Argentina",
-    "saida": "2026-12-12T02:53+00:00",
+    "calado": "10.4 m",
+    "ultimo_porto": "San Lorenzo, Argentina",
+    "saida": "2026-12-12T03:38+00:00",
     "imo": 9474204,
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T23:05:52+00:00"
+    "visto_em": "2026-12-14T23:39:23+00:00"
    }
   },
   {
