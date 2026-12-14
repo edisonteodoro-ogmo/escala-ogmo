@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T04:51:35-03:00",
+ "atualizado_em": "2026-12-14T04:54:17-03:00",
  "lido_em": "2026-12-14T04:51:35-03:00",
  "total": 13,
  "navios": [
@@ -213,7 +213,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 26 h",
+    "texto": "sem sinal há 27 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T05:22:26+00:00"
+    "visto_em": "2026-12-13T04:54:23+00:00"
    }
   },
   {
