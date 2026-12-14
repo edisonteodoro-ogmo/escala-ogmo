@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T11:13:14-03:00",
+ "atualizado_em": "2026-12-14T11:15:52-03:00",
  "lido_em": "2026-12-14T11:10:37-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-14T14:00:26+00:00",
+    "visto_em": "2026-12-14T14:09:23+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -91,7 +91,7 @@
     "status_ais": "navegando",
     "destino": "SAO SEBASTIAO",
     "destino_aqui": true,
-    "eta": "2026-12-14T17:00+00:00"
+    "eta": "2026-12-14T17:30+00:00"
    }
   },
   {
@@ -139,12 +139,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8452,
-    "lon": -45.4387,
+    "lat": -23.8455,
+    "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-14T13:47:43+00:00",
-    "sog": 0.2,
-    "rumo": 54,
+    "visto_em": "2026-12-14T14:05:40+00:00",
+    "sog": 0.4,
+    "rumo": 66,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8731,
+    "lat": -23.8733,
     "lon": -45.5003,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T13:48:31+00:00",
-    "sog": 0,
-    "rumo": 69,
+    "visto_em": "2026-12-14T14:15:39+00:00",
+    "sog": 0.1,
+    "rumo": 56,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -260,12 +260,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.4 nós · destino Livorno, Italy",
+    "texto": "navegando a 10.0 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 10.4,
+    "sog": 10.0,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T13:42:21+00:00"
+    "visto_em": "2026-12-14T14:14:52+00:00"
    }
   },
   {
@@ -301,7 +301,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T13:42:21+00:00"
+    "visto_em": "2026-12-14T14:14:52+00:00"
    }
   },
   {
