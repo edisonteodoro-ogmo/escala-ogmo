@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T16:53:23-03:00",
+ "atualizado_em": "2026-12-14T16:59:37-03:00",
  "lido_em": "2026-12-14T16:53:22-03:00",
  "total": 13,
  "navios": [
@@ -14,22 +14,25 @@
    "situacao": "OPERANDO",
    "marca": "novo",
    "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
-    "nome_ais": "V ISALOS",
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "destino": "Sao Sebastiao, Brazil",
-    "chegou": "2026-12-12T04:45+00:00",
-    "sog": 0.0,
-    "calado": "9.8 m",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
     "saida": "2026-12-12T03:48+00:00",
+    "mmsi": "538007973",
+    "nome_ais": "V ISALOS",
+    "situacao": "atracado",
+    "texto": "atracado em São Sebastião",
+    "lat": -23.8109,
+    "lon": -45.3966,
+    "dist_mn": 0.2,
+    "visto_em": "2026-12-14T19:48:28+00:00",
+    "sog": 0,
+    "rumo": 227,
+    "calado": 9.8,
     "imo": 9474254,
-    "mmsi": 538007973,
     "status_ais": "atracado",
+    "destino": "BRSSO",
     "destino_aqui": true,
-    "visto_em": "2026-12-14T19:51:23+00:00"
+    "eta": "2026-12-09T20:00+00:00"
    }
   },
   {
@@ -73,22 +76,25 @@
    "marca": "novo",
    "fundeado": true,
    "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "fundeado",
-    "texto": "fundeado, provavelmente em São Sebastião (ETA já passou; chegada ainda não confirmada no VesselFinder)",
-    "nome_ais": "SPAR POLLUX",
     "link": "https://www.vesselfinder.com/?imo=1042330",
-    "destino": "Sao Sebastiao, Brazil",
-    "eta": "2026-12-14T16:30+00:00",
-    "sog": 0.1,
-    "calado": "8.3 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-13T22:18+00:00",
+    "mmsi": "257474670",
+    "nome_ais": "SPAR POLLUX",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 6.5 mn)",
+    "lat": -23.8608,
+    "lon": -45.5058,
+    "dist_mn": 6.5,
+    "visto_em": "2026-12-14T19:37:27+00:00",
+    "sog": 0.3,
+    "rumo": 89,
+    "calado": 8.3,
     "imo": 1042330,
-    "mmsi": 257474670,
     "status_ais": "fundeado",
+    "destino": "SAO SEBASTIAO",
     "destino_aqui": true,
-    "visto_em": "2026-12-14T19:52:23+00:00"
+    "eta": "2026-12-14T16:30+00:00"
    }
   },
   {
@@ -106,12 +112,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8417,
-    "lon": -45.4302,
+    "lat": -23.8418,
+    "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-14T19:45:08+00:00",
+    "visto_em": "2026-12-14T19:57:08+00:00",
     "sog": 0.4,
-    "rumo": 70,
+    "rumo": 50,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -129,7 +135,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "mmsi": "450430000",
+    "nome_ais": "WHITE PEARL",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "lat": -23.8449,
+    "lon": -45.439,
+    "dist_mn": 2.9,
+    "visto_em": "2026-12-14T19:44:47+00:00",
+    "sog": 0.6,
+    "rumo": 77,
+    "calado": 5,
+    "imo": 7615309,
+    "status_ais": "fundeado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-11-18T16:00+00:00"
+   }
   },
   {
    "nome": "DRAWSKO",
@@ -152,7 +176,25 @@
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
    "marca": "novo",
-   "fundeado": true
+   "fundeado": true,
+   "ais": {
+    "mmsi": "341277002",
+    "nome_ais": "MV:ADRIATIC ROSE",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 6.6 mn)",
+    "lat": -23.873,
+    "lon": -45.5006,
+    "dist_mn": 6.6,
+    "visto_em": "2026-12-14T19:48:38+00:00",
+    "sog": 0,
+    "rumo": 69,
+    "calado": 4.6,
+    "imo": 9115949,
+    "status_ais": "fundeado",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-12-10T05:00+00:00"
+   }
   },
   {
    "nome": "DISCOVERER",
@@ -219,7 +261,25 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "novo",
-   "fundeado": true
+   "fundeado": true,
+   "ais": {
+    "mmsi": "341460002",
+    "nome_ais": "DANUBE 1",
+    "situacao": "fundeado",
+    "texto": "fundeado na área do porto (a 8.2 mn)",
+    "lat": -23.7148,
+    "lon": -45.2956,
+    "dist_mn": 8.2,
+    "visto_em": "2026-12-14T19:10:29+00:00",
+    "sog": 0.1,
+    "rumo": 92,
+    "calado": 6.7,
+    "imo": 9190987,
+    "status_ais": "fundeado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-01T09:00+00:00"
+   }
   }
  ],
  "cais": {
@@ -231,7 +291,7 @@
    }
   ]
  },
- "ais_navios": 4,
+ "ais_navios": 7,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
