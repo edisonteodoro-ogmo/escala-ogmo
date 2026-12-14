@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T08:00:12-03:00",
+ "atualizado_em": "2026-12-14T08:05:31-03:00",
  "lido_em": "2026-12-14T07:53:05-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 46 h (última posição a 240 mn)",
+    "texto": "sem sinal há 47 h (última posição a 240 mn)",
     "lat": -27.0172,
     "lon": -48.0463,
     "dist_mn": 240.1,
@@ -213,7 +213,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 29 h",
+    "texto": "sem sinal há 30 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -226,7 +226,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T05:33:06+00:00"
+    "visto_em": "2026-12-13T05:05:37+00:00"
    }
   },
   {
