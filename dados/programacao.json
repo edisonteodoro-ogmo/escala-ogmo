@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T07:04:15-03:00",
+ "atualizado_em": "2026-12-14T07:06:40-03:00",
  "lido_em": "2026-12-14T07:01:41-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 45 h (última posição a 240 mn)",
+    "texto": "sem sinal há 46 h (última posição a 240 mn)",
     "lat": -27.0172,
     "lon": -48.0463,
     "dist_mn": 240.1,
@@ -190,9 +190,9 @@
     "lat": -23.8732,
     "lon": -45.5003,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T09:45:32+00:00",
+    "visto_em": "2026-12-14T10:00:33+00:00",
     "sog": 0,
-    "rumo": 55,
+    "rumo": 64,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -307,7 +307,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 22 h",
+    "texto": "sem sinal há 23 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -320,7 +320,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:35:57+00:00"
+    "visto_em": "2026-12-13T11:06:40+00:00"
    }
   },
   {
