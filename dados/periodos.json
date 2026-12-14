@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T07:28:32-03:00",
+ "atualizado_em": "2026-12-14T07:38:24-03:00",
  "dias": [
   {
    "data": "2026-12-14",
@@ -36,6 +36,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
+      "extra": "📍 sai 14/12 23:00",
       "cargas": [
        {
         "carga": "EMBARQUE TAMBORES",
