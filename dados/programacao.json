@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T09:07:38-03:00",
+ "atualizado_em": "2026-12-14T09:10:01-03:00",
  "lido_em": "2026-12-14T08:59:03-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-14T11:48:23+00:00",
+    "visto_em": "2026-12-14T12:09:28+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -74,14 +74,14 @@
    "ais": {
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
-    "situacao": "velho",
-    "texto": "sem sinal há 47 h (última posição a 240 mn)",
-    "lat": -27.0172,
-    "lon": -48.0463,
-    "dist_mn": 240.1,
-    "visto_em": "2026-12-12T12:03:36+00:00",
-    "sog": 13,
-    "rumo": 5,
+    "situacao": "caminho",
+    "texto": "navegando a 12.4 nós, a 48 mn · sem destino declarado",
+    "lat": -24.4786,
+    "lon": -45.8819,
+    "dist_mn": 48.0,
+    "visto_em": "2026-12-14T12:06:28+00:00",
+    "sog": 12.4,
+    "rumo": 53,
     "status_ais": "navegando"
    }
   },
@@ -190,9 +190,9 @@
     "lat": -23.8731,
     "lon": -45.5003,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T11:48:32+00:00",
-    "sog": 0.1,
-    "rumo": 72,
+    "visto_em": "2026-12-14T12:06:36+00:00",
+    "sog": 0,
+    "rumo": 76,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -251,12 +251,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.2 nós · destino Livorno, Italy",
+    "texto": "navegando a 11.1 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 11.2,
+    "sog": 11.1,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -264,7 +264,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T11:38:59+00:00"
+    "visto_em": "2026-12-14T12:09:01+00:00"
    }
   },
   {
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T11:35:59+00:00"
+    "visto_em": "2026-12-14T12:09:01+00:00"
    }
   },
   {
