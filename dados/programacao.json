@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T20:06:11-03:00",
+ "atualizado_em": "2026-12-14T20:08:46-03:00",
  "lido_em": "2026-12-14T20:06:11-03:00",
  "total": 13,
  "navios": [
@@ -270,12 +270,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 7.0 nós · destino Livorno, Italy",
+    "texto": "navegando a 7.2 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 7.0,
+    "sog": 7.2,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -283,7 +283,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T22:37:32+00:00"
+    "visto_em": "2026-12-14T23:07:52+00:00"
    }
   },
   {
@@ -312,7 +312,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T22:36:32+00:00"
+    "visto_em": "2026-12-14T23:05:52+00:00"
    }
   },
   {
