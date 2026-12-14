@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T10:07:24-03:00",
+ "atualizado_em": "2026-12-14T10:09:48-03:00",
  "lido_em": "2026-12-14T10:04:52-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-14T12:39:24+00:00",
+    "visto_em": "2026-12-14T13:00:25+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -73,22 +73,25 @@
    "situacao": "PROGRAMADO",
    "marca": "novo",
    "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 12.6 nós",
-    "nome_ais": "SPAR POLLUX",
     "link": "https://www.vesselfinder.com/?imo=1042330",
-    "destino": "Sao Sebastiao, Brazil",
-    "eta": "2026-12-14T17:00+00:00",
-    "sog": 12.6,
-    "calado": "8.3 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-13T22:18+00:00",
+    "mmsi": "257474670",
+    "nome_ais": "SPAR POLLUX",
+    "situacao": "caminho",
+    "texto": "navegando a 12.6 nós, a 36 mn · destino São Sebastião",
+    "lat": -24.3509,
+    "lon": -45.6894,
+    "dist_mn": 36.1,
+    "visto_em": "2026-12-14T13:08:37+00:00",
+    "sog": 12.6,
+    "rumo": 50,
+    "calado": 8.3,
     "imo": 1042330,
-    "mmsi": 257474670,
     "status_ais": "navegando",
+    "destino": "SAO SEBASTIAO",
     "destino_aqui": true,
-    "visto_em": "2026-12-14T13:03:56+00:00"
+    "eta": "2026-12-14T17:00+00:00"
    }
   },
   {
@@ -105,12 +108,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8417,
-    "lon": -45.4302,
+    "lat": -23.8418,
+    "lon": -45.4301,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-14T12:56:56+00:00",
+    "visto_em": "2026-12-14T13:08:56+00:00",
     "sog": 0.2,
-    "rumo": 71,
+    "rumo": 62,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -219,7 +222,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 31 h",
+    "texto": "sem sinal há 32 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -232,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T05:38:01+00:00"
+    "visto_em": "2026-12-13T05:09:55+00:00"
    }
   },
   {
