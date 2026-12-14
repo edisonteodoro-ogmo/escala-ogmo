@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-14T04:39:36-03:00",
- "lido_em": "2026-12-14T04:35:01-03:00",
+ "atualizado_em": "2026-12-14T04:51:35-03:00",
+ "lido_em": "2026-12-14T04:51:35-03:00",
  "total": 13,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-14T07:24:25+00:00",
+    "visto_em": "2026-12-14T07:45:22+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 9.8,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T07:19:59+00:00"
+    "visto_em": "2026-12-11T07:51:35+00:00"
    }
   },
   {
@@ -131,11 +131,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
     "lat": -23.8452,
-    "lon": -45.4387,
+    "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-14T07:26:40+00:00",
+    "visto_em": "2026-12-14T07:44:42+00:00",
     "sog": 0,
-    "rumo": 53,
+    "rumo": 58,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -169,7 +169,7 @@
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T07:14:59+00:00"
+    "visto_em": "2026-12-14T07:50:35+00:00"
    }
   },
   {
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8732,
-    "lon": -45.5001,
+    "lat": -23.8733,
+    "lon": -45.5002,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T07:39:34+00:00",
-    "sog": 0,
-    "rumo": 53,
+    "visto_em": "2026-12-14T07:51:35+00:00",
+    "sog": 0.1,
+    "rumo": 71,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -338,12 +338,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7151,
-    "lon": -45.2954,
+    "lat": -23.7152,
+    "lon": -45.2953,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-14T07:34:27+00:00",
+    "visto_em": "2026-12-14T07:46:25+00:00",
     "sog": 0,
-    "rumo": 75,
+    "rumo": 59,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
