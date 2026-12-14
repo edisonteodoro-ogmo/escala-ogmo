@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T15:13:42-03:00",
+ "atualizado_em": "2026-12-14T15:16:03-03:00",
  "lido_em": "2026-12-14T15:13:41-03:00",
  "total": 13,
  "navios": [
@@ -21,11 +21,11 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8109,
-    "lon": -45.3966,
+    "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-14T17:54:27+00:00",
+    "visto_em": "2026-12-14T18:06:28+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 226,
     "calado": 9.8,
     "imo": 9474254,
     "status_ais": "atracado",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T17:45:46+00:00"
+    "visto_em": "2026-12-10T18:16:03+00:00"
    }
   },
   {
@@ -197,12 +197,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8728,
-    "lon": -45.5005,
+    "lat": -23.8733,
+    "lon": -45.5004,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T18:00:35+00:00",
-    "sog": 0.6,
-    "rumo": 52,
+    "visto_em": "2026-12-14T18:09:35+00:00",
+    "sog": 0,
+    "rumo": 70,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
