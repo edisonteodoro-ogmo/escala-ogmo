@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T23:07:08-03:00",
+ "atualizado_em": "2026-12-13T23:11:05-03:00",
  "lido_em": "2026-12-13T22:15:56-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 37 h (última posição a 240 mn)",
+    "texto": "sem sinal há 38 h (última posição a 240 mn)",
     "lat": -27.0172,
     "lon": -48.0463,
     "dist_mn": 240.1,
@@ -99,12 +99,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8423,
-    "lon": -45.4296,
+    "lat": -23.8422,
+    "lon": -45.4297,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-14T01:32:37+00:00",
-    "sog": 0.2,
-    "rumo": 37,
+    "visto_em": "2026-12-14T02:08:38+00:00",
+    "sog": 0.1,
+    "rumo": 44,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -251,12 +251,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.2 nós · destino Livorno, Italy",
+    "texto": "navegando a 12.0 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 11.2,
+    "sog": 12.0,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -264,7 +264,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T01:37:07+00:00"
+    "visto_em": "2026-12-14T02:10:11+00:00"
    }
   },
   {
@@ -292,7 +292,7 @@
     "mmsi": 538010087,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T01:38:54+00:00"
+    "visto_em": "2026-12-14T02:09:11+00:00"
    }
   },
   {
