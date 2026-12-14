@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-14T09:57:41-03:00",
- "lido_em": "2026-12-14T09:48:17-03:00",
+ "atualizado_em": "2026-12-14T10:04:56-03:00",
+ "lido_em": "2026-12-14T10:04:52-03:00",
  "total": 13,
  "navios": [
   {
@@ -59,11 +59,11 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T12:33:06+00:00"
+    "visto_em": "2026-12-10T13:04:56+00:00"
    }
   },
   {
-   "nome": "STAR POLLUX",
+   "nome": "SPAR POLLUX",
    "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "13/12/2026",
    "carga": "BARRILHA",
@@ -71,18 +71,24 @@
    "operador": "LOG LOGÍSTICA",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
+   "marca": "novo",
    "ais": {
-    "mmsi": "257474670",
-    "nome_ais": "SPAR POLLUX",
+    "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "navegando a 12.7 nós, a 39 mn · sem destino declarado",
-    "lat": -24.3783,
-    "lon": -45.7278,
-    "dist_mn": 38.5,
-    "visto_em": "2026-12-14T12:55:57+00:00",
-    "sog": 12.7,
-    "rumo": 54,
-    "status_ais": "navegando"
+    "texto": "a caminho de São Sebastião a 12.6 nós",
+    "nome_ais": "SPAR POLLUX",
+    "link": "https://www.vesselfinder.com/?imo=1042330",
+    "destino": "Sao Sebastiao, Brazil",
+    "eta": "2026-12-14T17:00+00:00",
+    "sog": 12.6,
+    "calado": "8.3 m",
+    "ultimo_porto": "Paranagua Anch., Brazil",
+    "saida": "2026-12-13T22:18+00:00",
+    "imo": 1042330,
+    "mmsi": 257474670,
+    "status_ais": "navegando",
+    "destino_aqui": true,
+    "visto_em": "2026-12-14T13:03:56+00:00"
    }
   },
   {
