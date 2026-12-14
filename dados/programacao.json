@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T01:50:25-03:00",
+ "atualizado_em": "2026-12-14T01:52:54-03:00",
  "lido_em": "2026-12-14T01:45:34-03:00",
  "total": 13,
  "navios": [
@@ -187,12 +187,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.873,
-    "lon": -45.5003,
+    "lat": -23.8734,
+    "lon": -45.5002,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-14T04:33:34+00:00",
-    "sog": 0.3,
-    "rumo": 77,
+    "visto_em": "2026-12-14T04:51:33+00:00",
+    "sog": 0.6,
+    "rumo": 89,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -307,7 +307,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 17 h",
+    "texto": "sem sinal há 18 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -320,7 +320,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:22:28+00:00"
+    "visto_em": "2026-12-13T10:53:00+00:00"
    }
   },
   {
