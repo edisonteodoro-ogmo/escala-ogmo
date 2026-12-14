@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T19:33:08-03:00",
+ "atualizado_em": "2026-12-14T19:35:31-03:00",
  "lido_em": "2026-12-14T19:33:08-03:00",
  "total": 13,
  "navios": [
@@ -171,20 +171,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em Montevideo, Uruguay",
+    "texto": "atracado em Montevideo, Uruguay · destino Vitoria, Brazil",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
-    "destino": "Montevideo, Uruguay",
-    "chegou": "2026-12-07T22:11+00:00",
-    "sog": 0.1,
-    "calado": "7.0 m",
-    "ultimo_porto": "Montevideo Anch., Uruguay",
-    "saida": "2026-12-07T19:08+00:00",
+    "destino": "Vitoria, Brazil",
+    "eta": "2026-12-19T12:00+00:00",
+    "sog": 0.0,
+    "calado": "9.9 m",
+    "ultimo_porto": "Montevideo, Uruguay",
+    "saida": "2026-12-07T22:11+00:00",
     "imo": 9393450,
     "mmsi": 256243000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T22:01:51+00:00"
+    "visto_em": "2026-12-14T22:31:31+00:00"
    }
   },
   {
@@ -235,7 +235,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-14T19:20+00:00",
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-14T22:01:51+00:00"
+    "visto_em": "2026-12-14T22:35:31+00:00"
    }
   },
   {
