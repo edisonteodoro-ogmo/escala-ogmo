@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T16:36:29-03:00",
+ "atualizado_em": "2026-12-14T16:39:55-03:00",
  "lido_em": "2026-12-14T16:36:28-03:00",
  "total": 14,
  "navios": [
@@ -127,7 +127,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "movimento",
+    "texto": "navegando a 15.7 nós · destino CNTNG",
+    "nome_ais": "OCEAN SWAGMAN",
+    "link": "https://www.vesselfinder.com/?imo=9360776",
+    "destino": "CNTNG",
+    "eta": "2026-12-29T08:00+00:00",
+    "sog": 15.7,
+    "calado": "7.7 m",
+    "ultimo_porto": "Portland, Australia",
+    "saida": "2026-12-12T18:30+00:00",
+    "imo": 9360776,
+    "mmsi": 564079000,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T16:39:55+00:00"
+   }
   },
   {
    "nome": "TAIBA",
@@ -138,7 +156,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 7 dias",
+    "nome_ais": "TAIBA",
+    "link": "https://www.vesselfinder.com/?imo=7708807",
+    "destino": "Tuzla, Turkey",
+    "chegou": "2026-11-26T08:58+00:00",
+    "sog": 0.0,
+    "calado": "5.7 m",
+    "ultimo_porto": "Tuzla Anch., Turkey",
+    "saida": "2026-11-26T08:32+00:00",
+    "imo": 7708807,
+    "mmsi": 677098300,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-07T19:39:55+00:00"
+   }
   },
   {
    "nome": "S.ARAS",
@@ -160,7 +196,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "movimento",
+    "texto": "navegando a 10.2 nós · destino Tasucu, Turkey",
+    "nome_ais": "YOSOR",
+    "link": "https://www.vesselfinder.com/?imo=7819113",
+    "destino": "Tasucu, Turkey",
+    "eta": "2026-12-18T12:00+00:00",
+    "sog": 10.2,
+    "calado": "8.7 m",
+    "ultimo_porto": "Escombreras, Spain",
+    "saida": "2026-12-11T23:25+00:00",
+    "imo": 7819113,
+    "mmsi": 677031200,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T19:38:55+00:00"
+   }
   },
   {
    "nome": "YOSOR",
@@ -170,7 +224,25 @@
    "qtd": "5.500 UN",
    "operador": "PRONAVE",
    "local": "DIRETO",
-   "situacao": ""
+   "situacao": "",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "movimento",
+    "texto": "navegando a 10.2 nós · destino Tasucu, Turkey",
+    "nome_ais": "YOSOR",
+    "link": "https://www.vesselfinder.com/?imo=7819113",
+    "destino": "Tasucu, Turkey",
+    "eta": "2026-12-18T12:00+00:00",
+    "sog": 10.2,
+    "calado": "8.7 m",
+    "ultimo_porto": "Escombreras, Spain",
+    "saida": "2026-12-11T23:25+00:00",
+    "imo": 7819113,
+    "mmsi": 677031200,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-14T19:38:55+00:00"
+   }
   },
   {
    "nome": "BANA",
@@ -255,7 +327,7 @@
    }
   ]
  },
- "ais_navios": 4,
+ "ais_navios": 7,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
