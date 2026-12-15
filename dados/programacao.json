@@ -1,37 +1,8 @@
 {
- "atualizado_em": "2026-12-15T11:44:13-03:00",
- "lido_em": "2026-12-15T11:31:06-03:00",
- "total": 14,
+ "atualizado_em": "2026-12-15T11:47:28-03:00",
+ "lido_em": "2026-12-15T11:47:06-03:00",
+ "total": 13,
  "navios": [
-  {
-   "nome": "BLUE OCEAN A",
-   "faixa": "",
-   "previsao": "18/11/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "3.483 UN",
-   "operador": "PRONAVE",
-   "local": "DIRETO",
-   "situacao": "",
-   "marca": "novo",
-   "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 3 dias",
-    "nome_ais": "BLUE OCEAN A",
-    "link": "https://www.vesselfinder.com/?imo=9045089",
-    "destino": "Cartagena, Spain",
-    "eta": "2026-12-19T15:00+00:00",
-    "sog": 11.8,
-    "calado": "7.2 m",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-11T23:58+00:00",
-    "imo": 9045089,
-    "mmsi": 341515002,
-    "status_ais": "-",
-    "destino_aqui": false,
-    "visto_em": "2026-12-12T14:41:44+00:00"
-   }
-  },
   {
    "nome": "V ISALOS",
    "faixa": "NAVIOS OPERANDO",
@@ -259,12 +230,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 9.6 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 9.7,
+    "sog": 9.6,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -272,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T14:15:44+00:00"
+    "visto_em": "2026-12-15T14:46:38+00:00"
    }
   },
   {
@@ -413,7 +384,7 @@
    }
   ]
  },
- "ais_navios": 13,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
