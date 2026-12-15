@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T12:54:38-03:00",
+ "atualizado_em": "2026-12-15T12:57:10-03:00",
  "lido_em": "2026-12-15T12:52:20-03:00",
  "total": 13,
  "navios": [
@@ -341,7 +341,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T15:26:23+00:00"
+    "visto_em": "2026-12-13T15:57:16+00:00"
    }
   },
   {
@@ -375,15 +375,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "16/12 12:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
