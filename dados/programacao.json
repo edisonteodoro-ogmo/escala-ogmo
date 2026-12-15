@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T14:21:39-03:00",
+ "atualizado_em": "2026-12-15T14:24:06-03:00",
  "lido_em": "2026-12-15T14:11:49-03:00",
  "total": 13,
  "navios": [
@@ -24,7 +24,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-15T16:57:34+00:00",
+    "visto_em": "2026-12-15T17:15:34+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -203,11 +203,11 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8727,
+    "lat": -23.8725,
     "lon": -45.5003,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-15T17:09:45+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-15T17:15:44+00:00",
+    "sog": 0.1,
     "rumo": 107,
     "calado": 4.6,
     "imo": 9115949,
@@ -230,12 +230,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.6 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 3.2 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 9.6,
+    "sog": 3.2,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T16:52:13+00:00"
+    "visto_em": "2026-12-15T17:23:06+00:00"
    }
   },
   {
