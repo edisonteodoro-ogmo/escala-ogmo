@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T04:00:38-03:00",
+ "atualizado_em": "2026-12-15T04:05:31-03:00",
  "lido_em": "2026-12-15T03:55:15-03:00",
  "total": 13,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 0 mn)",
+    "texto": "sem sinal há 8 h (última posição a 0 mn)",
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
@@ -111,7 +111,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 2 mn)",
+    "texto": "sem sinal há 8 h (última posição a 2 mn)",
     "lat": -23.8416,
     "lon": -45.4303,
     "dist_mn": 2.5,
@@ -328,7 +328,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 43 h",
+    "texto": "sem sinal há 44 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Dumyat (Damietta), Egypt",
@@ -341,7 +341,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:33:45+00:00"
+    "visto_em": "2026-12-13T11:05:31+00:00"
    }
   },
   {
