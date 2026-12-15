@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T21:16:40-03:00",
+ "atualizado_em": "2026-12-14T21:19:11-03:00",
  "lido_em": "2026-12-14T21:11:24-03:00",
  "total": 13,
  "navios": [
@@ -358,8 +358,8 @@
    "ais": {
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.2 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 8 mn)",
     "lat": -23.7149,
     "lon": -45.2957,
     "dist_mn": 8.2,
