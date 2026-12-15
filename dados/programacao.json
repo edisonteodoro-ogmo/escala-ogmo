@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T18:43:06-03:00",
+ "atualizado_em": "2026-12-15T18:45:49-03:00",
  "lido_em": "2026-12-15T18:43:06-03:00",
  "total": 13,
  "navios": [
@@ -84,12 +84,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.4 mn)",
-    "lat": -23.8598,
-    "lon": -45.5053,
+    "lat": -23.8597,
+    "lon": -45.5052,
     "dist_mn": 6.4,
-    "visto_em": "2026-12-15T21:07:27+00:00",
-    "sog": 0,
-    "rumo": 124,
+    "visto_em": "2026-12-15T21:40:27+00:00",
+    "sog": 0.1,
+    "rumo": 127,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -113,11 +113,11 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8416,
+    "lat": -23.8417,
     "lon": -45.4303,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-15T21:30:53+00:00",
-    "sog": 0,
+    "visto_em": "2026-12-15T21:45:54+00:00",
+    "sog": 0.1,
     "rumo": 65,
     "calado": 7.7,
     "imo": 9186390,
@@ -300,12 +300,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.1 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 9.9 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 10.1,
+    "sog": 9.9,
     "calado": "10.2 m",
     "ultimo_porto": "San Lorenzo, Argentina",
     "saida": "2026-12-15T01:20+00:00",
@@ -313,7 +313,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T21:14:24+00:00"
+    "visto_em": "2026-12-15T21:45:55+00:00"
    }
   },
   {
@@ -342,7 +342,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T21:14:24+00:00"
+    "visto_em": "2026-12-13T21:45:55+00:00"
    }
   },
   {
