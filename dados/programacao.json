@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T00:50:12-03:00",
+ "atualizado_em": "2026-12-15T00:52:58-03:00",
  "lido_em": "2026-12-15T00:40:26-03:00",
  "total": 13,
  "navios": [
@@ -15,8 +15,8 @@
    "marca": "novo",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9474254",
-    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
-    "saida": "2026-12-12T03:48+00:00",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-12-12T04:45+00:00",
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "velho",
@@ -235,7 +235,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-14T19:20+00:00",
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T03:20:43+00:00"
+    "visto_em": "2026-12-15T03:50:04+00:00"
    }
   },
   {
@@ -270,12 +270,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 3.4 nós · destino Livorno, Italy",
+    "texto": "navegando a 3.6 nós · destino Livorno, Italy",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "eta": "2026-12-15T03:00+00:00",
-    "sog": 3.4,
+    "sog": 3.6,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -283,7 +283,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T03:20:43+00:00"
+    "visto_em": "2026-12-15T03:53:04+00:00"
    }
   },
   {
