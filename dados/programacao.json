@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T12:31:18-03:00",
+ "atualizado_em": "2026-12-15T12:36:46-03:00",
  "lido_em": "2026-12-15T12:02:59-03:00",
  "total": 13,
  "navios": [
@@ -375,15 +375,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "16/12 12:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
