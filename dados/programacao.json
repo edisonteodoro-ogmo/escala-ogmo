@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-15T20:34:31-03:00",
- "lido_em": "2026-12-15T20:24:51-03:00",
+ "atualizado_em": "2026-12-15T20:42:12-03:00",
+ "lido_em": "2026-12-15T20:42:12-03:00",
  "total": 13,
  "navios": [
   {
@@ -75,6 +75,7 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
+   "cais": "16/12 14:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -112,12 +113,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8418,
-    "lon": -45.4301,
+    "lat": -23.8416,
+    "lon": -45.4303,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-15T23:27:57+00:00",
+    "visto_em": "2026-12-15T23:39:57+00:00",
     "sog": 0.1,
-    "rumo": 46,
+    "rumo": 73,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -203,12 +204,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.8736,
-    "lon": -45.4995,
+    "lat": -23.8733,
+    "lon": -45.5,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-15T23:24:40+00:00",
-    "sog": 0.3,
-    "rumo": 41,
+    "visto_em": "2026-12-15T23:39:44+00:00",
+    "sog": 0,
+    "rumo": 59,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -375,6 +376,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "V ISALOS",
+    "horario": "16/12 13:00"
+   }
+  ],
+  "proximo": {
+   "navio": "SPAR POLLUX",
+   "horario": "16/12 14:30"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
