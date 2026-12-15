@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T00:27:22-03:00",
+ "atualizado_em": "2026-12-15T00:32:36-03:00",
  "lido_em": "2026-12-15T00:24:54-03:00",
  "total": 13,
  "navios": [
@@ -82,7 +82,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 7 mn)",
+    "texto": "sem sinal há 5 h (última posição a 7 mn)",
     "lat": -23.8612,
     "lon": -45.5057,
     "dist_mn": 6.5,
@@ -143,7 +143,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 3 mn)",
+    "texto": "sem sinal há 4 h (última posição a 3 mn)",
     "lat": -23.8453,
     "lon": -45.4388,
     "dist_mn": 2.9,
@@ -202,7 +202,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 7 mn)",
+    "texto": "sem sinal há 4 h (última posição a 7 mn)",
     "lat": -23.8731,
     "lon": -45.5006,
     "dist_mn": 6.6,
