@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T05:00:25-03:00",
+ "atualizado_em": "2026-12-15T05:03:22-03:00",
  "lido_em": "2026-12-15T05:00:25-03:00",
  "total": 13,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "538007973",
     "nome_ais": "V ISALOS",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h (última posição a 0 mn)",
+    "texto": "sem sinal há 9 h (última posição a 0 mn)",
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T07:31:58+00:00"
+    "visto_em": "2026-12-11T08:03:22+00:00"
    }
   },
   {
@@ -111,7 +111,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h (última posição a 2 mn)",
+    "texto": "sem sinal há 9 h (última posição a 2 mn)",
     "lat": -23.8416,
     "lon": -45.4303,
     "dist_mn": 2.5,
@@ -299,12 +299,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 12.4 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 9.7,
+    "sog": 12.4,
     "calado": "10.2 m",
     "ultimo_porto": "San Lorenzo, Argentina",
     "saida": "2026-12-15T01:20+00:00",
@@ -312,7 +312,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T07:31:58+00:00"
+    "visto_em": "2026-12-15T08:03:22+00:00"
    }
   },
   {
