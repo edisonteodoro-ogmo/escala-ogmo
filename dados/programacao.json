@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T16:24:15-03:00",
+ "atualizado_em": "2026-12-15T16:26:56-03:00",
  "lido_em": "2026-12-15T16:19:36-03:00",
  "total": 13,
  "navios": [
@@ -230,12 +230,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.5 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 8.4 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 8.5,
+    "sog": 8.4,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T18:56:46+00:00"
+    "visto_em": "2026-12-15T19:26:56+00:00"
    }
   },
   {
