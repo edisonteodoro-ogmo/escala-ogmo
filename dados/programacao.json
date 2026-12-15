@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T03:05:54-03:00",
+ "atualizado_em": "2026-12-15T03:13:34-03:00",
  "lido_em": "2026-12-15T03:05:54-03:00",
  "total": 13,
  "navios": [
@@ -111,7 +111,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 2 mn)",
+    "texto": "sem sinal há 7 h (última posição a 2 mn)",
     "lat": -23.8416,
     "lon": -45.4303,
     "dist_mn": 2.5,
@@ -375,15 +375,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "16/12 12:00"
-   }
-  ]
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
