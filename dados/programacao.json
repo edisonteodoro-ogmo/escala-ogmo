@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T20:31:44-03:00",
+ "atualizado_em": "2026-12-15T20:34:31-03:00",
  "lido_em": "2026-12-15T20:24:51-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,6 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
-   "cais": "16/12 14:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -231,12 +230,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 7.6 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 7.9 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 7.6,
+    "sog": 7.9,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -244,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T23:04:07+00:00"
+    "visto_em": "2026-12-15T23:33:37+00:00"
    }
   },
   {
@@ -376,20 +375,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "16/12 13:00"
-   }
-  ],
-  "proximo": {
-   "navio": "SPAR POLLUX",
-   "horario": "16/12 14:30"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
