@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-15T06:34:12-03:00",
- "lido_em": "2026-12-15T06:21:49-03:00",
+ "atualizado_em": "2026-12-15T06:37:00-03:00",
+ "lido_em": "2026-12-15T06:37:00-03:00",
  "total": 13,
  "navios": [
   {
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T09:06:16+00:00"
+    "visto_em": "2026-12-10T09:37:06+00:00"
    }
   },
   {
@@ -112,12 +112,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.8419,
-    "lon": -45.4301,
+    "lat": -23.8418,
+    "lon": -45.4302,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-15T09:03:31+00:00",
-    "sog": 0.1,
-    "rumo": 51,
+    "visto_em": "2026-12-15T09:24:31+00:00",
+    "sog": 0,
+    "rumo": 53,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -144,12 +144,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8455,
-    "lon": -45.4386,
+    "lat": -23.8453,
+    "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-15T08:56:45+00:00",
-    "sog": 0.2,
-    "rumo": 57,
+    "visto_em": "2026-12-15T09:32:47+00:00",
+    "sog": 0.5,
+    "rumo": 40,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -283,7 +283,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T09:05:16+00:00"
+    "visto_em": "2026-12-15T09:35:06+00:00"
    }
   },
   {
@@ -299,12 +299,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.5 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 9.4 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 10.5,
+    "sog": 9.4,
     "calado": "10.2 m",
     "ultimo_porto": "San Lorenzo, Argentina",
     "saida": "2026-12-15T01:20+00:00",
@@ -312,7 +312,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T09:05:16+00:00"
+    "visto_em": "2026-12-15T09:35:06+00:00"
    }
   },
   {
