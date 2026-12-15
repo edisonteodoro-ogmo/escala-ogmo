@@ -1,8 +1,37 @@
 {
- "atualizado_em": "2026-12-15T09:27:35-03:00",
- "lido_em": "2026-12-15T09:20:59-03:00",
- "total": 13,
+ "atualizado_em": "2026-12-15T09:37:07-03:00",
+ "lido_em": "2026-12-15T09:37:04-03:00",
+ "total": 14,
  "navios": [
+  {
+   "nome": "BLUE OCEAN A",
+   "faixa": "",
+   "previsao": "18/11/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "3.483 UN",
+   "operador": "PRONAVE",
+   "local": "DIRETO",
+   "situacao": "",
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 dias",
+    "nome_ais": "BLUE OCEAN A",
+    "link": "https://www.vesselfinder.com/?imo=9045089",
+    "destino": "Cartagena, Spain",
+    "eta": "2026-12-19T15:00+00:00",
+    "sog": 11.8,
+    "calado": "7.2 m",
+    "ultimo_porto": "Sao Sebastiao, Brazil",
+    "saida": "2026-12-11T23:58+00:00",
+    "imo": 9045089,
+    "mmsi": 341515002,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-12T12:37:07+00:00"
+   }
+  },
   {
    "nome": "V ISALOS",
    "faixa": "NAVIOS OPERANDO",
@@ -384,7 +413,7 @@
    }
   ]
  },
- "ais_navios": 12,
+ "ais_navios": 13,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
