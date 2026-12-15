@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T04:26:59-03:00",
+ "atualizado_em": "2026-12-15T04:29:26-03:00",
  "lido_em": "2026-12-15T04:26:59-03:00",
  "total": 13,
  "navios": [
@@ -82,7 +82,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h (última posição a 7 mn)",
+    "texto": "sem sinal há 9 h (última posição a 7 mn)",
     "lat": -23.8612,
     "lon": -45.5057,
     "dist_mn": 6.5,
@@ -143,7 +143,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 3 mn)",
+    "texto": "sem sinal há 8 h (última posição a 3 mn)",
     "lat": -23.8453,
     "lon": -45.4388,
     "dist_mn": 2.9,
@@ -202,7 +202,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 7 mn)",
+    "texto": "sem sinal há 8 h (última posição a 7 mn)",
     "lat": -23.8731,
     "lon": -45.5006,
     "dist_mn": 6.6,
@@ -230,12 +230,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.2 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 9.3 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 10.2,
+    "sog": 9.3,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T06:58:11+00:00"
+    "visto_em": "2026-12-15T07:29:26+00:00"
    }
   },
   {
@@ -283,7 +283,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-15T06:53:11+00:00"
+    "visto_em": "2026-12-15T07:29:26+00:00"
    }
   },
   {
