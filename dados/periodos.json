@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T17:31:26-03:00",
+ "atualizado_em": "2026-12-15T18:02:01-03:00",
  "dias": [
   {
    "data": "2026-12-15",
@@ -41,7 +41,7 @@
       "req": 61865,
       "navio": "V ISALOS",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -57,7 +57,7 @@
       "req": 61866,
       "navio": "V ISALOS",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 3,
       "categorias": [
        "Arrumador",
        "Conferente",
