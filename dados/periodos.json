@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T16:43:41-03:00",
+ "atualizado_em": "2026-12-16T17:08:01-03:00",
  "dias": [
   {
    "data": "2026-12-16",
@@ -129,6 +129,18 @@
    "data": "2026-12-17",
    "periodos": {
     "1": [
+     {
+      "req": 61898,
+      "navio": "LIZZY CONFIDENCE",
+      "operador": "LOG LOGISTICA",
+      "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     },
      {
       "req": 61886,
       "navio": "V ISALOS",
