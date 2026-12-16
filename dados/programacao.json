@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T09:18:39-03:00",
+ "atualizado_em": "2026-12-16T09:23:36-03:00",
  "lido_em": "2026-12-16T09:18:38-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
-   "cais": "16/12 14:30",
+   "cais": "16/12 21:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -299,12 +299,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 10.9 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 9.7,
+    "sog": 10.9,
     "calado": "10.2 m",
     "ultimo_porto": "La Plata Anch., Argentina",
     "saida": "2026-12-16T04:21+00:00",
@@ -312,7 +312,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T11:50:25+00:00"
+    "visto_em": "2026-12-16T12:22:42+00:00"
    }
   },
   {
@@ -380,12 +380,12 @@
   "saindo": [
    {
     "navio": "V ISALOS",
-    "horario": "16/12 13:00"
+    "horario": "16/12 20:00"
    }
   ],
   "proximo": {
    "navio": "SPAR POLLUX",
-   "horario": "16/12 14:30"
+   "horario": "16/12 21:00"
   },
   "depois": []
  },
