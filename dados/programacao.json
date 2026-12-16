@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T10:09:49-03:00",
+ "atualizado_em": "2026-12-16T10:14:32-03:00",
  "lido_em": "2026-12-16T10:04:42-03:00",
  "total": 13,
  "navios": [
@@ -75,7 +75,7 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
-   "cais": "16/12 21:00",
+   "cais": "16/12 22:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -380,12 +380,12 @@
   "saindo": [
    {
     "navio": "V ISALOS",
-    "horario": "16/12 20:00"
+    "horario": "16/12 21:30"
    }
   ],
   "proximo": {
    "navio": "SPAR POLLUX",
-   "horario": "16/12 21:00"
+   "horario": "16/12 22:30"
   },
   "depois": []
  },
