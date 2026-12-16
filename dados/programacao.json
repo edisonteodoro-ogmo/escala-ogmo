@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T07:26:56-03:00",
+ "atualizado_em": "2026-12-16T07:34:04-03:00",
  "lido_em": "2026-12-16T07:26:56-03:00",
  "total": 13,
  "navios": [
@@ -198,7 +198,6 @@
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
    "marca": "novo",
-   "fundeado": true,
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
