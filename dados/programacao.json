@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T11:30:52-03:00",
+ "atualizado_em": "2026-12-16T11:33:30-03:00",
  "lido_em": "2026-12-16T11:28:26-03:00",
  "total": 13,
  "navios": [
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T14:01:35+00:00"
+    "visto_em": "2026-12-10T14:33:30+00:00"
    }
   },
   {
@@ -243,7 +243,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T11:01:35+00:00"
+    "visto_em": "2026-12-16T11:33:30+00:00"
    }
   },
   {
@@ -359,13 +359,13 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7155,
-    "lon": -45.2947,
-    "dist_mn": 8.2,
-    "visto_em": "2026-12-16T13:47:50+00:00",
-    "sog": 0.1,
-    "rumo": 126,
+    "texto": "fundeado na área do porto (a 8.3 mn)",
+    "lat": -23.7146,
+    "lon": -45.2928,
+    "dist_mn": 8.3,
+    "visto_em": "2026-12-16T14:29:50+00:00",
+    "sog": 0.8,
+    "rumo": 303,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
