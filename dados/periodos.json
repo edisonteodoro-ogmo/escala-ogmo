@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T17:08:01-03:00",
+ "atualizado_em": "2026-12-16T17:13:11-03:00",
  "dias": [
   {
    "data": "2026-12-16",
@@ -131,15 +131,17 @@
     "1": [
      {
       "req": 61898,
-      "navio": "LIZZY CONFIDENCE",
+      "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
-      "ternos": 2,
+      "ternos": 3,
       "categorias": [
        "Arrumador",
        "Conferente",
        "Estivador"
       ],
-      "rancho": false
+      "rancho": false,
+      "extra": "🛰️ fundeado, provavelmente em São Sebastião (ETA já passou; chegada ainda não confirmada no VesselFinder)",
+      "onde": true
      },
      {
       "req": 61886,
