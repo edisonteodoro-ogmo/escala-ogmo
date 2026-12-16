@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16T17:20:49-03:00",
- "lido_em": "2026-12-16T17:07:51-03:00",
+ "atualizado_em": "2026-12-16T17:23:39-03:00",
+ "lido_em": "2026-12-16T17:23:39-03:00",
  "total": 13,
  "navios": [
   {
@@ -21,9 +21,9 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8109,
-    "lon": -45.3967,
+    "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-16T20:12:41+00:00",
+    "visto_em": "2026-12-16T20:15:36+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -72,6 +72,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
+   "cais": "17/12 02:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -81,11 +82,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
     "lat": -23.8591,
-    "lon": -45.5018,
+    "lon": -45.5017,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-16T20:10:27+00:00",
+    "visto_em": "2026-12-16T20:22:27+00:00",
     "sog": 0.1,
-    "rumo": 207,
+    "rumo": 206,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -139,12 +140,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8433,
+    "lat": -23.8434,
     "lon": -45.437,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-16T19:56:56+00:00",
-    "sog": 0.6,
-    "rumo": 254,
+    "visto_em": "2026-12-16T20:20:57+00:00",
+    "sog": 0,
+    "rumo": 231,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -195,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8491,
+    "lat": -23.8488,
     "lon": -45.4456,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-16T19:58:25+00:00",
-    "sog": 0,
-    "rumo": 225,
+    "visto_em": "2026-12-16T20:22:31+00:00",
+    "sog": 0.3,
+    "rumo": 229,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -272,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T19:50:24+00:00"
+    "visto_em": "2026-12-16T20:20:45+00:00"
    }
   },
   {
@@ -361,6 +362,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "V ISALOS",
+    "horario": "17/12 01:00"
+   }
+  ],
+  "proximo": {
+   "navio": "SPAR POLLUX",
+   "horario": "17/12 02:00"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
