@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T03:45:28-03:00",
+ "atualizado_em": "2026-12-16T03:55:01-03:00",
  "lido_em": "2026-12-16T03:45:28-03:00",
  "total": 13,
  "navios": [
@@ -202,12 +202,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.6 mn)",
-    "lat": -23.873,
-    "lon": -45.5,
+    "lat": -23.8729,
+    "lon": -45.4999,
     "dist_mn": 6.6,
-    "visto_em": "2026-12-16T06:42:48+00:00",
+    "visto_em": "2026-12-16T06:54:45+00:00",
     "sog": 0,
-    "rumo": 40,
+    "rumo": 44,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
