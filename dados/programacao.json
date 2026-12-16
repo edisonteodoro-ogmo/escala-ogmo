@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16T13:32:41-03:00",
- "lido_em": "2026-12-16T13:18:35-03:00",
+ "atualizado_em": "2026-12-16T13:35:31-03:00",
+ "lido_em": "2026-12-16T13:35:31-03:00",
  "total": 13,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-16T15:54:39+00:00",
+    "visto_em": "2026-12-16T16:27:40+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -84,9 +84,9 @@
     "lat": -23.8611,
     "lon": -45.5007,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-16T16:22:26+00:00",
-    "sog": 0.1,
-    "rumo": 268,
+    "visto_em": "2026-12-16T16:28:26+00:00",
+    "sog": 0,
+    "rumo": 267,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -141,11 +141,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
     "lat": -23.8442,
-    "lon": -45.4373,
+    "lon": -45.4374,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-16T15:44:59+00:00",
-    "sog": 0.1,
-    "rumo": 253,
+    "visto_em": "2026-12-16T16:32:54+00:00",
+    "sog": 0,
+    "rumo": 238,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -166,7 +166,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h",
+    "texto": "sem sinal há 6 h",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Vitoria, Brazil",
@@ -179,7 +179,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T11:03:42+00:00"
+    "visto_em": "2026-12-16T10:35:37+00:00"
    }
   },
   {
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8494,
+    "lat": -23.8495,
     "lon": -45.4453,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-16T16:13:28+00:00",
+    "visto_em": "2026-12-16T16:28:26+00:00",
     "sog": 0,
-    "rumo": 235,
+    "rumo": 232,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T16:03:42+00:00"
+    "visto_em": "2026-12-13T16:35:37+00:00"
    }
   },
   {
@@ -347,12 +347,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7142,
-    "lon": -45.2944,
+    "lat": -23.7144,
+    "lon": -45.2945,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-16T16:20:53+00:00",
+    "visto_em": "2026-12-16T16:26:50+00:00",
     "sog": 0.1,
-    "rumo": 188,
+    "rumo": 196,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
