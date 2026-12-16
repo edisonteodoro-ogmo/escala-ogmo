@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T11:19:05-03:00",
+ "atualizado_em": "2026-12-16T11:52:55-03:00",
  "dias": [
   {
    "data": "2026-12-16",
@@ -55,6 +55,33 @@
       ],
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     },
+     {
+      "req": 61880,
+      "navio": "WHITE PEARL",
+      "operador": "IRV",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "CS2",
+      "cargas": [
+       {
+        "carga": "EMBARQUE MATERIAL",
+        "tons": 380,
+        "qtd": 1
+       },
+       {
+        "carga": "RETIRADA MATERIAL",
+        "tons": 100,
+        "qtd": 1
+       }
+      ],
+      "extra": "🛰️ sem sinal há 39 h",
       "onde": true
      }
     ],
