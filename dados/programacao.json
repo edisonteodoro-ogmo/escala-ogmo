@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T12:02:32-03:00",
+ "atualizado_em": "2026-12-16T12:05:20-03:00",
  "lido_em": "2026-12-16T11:59:50-03:00",
  "total": 13,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T14:33:30+00:00"
+    "visto_em": "2026-12-10T15:05:20+00:00"
    }
   },
   {
@@ -110,11 +110,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.8402,
-    "lon": -45.4269,
+    "lon": -45.4268,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-16T14:46:23+00:00",
+    "visto_em": "2026-12-16T14:58:24+00:00",
     "sog": 0,
-    "rumo": 264,
+    "rumo": 271,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -140,12 +140,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8439,
-    "lon": -45.4375,
+    "lat": -23.8441,
+    "lon": -45.4374,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-16T14:53:53+00:00",
-    "sog": 0,
-    "rumo": 242,
+    "visto_em": "2026-12-16T14:59:54+00:00",
+    "sog": 0.2,
+    "rumo": 226,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -199,9 +199,9 @@
     "lat": -23.8493,
     "lon": -45.4454,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-16T14:52:27+00:00",
+    "visto_em": "2026-12-16T14:58:26+00:00",
     "sog": 0,
-    "rumo": 228,
+    "rumo": 225,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -221,8 +221,8 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando a 4.6 nós · destino San Nicolas, Argentina",
+    "situacao": "velho",
+    "texto": "sem sinal há 4 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T11:33:30+00:00"
+    "visto_em": "2026-12-16T11:05:20+00:00"
    }
   },
   {
