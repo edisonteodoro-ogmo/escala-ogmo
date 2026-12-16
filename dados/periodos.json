@@ -1,28 +1,12 @@
 {
- "atualizado_em": "2026-12-15T23:12:29-03:00",
+ "atualizado_em": "2026-12-16T07:06:59-03:00",
  "dias": [
   {
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "periodos": {
     "1": [
      {
-      "req": 61848,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 61858,
+      "req": 61867,
       "navio": "V ISALOS",
       "operador": "PRONAVE",
       "ternos": 4,
@@ -36,38 +20,9 @@
       "onde": true
      }
     ],
-    "3": [
-     {
-      "req": 61865,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 61866,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 3,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ]
+    "2": [],
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
@@ -77,24 +32,9 @@
    }
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-17",
    "periodos": {
-    "1": [
-     {
-      "req": 61867,
-      "navio": "V ISALOS",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
+    "1": [],
     "2": [],
     "3": [],
     "4": []
