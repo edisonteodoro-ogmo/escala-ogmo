@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16T07:24:22-03:00",
- "lido_em": "2026-12-16T07:11:45-03:00",
+ "atualizado_em": "2026-12-16T07:26:56-03:00",
+ "lido_em": "2026-12-16T07:26:56-03:00",
  "total": 13,
  "navios": [
   {
@@ -75,6 +75,7 @@
    "situacao": "FUNDEADO",
    "marca": "novo",
    "fundeado": true,
+   "cais": "16/12 14:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -83,12 +84,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8613,
+    "lat": -23.8614,
     "lon": -45.5013,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-16T10:10:26+00:00",
+    "visto_em": "2026-12-16T10:25:26+00:00",
     "sog": 0.1,
-    "rumo": 265,
+    "rumo": 267,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -375,6 +376,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "V ISALOS",
+    "horario": "16/12 13:00"
+   }
+  ],
+  "proximo": {
+   "navio": "SPAR POLLUX",
+   "horario": "16/12 14:30"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
