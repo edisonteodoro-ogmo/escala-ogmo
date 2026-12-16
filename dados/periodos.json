@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T18:20:51-03:00",
+ "atualizado_em": "2026-12-16T18:26:29-03:00",
  "dias": [
   {
    "data": "2026-12-16",
@@ -129,20 +129,6 @@
    "data": "2026-12-17",
    "periodos": {
     "1": [
-     {
-      "req": 61898,
-      "navio": "SPAR POLLUX",
-      "operador": "LOG LOGISTICA",
-      "ternos": 3,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ fundeado, provavelmente em São Sebastião (ETA já passou; chegada ainda não confirmada no VesselFinder)",
-      "onde": true
-     },
      {
       "req": 61886,
       "navio": "V ISALOS",
