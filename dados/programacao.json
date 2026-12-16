@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16T12:51:04-03:00",
- "lido_em": "2026-12-16T12:46:07-03:00",
+ "atualizado_em": "2026-12-16T13:01:10-03:00",
+ "lido_em": "2026-12-16T13:01:10-03:00",
  "total": 13,
  "navios": [
   {
@@ -23,9 +23,9 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-16T15:18:39+00:00",
+    "visto_em": "2026-12-16T15:54:39+00:00",
     "sog": 0,
-    "rumo": 227,
+    "rumo": 226,
     "calado": 6.2,
     "imo": 9474254,
     "status_ais": "atracado",
@@ -72,7 +72,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "17/12 01:00",
+   "cais": "17/12 02:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -81,12 +81,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8611,
+    "lat": -23.8612,
     "lon": -45.5007,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-16T15:46:26+00:00",
-    "sog": 0.1,
-    "rumo": 266,
+    "visto_em": "2026-12-16T15:55:26+00:00",
+    "sog": 0.2,
+    "rumo": 268,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -110,11 +110,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.8402,
-    "lon": -45.427,
+    "lon": -45.4269,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-16T15:10:24+00:00",
+    "visto_em": "2026-12-16T15:52:25+00:00",
     "sog": 0,
-    "rumo": 271,
+    "rumo": 270,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8494,
+    "lat": -23.8495,
     "lon": -45.4453,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-16T15:49:27+00:00",
+    "visto_em": "2026-12-16T16:01:27+00:00",
     "sog": 0,
-    "rumo": 231,
+    "rumo": 228,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -301,7 +301,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T13:30:40+00:00"
+    "visto_em": "2026-12-16T14:01:16+00:00"
    }
   },
   {
@@ -347,12 +347,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7143,
-    "lon": -45.2946,
+    "lat": -23.7142,
+    "lon": -45.2944,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-16T15:41:52+00:00",
+    "visto_em": "2026-12-16T15:59:54+00:00",
     "sog": 0.1,
-    "rumo": 67,
+    "rumo": 218,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -367,12 +367,12 @@
   "saindo": [
    {
     "navio": "V ISALOS",
-    "horario": "17/12 00:00"
+    "horario": "17/12 01:00"
    }
   ],
   "proximo": {
    "navio": "SPAR POLLUX",
-   "horario": "17/12 01:00"
+   "horario": "17/12 02:00"
   },
   "depois": []
  },
