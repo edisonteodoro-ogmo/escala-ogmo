@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16T18:23:03-03:00",
- "lido_em": "2026-12-16T18:10:04-03:00",
+ "atualizado_em": "2026-12-16T18:26:16-03:00",
+ "lido_em": "2026-12-16T18:26:16-03:00",
  "total": 13,
  "navios": [
   {
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Livorno, Italy",
     "chegou": "2026-12-15T04:06+00:00",
-    "sog": 1.4,
+    "sog": 0.0,
     "calado": "10.3 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T20:54:40+00:00"
+    "visto_em": "2026-12-16T21:24:16+00:00"
    }
   },
   {
