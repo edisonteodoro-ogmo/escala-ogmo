@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T20:27:34-03:00",
+ "atualizado_em": "2026-12-16T20:30:18-03:00",
  "lido_em": "2026-12-16T20:23:10-03:00",
  "total": 13,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T22:55:56+00:00"
+    "visto_em": "2026-12-10T23:30:24+00:00"
    }
   },
   {
@@ -81,12 +81,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8614,
-    "lon": -45.501,
+    "lat": -23.8613,
+    "lon": -45.5009,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-16T23:10:27+00:00",
+    "visto_em": "2026-12-16T23:25:27+00:00",
     "sog": 0.1,
-    "rumo": 265,
+    "rumo": 263,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -112,9 +112,9 @@
     "lat": -23.84,
     "lon": -45.4268,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-16T23:13:38+00:00",
+    "visto_em": "2026-12-16T23:28:39+00:00",
     "sog": 0,
-    "rumo": 271,
+    "rumo": 261,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -143,9 +143,9 @@
     "lat": -23.8436,
     "lon": -45.4369,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-16T23:14:55+00:00",
+    "visto_em": "2026-12-16T23:29:58+00:00",
     "sog": 0.1,
-    "rumo": 254,
+    "rumo": 244,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -227,7 +227,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T22:54:56+00:00"
+    "visto_em": "2026-12-16T23:28:24+00:00"
    }
   },
   {
@@ -347,12 +347,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7145,
+    "lat": -23.7149,
     "lon": -45.2949,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-16T23:08:51+00:00",
-    "sog": 0,
-    "rumo": 224,
+    "visto_em": "2026-12-16T23:29:51+00:00",
+    "sog": 0.1,
+    "rumo": 175,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
