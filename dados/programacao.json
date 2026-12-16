@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T22:52:21-03:00",
+ "atualizado_em": "2026-12-15T22:54:42-03:00",
  "lido_em": "2026-12-15T22:52:21-03:00",
  "total": 13,
  "navios": [
@@ -61,7 +61,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T01:23:34+00:00"
+    "visto_em": "2026-12-11T01:54:42+00:00"
    }
   },
   {
@@ -84,12 +84,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.5 mn)",
-    "lat": -23.862,
-    "lon": -45.5052,
+    "lat": -23.8621,
+    "lon": -45.5051,
     "dist_mn": 6.5,
-    "visto_em": "2026-12-16T01:10:27+00:00",
-    "sog": 0.1,
-    "rumo": 69,
+    "visto_em": "2026-12-16T01:49:27+00:00",
+    "sog": 0.2,
+    "rumo": 68,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -284,7 +284,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T01:20:34+00:00"
+    "visto_em": "2026-12-16T01:53:42+00:00"
    }
   },
   {
@@ -361,12 +361,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7156,
-    "lon": -45.2934,
+    "lat": -23.7158,
+    "lon": -45.2933,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-16T00:23:51+00:00",
-    "sog": 0.1,
-    "rumo": 231,
+    "visto_em": "2026-12-16T01:53:51+00:00",
+    "sog": 0,
+    "rumo": 53,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
