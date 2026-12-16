@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T07:06:59-03:00",
+ "atualizado_em": "2026-12-16T08:03:37-03:00",
  "dias": [
   {
    "data": "2026-12-16",
@@ -20,7 +20,29 @@
       "onde": true
      }
     ],
-    "2": [],
+    "2": [
+     {
+      "req": 61871,
+      "navio": "EAGLE PARAIBA",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P1",
+      "cargas": [
+       {
+        "carga": "EMBARQUE RANCHO",
+        "tons": 3600,
+        "qtd": 0
+       }
+      ],
+      "obs": "3600 KG DE RANCHO DA ALPHA IGOR RODRIGUES DE OLIVEIRA +55 12 99659-4401"
+     }
+    ],
     "3": [],
     "4": []
    },
