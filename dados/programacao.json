@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T05:52:48-03:00",
+ "atualizado_em": "2026-12-17T05:55:32-03:00",
  "lido_em": "2026-12-17T05:43:28-03:00",
  "total": 13,
  "navios": [
@@ -46,7 +46,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 dias",
+    "texto": "sem sinal há 7 dias",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T08:24:26+00:00"
+    "visto_em": "2026-12-10T08:55:38+00:00"
    }
   },
   {
@@ -72,7 +72,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "18/12 01:30",
+   "cais": "18/12 10:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T08:22:26+00:00"
+    "visto_em": "2026-12-17T08:55:38+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T08:24:26+00:00"
+    "visto_em": "2026-12-13T08:55:38+00:00"
    }
   },
   {
@@ -367,12 +367,12 @@
   "saindo": [
    {
     "navio": "V ISALOS",
-    "horario": "18/12 00:00"
+    "horario": "18/12 09:00"
    }
   ],
   "proximo": {
    "navio": "SPAR POLLUX",
-   "horario": "18/12 01:30"
+   "horario": "18/12 10:30"
   },
   "depois": []
  },
