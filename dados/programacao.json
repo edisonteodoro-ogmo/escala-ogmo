@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T02:14:56-03:00",
+ "atualizado_em": "2026-12-17T02:17:29-03:00",
  "lido_em": "2026-12-17T02:07:07-03:00",
  "total": 13,
  "navios": [
@@ -21,11 +21,11 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8109,
-    "lon": -45.3966,
+    "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-17T04:54:46+00:00",
+    "visto_em": "2026-12-17T05:15:45+00:00",
     "sog": 0,
-    "rumo": 226,
+    "rumo": 227,
     "calado": 6.2,
     "imo": 9474254,
     "status_ais": "atracado",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T04:46:20+00:00"
+    "visto_em": "2026-12-11T05:17:29+00:00"
    }
   },
   {
@@ -109,12 +109,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8402,
+    "lat": -23.8401,
     "lon": -45.4268,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-17T04:13:48+00:00",
+    "visto_em": "2026-12-17T05:10:49+00:00",
     "sog": 0,
-    "rumo": 272,
+    "rumo": 269,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.849,
+    "lat": -23.8491,
     "lon": -45.4454,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T04:52:33+00:00",
+    "visto_em": "2026-12-17T05:07:28+00:00",
     "sog": 0,
-    "rumo": 223,
+    "rumo": 210,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T04:43:20+00:00"
+    "visto_em": "2026-12-17T05:16:29+00:00"
    }
   },
   {
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T04:45:20+00:00"
+    "visto_em": "2026-12-17T05:15:29+00:00"
    }
   },
   {
