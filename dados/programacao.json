@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-17T14:53:42-03:00",
- "lido_em": "2026-12-17T14:39:27-03:00",
+ "atualizado_em": "2026-12-17T14:56:24-03:00",
+ "lido_em": "2026-12-17T14:56:24-03:00",
  "total": 13,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-17T17:33:48+00:00",
+    "visto_em": "2026-12-17T17:45:50+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -81,12 +81,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8624,
-    "lon": -45.5017,
+    "lat": -23.862,
+    "lon": -45.5012,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-17T17:34:26+00:00",
-    "sog": 0.1,
-    "rumo": 331,
+    "visto_em": "2026-12-17T17:46:26+00:00",
+    "sog": 0.2,
+    "rumo": 312,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -109,12 +109,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8399,
-    "lon": -45.429,
+    "lat": -23.8398,
+    "lon": -45.4291,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-17T17:38:10+00:00",
+    "visto_em": "2026-12-17T17:47:10+00:00",
     "sog": 0,
-    "rumo": 155,
+    "rumo": 156,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -140,12 +140,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8441,
+    "lat": -23.844,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-17T17:33:00+00:00",
+    "visto_em": "2026-12-17T17:48:01+00:00",
     "sog": 0,
-    "rumo": 116,
+    "rumo": 128,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -199,9 +199,9 @@
     "lat": -23.8495,
     "lon": -45.4467,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T17:43:31+00:00",
+    "visto_em": "2026-12-17T17:49:42+00:00",
     "sog": 0,
-    "rumo": 54,
+    "rumo": 72,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T17:20:01+00:00"
+    "visto_em": "2026-12-17T17:55:24+00:00"
    }
   },
   {
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T17:25:01+00:00"
+    "visto_em": "2026-12-17T17:54:24+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T17:25:01+00:00"
+    "visto_em": "2026-12-13T17:56:24+00:00"
    }
   },
   {
