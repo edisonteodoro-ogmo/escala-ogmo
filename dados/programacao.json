@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T20:44:26-03:00",
+ "atualizado_em": "2026-12-17T20:47:19-03:00",
  "lido_em": "2026-12-17T20:39:23-03:00",
  "total": 12,
  "navios": [
@@ -285,7 +285,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 dias",
+    "texto": "sem sinal há 5 dias",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T23:16:10+00:00"
+    "visto_em": "2026-12-12T23:47:26+00:00"
    }
   },
   {
@@ -333,12 +333,6 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "17/12 19:45"
-   }
-  ],
   "proximo": {
    "navio": "SPAR POLLUX",
    "horario": "17/12 20:45"
