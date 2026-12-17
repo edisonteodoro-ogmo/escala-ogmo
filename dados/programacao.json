@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T13:51:07-03:00",
+ "atualizado_em": "2026-12-17T13:54:11-03:00",
  "lido_em": "2026-12-17T13:48:16-03:00",
  "total": 13,
  "navios": [
@@ -227,7 +227,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T16:22:03+00:00"
+    "visto_em": "2026-12-17T16:49:17+00:00"
    }
   },
   {
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T16:21:03+00:00"
+    "visto_em": "2026-12-17T16:51:17+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T16:24:03+00:00"
+    "visto_em": "2026-12-13T16:54:17+00:00"
    }
   },
   {
