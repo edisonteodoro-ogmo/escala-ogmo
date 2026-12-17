@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T14:22:12-03:00",
+ "atualizado_em": "2026-12-17T14:24:55-03:00",
  "lido_em": "2026-12-17T14:22:12-03:00",
  "total": 13,
  "navios": [
@@ -72,7 +72,6 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "18/12 04:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -227,7 +226,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +234,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T16:49:17+00:00"
+    "visto_em": "2026-12-17T17:20:01+00:00"
    }
   },
   {
@@ -273,7 +272,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T16:51:17+00:00"
+    "visto_em": "2026-12-17T17:25:01+00:00"
    }
   },
   {
@@ -329,7 +328,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T16:54:17+00:00"
+    "visto_em": "2026-12-13T17:25:01+00:00"
    }
   },
   {
@@ -362,20 +361,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "V ISALOS",
-    "horario": "18/12 03:00"
-   }
-  ],
-  "proximo": {
-   "navio": "SPAR POLLUX",
-   "horario": "18/12 04:30"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
