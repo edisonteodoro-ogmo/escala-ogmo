@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T20:59:08-03:00",
+ "atualizado_em": "2026-12-16T21:02:01-03:00",
  "lido_em": "2026-12-16T20:54:24-03:00",
  "total": 13,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T23:30:24+00:00"
+    "visto_em": "2026-12-11T00:02:08+00:00"
    }
   },
   {
@@ -109,12 +109,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8403,
+    "lat": -23.8402,
     "lon": -45.4268,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-16T23:34:39+00:00",
+    "visto_em": "2026-12-17T00:01:40+00:00",
     "sog": 0,
-    "rumo": 273,
+    "rumo": 276,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -140,12 +140,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8436,
+    "lat": -23.8435,
     "lon": -45.4369,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-16T23:44:58+00:00",
-    "sog": 0,
-    "rumo": 250,
+    "visto_em": "2026-12-16T23:59:56+00:00",
+    "sog": 0.1,
+    "rumo": 241,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8492,
-    "lon": -45.4453,
+    "lat": -23.8491,
+    "lon": -45.4454,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-16T23:40:28+00:00",
+    "visto_em": "2026-12-16T23:55:28+00:00",
     "sog": 0,
-    "rumo": 236,
+    "rumo": 235,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-16T23:28:24+00:00"
+    "visto_em": "2026-12-17T00:01:08+00:00"
    }
   },
   {
