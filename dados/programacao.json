@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-17T07:17:42-03:00",
- "lido_em": "2026-12-17T07:05:54-03:00",
+ "atualizado_em": "2026-12-17T07:22:24-03:00",
+ "lido_em": "2026-12-17T07:22:24-03:00",
  "total": 13,
  "navios": [
   {
@@ -134,8 +134,8 @@
    "situacao": "FUNDEADO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
-    "ultimo_porto": "Panama Canal Anch. Pacific, Panama",
-    "saida": "2026-11-20T03:22+00:00",
+    "ultimo_porto": "Lyttelton, New Zealand",
+    "saida": "2026-12-16T19:28+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
