@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T12:16:47-03:00",
+ "atualizado_em": "2026-12-17T12:19:33-03:00",
  "lido_em": "2026-12-17T12:11:41-03:00",
  "total": 13,
  "navios": [
@@ -81,12 +81,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8621,
-    "lon": -45.5012,
+    "lat": -23.8619,
+    "lon": -45.5011,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-17T14:58:26+00:00",
+    "visto_em": "2026-12-17T15:19:26+00:00",
     "sog": 0.1,
-    "rumo": 298,
+    "rumo": 299,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
