@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T18:14:38-03:00",
+ "atualizado_em": "2026-12-17T18:19:57-03:00",
  "lido_em": "2026-12-17T18:12:16-03:00",
  "total": 13,
  "navios": [
@@ -72,7 +72,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "17/12 21:30",
+   "cais": "17/12 21:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -367,12 +367,12 @@
   "saindo": [
    {
     "navio": "V ISALOS",
-    "horario": "17/12 20:30"
+    "horario": "17/12 20:00"
    }
   ],
   "proximo": {
    "navio": "SPAR POLLUX",
-   "horario": "17/12 21:30"
+   "horario": "17/12 21:00"
   },
   "depois": []
  },
