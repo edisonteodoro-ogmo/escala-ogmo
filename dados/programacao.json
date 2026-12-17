@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T14:24:55-03:00",
+ "atualizado_em": "2026-12-17T14:32:25-03:00",
  "lido_em": "2026-12-17T14:22:12-03:00",
  "total": 13,
  "navios": [
@@ -72,6 +72,7 @@
    "local": "ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
+   "cais": "17/12 22:00",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=1042330",
     "ultimo_porto": "Paranagua Anch., Brazil",
@@ -107,13 +108,13 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.4 mn)",
-    "lat": -23.8403,
-    "lon": -45.4295,
-    "dist_mn": 2.4,
-    "visto_em": "2026-12-17T17:14:10+00:00",
-    "sog": 0.1,
-    "rumo": 125,
+    "texto": "fundeado na área do porto (a 2.3 mn)",
+    "lat": -23.8399,
+    "lon": -45.4292,
+    "dist_mn": 2.3,
+    "visto_em": "2026-12-17T17:29:10+00:00",
+    "sog": 0,
+    "rumo": 148,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -142,9 +143,9 @@
     "lat": -23.8441,
     "lon": -45.4382,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-17T17:21:02+00:00",
+    "visto_em": "2026-12-17T17:27:01+00:00",
     "sog": 0,
-    "rumo": 114,
+    "rumo": 115,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -347,11 +348,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.3 mn)",
     "lat": -23.7142,
-    "lon": -45.2934,
+    "lon": -45.2936,
     "dist_mn": 8.3,
-    "visto_em": "2026-12-17T17:02:50+00:00",
+    "visto_em": "2026-12-17T17:23:53+00:00",
     "sog": 0.1,
-    "rumo": 131,
+    "rumo": 273,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -361,6 +362,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "V ISALOS",
+    "horario": "17/12 21:00"
+   }
+  ],
+  "proximo": {
+   "navio": "SPAR POLLUX",
+   "horario": "17/12 22:00"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
