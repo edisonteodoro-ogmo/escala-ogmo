@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T08:59:44-03:00",
+ "atualizado_em": "2026-12-17T09:02:25-03:00",
  "lido_em": "2026-12-17T08:57:06-03:00",
  "total": 13,
  "navios": [
@@ -21,11 +21,11 @@
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
     "lat": -23.8109,
-    "lon": -45.3966,
+    "lon": -45.3967,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-17T11:36:43+00:00",
+    "visto_em": "2026-12-17T12:00:44+00:00",
     "sog": 0,
-    "rumo": 226,
+    "rumo": 227,
     "calado": 6.2,
     "imo": 9474254,
     "status_ais": "atracado",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T11:30:46+00:00"
+    "visto_em": "2026-12-10T12:02:25+00:00"
    }
   },
   {
@@ -81,12 +81,12 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 6.3 mn)",
-    "lat": -23.8625,
-    "lon": -45.5016,
+    "lat": -23.8619,
+    "lon": -45.5013,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-17T11:01:26+00:00",
-    "sog": 0,
-    "rumo": 309,
+    "visto_em": "2026-12-17T11:55:27+00:00",
+    "sog": 0.1,
+    "rumo": 288,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.849,
-    "lon": -45.4454,
+    "lat": -23.8491,
+    "lon": -45.4457,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T11:25:33+00:00",
+    "visto_em": "2026-12-17T11:52:33+00:00",
     "sog": 0,
-    "rumo": 163,
+    "rumo": 139,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -227,7 +227,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T11:28:46+00:00"
+    "visto_em": "2026-12-17T12:01:25+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:30:46+00:00"
+    "visto_em": "2026-12-13T12:02:25+00:00"
    }
   },
   {
