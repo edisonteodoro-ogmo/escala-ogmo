@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T16:53:12-03:00",
+ "atualizado_em": "2026-12-17T16:57:54-03:00",
  "lido_em": "2026-12-17T16:53:12-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-17T19:45:49+00:00",
+    "visto_em": "2026-12-17T19:57:51+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T19:27:40+00:00"
+    "visto_em": "2026-12-10T19:57:54+00:00"
    }
   },
   {
@@ -179,7 +179,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T15:27:40+00:00"
+    "visto_em": "2026-12-17T15:57:54+00:00"
    }
   },
   {
@@ -197,11 +197,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
     "lat": -23.8494,
-    "lon": -45.4458,
+    "lon": -45.4459,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T18:40:36+00:00",
+    "visto_em": "2026-12-17T19:55:35+00:00",
     "sog": 0,
-    "rumo": 232,
+    "rumo": 260,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -301,7 +301,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T10:27:40+00:00"
+    "visto_em": "2026-12-17T10:57:54+00:00"
    }
   },
   {
