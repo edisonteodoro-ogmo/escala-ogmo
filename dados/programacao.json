@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T17:29:55-03:00",
+ "atualizado_em": "2026-12-17T17:32:23-03:00",
  "lido_em": "2026-12-17T17:25:05-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8109,
     "lon": -45.3966,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-17T20:03:50+00:00",
+    "visto_em": "2026-12-17T20:24:47+00:00",
     "sog": 0,
     "rumo": 226,
     "calado": 6.2,
@@ -110,11 +110,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.84,
-    "lon": -45.4273,
+    "lon": -45.4274,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-17T20:14:15+00:00",
-    "sog": 0,
-    "rumo": 255,
+    "visto_em": "2026-12-17T20:23:15+00:00",
+    "sog": 0.1,
+    "rumo": 233,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -196,12 +196,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8494,
-    "lon": -45.4461,
+    "lat": -23.8493,
+    "lon": -45.446,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T20:10:34+00:00",
+    "visto_em": "2026-12-17T20:28:34+00:00",
     "sog": 0,
-    "rumo": 247,
+    "rumo": 234,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -227,7 +227,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 0.4,
+    "sog": 0.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T19:58:49+00:00"
+    "visto_em": "2026-12-17T20:31:23+00:00"
    }
   },
   {
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T20:00:49+00:00"
+    "visto_em": "2026-12-17T20:30:23+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T20:00:49+00:00"
+    "visto_em": "2026-12-13T20:32:23+00:00"
    }
   },
   {
