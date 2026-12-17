@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T18:33:02-03:00",
+ "atualizado_em": "2026-12-17T18:35:33-03:00",
  "lido_em": "2026-12-17T18:27:41-03:00",
  "total": 13,
  "navios": [
@@ -84,9 +84,9 @@
     "lat": -23.8605,
     "lon": -45.5011,
     "dist_mn": 6.3,
-    "visto_em": "2026-12-17T21:13:26+00:00",
-    "sog": 0.1,
-    "rumo": 258,
+    "visto_em": "2026-12-17T21:25:27+00:00",
+    "sog": 0,
+    "rumo": 255,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "fundeado",
@@ -109,12 +109,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8401,
-    "lon": -45.4274,
+    "lat": -23.8399,
+    "lon": -45.4275,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-17T21:11:17+00:00",
-    "sog": 0,
-    "rumo": 207,
+    "visto_em": "2026-12-17T21:32:17+00:00",
+    "sog": 0.1,
+    "rumo": 196,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -140,12 +140,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8439,
+    "lat": -23.8438,
     "lon": -45.4373,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-17T20:51:03+00:00",
-    "sog": 0,
-    "rumo": 208,
+    "visto_em": "2026-12-17T21:30:03+00:00",
+    "sog": 0.1,
+    "rumo": 178,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -197,11 +197,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
     "lat": -23.8494,
-    "lon": -45.4458,
+    "lon": -45.4459,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-17T21:22:33+00:00",
+    "visto_em": "2026-12-17T21:31:36+00:00",
     "sog": 0,
-    "rumo": 176,
+    "rumo": 177,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -222,12 +222,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 3.6 nós · destino San Nicolas, Argentina",
+    "texto": "navegando a 3.0 nós · destino San Nicolas, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Nicolas, Argentina",
     "eta": "2026-12-14T19:00+00:00",
-    "sog": 3.6,
+    "sog": 3.0,
     "calado": "10.4 m",
     "ultimo_porto": "Montevideo Anch., Uruguay",
     "saida": "2026-12-15T04:47+00:00",
@@ -235,7 +235,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T21:03:13+00:00"
+    "visto_em": "2026-12-17T21:35:33+00:00"
    }
   },
   {
@@ -273,7 +273,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T21:03:13+00:00"
+    "visto_em": "2026-12-17T21:24:33+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T21:04:13+00:00"
+    "visto_em": "2026-12-13T21:35:33+00:00"
    }
   },
   {
