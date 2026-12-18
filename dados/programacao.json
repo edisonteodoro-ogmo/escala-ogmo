@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-17T21:34:43-03:00",
- "lido_em": "2026-12-17T21:27:59-03:00",
+ "atualizado_em": "2026-12-17T21:44:45-03:00",
+ "lido_em": "2026-12-17T21:44:45-03:00",
  "total": 12,
  "navios": [
   {
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T00:12:12+00:00"
+    "visto_em": "2026-12-11T00:44:45+00:00"
    }
   },
   {
@@ -48,14 +48,14 @@
     "saida": "2026-12-13T22:18+00:00",
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
-    "situacao": "caminho",
-    "texto": "navegando a 2.3 nós, a 0 mn · destino São Sebastião",
-    "lat": -23.8121,
-    "lon": -45.3947,
-    "dist_mn": 0.4,
-    "visto_em": "2026-12-18T00:34:17+00:00",
-    "sog": 2.3,
-    "rumo": 245,
+    "situacao": "fundeado",
+    "texto": "parado na área do porto (a 0.3 mn)",
+    "lat": -23.8109,
+    "lon": -45.3963,
+    "dist_mn": 0.3,
+    "visto_em": "2026-12-18T00:43:18+00:00",
+    "sog": 0.2,
+    "rumo": 227,
     "calado": 8.3,
     "imo": 1042330,
     "status_ais": "navegando",
@@ -78,12 +78,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8401,
-    "lon": -45.4279,
+    "lat": -23.8399,
+    "lon": -45.4282,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-18T00:26:22+00:00",
-    "sog": 0.1,
-    "rumo": 179,
+    "visto_em": "2026-12-18T00:38:23+00:00",
+    "sog": 0,
+    "rumo": 158,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -148,7 +148,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T23:20:12+00:00"
+    "visto_em": "2026-12-17T23:44:45+00:00"
    }
   },
   {
@@ -165,12 +165,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8494,
+    "lat": -23.8495,
     "lon": -45.4458,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-18T00:22:35+00:00",
-    "sog": 0.1,
-    "rumo": 165,
+    "visto_em": "2026-12-18T00:40:37+00:00",
+    "sog": 0,
+    "rumo": 223,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -257,12 +257,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.8 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 10.6 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 10.8,
+    "sog": 10.6,
     "calado": "10.2 m",
     "ultimo_porto": "La Plata Anch., Argentina",
     "saida": "2026-12-16T04:21+00:00",
@@ -270,7 +270,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-17T23:12:12+00:00"
+    "visto_em": "2026-12-18T00:43:45+00:00"
    }
   },
   {
