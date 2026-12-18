@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T13:37:34-03:00",
+ "atualizado_em": "2026-12-18T14:05:18-03:00",
  "dias": [
   {
    "data": "2026-12-18",
@@ -92,6 +92,32 @@
    "data": "2026-12-19",
    "periodos": {
     "1": [
+     {
+      "req": 61950,
+      "navio": "EAGLE PASSOS",
+      "operador": "AQUARIUS",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P2 18/12 20:30",
+      "cargas": [
+       {
+        "carga": "ENTREGA RANCHO",
+        "tons": 4200,
+        "qtd": 1
+       },
+       {
+        "carga": "ENTREGA MATERIAL",
+        "tons": 200,
+        "qtd": 1
+       }
+      ]
+     },
      {
       "req": 61914,
       "navio": "SPAR POLLUX",
