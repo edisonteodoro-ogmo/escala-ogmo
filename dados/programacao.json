@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T10:45:51-03:00",
+ "atualizado_em": "2026-12-18T10:48:11-03:00",
  "lido_em": "2026-12-18T10:45:51-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T13:16:12+00:00"
+    "visto_em": "2026-12-10T13:48:11+00:00"
    }
   },
   {
@@ -134,7 +134,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 12 h",
+    "texto": "sem sinal há 13 h",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Vitoria, Brazil",
@@ -147,7 +147,7 @@
     "mmsi": 256243000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T01:16:12+00:00"
+    "visto_em": "2026-12-18T00:48:11+00:00"
    }
   },
   {
@@ -269,7 +269,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T13:10:12+00:00"
+    "visto_em": "2026-12-18T13:10:11+00:00"
    }
   },
   {
