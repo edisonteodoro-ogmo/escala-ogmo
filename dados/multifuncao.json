@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T19:04:15-03:00",
+ "atualizado_em": "2026-12-18T19:06:45-03:00",
  "atual": "18/12 1h",
  "anterior": "18/12 19h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 10,
-   "6h": 10,
-   "11h": 44
+   "agora": 13,
+   "6h": 9,
+   "11h": 42
   },
   "Arrumador": {
    "agora": 17,
@@ -700,7 +700,7 @@
    "num": 403,
    "nome": "JOSE AUGUSTO DA SILVA JUNIOR",
    "cat": "Estivador",
-   "st": "6h",
+   "st": "agora",
    "est": 42
   },
   {
@@ -739,7 +739,7 @@
    "num": 409,
    "nome": "JOSE LOURENCO FAUSTINO",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 45
   },
   {
@@ -960,7 +960,7 @@
    "num": 443,
    "nome": "CLARISSA CUNHA MANSOUR",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 61
   },
   {
