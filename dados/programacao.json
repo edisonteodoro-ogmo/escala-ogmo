@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T08:53:13-03:00",
+ "atualizado_em": "2026-12-18T09:02:38-03:00",
  "lido_em": "2026-12-18T08:53:11-03:00",
  "total": 12,
  "navios": [
@@ -77,11 +77,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.4 mn)",
     "lat": -23.8414,
-    "lon": -45.4294,
+    "lon": -45.4295,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-18T11:44:42+00:00",
+    "visto_em": "2026-12-18T11:53:42+00:00",
     "sog": 0,
-    "rumo": 58,
+    "rumo": 62,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -163,12 +163,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8501,
-    "lon": -45.4467,
+    "lat": -23.85,
+    "lon": -45.4469,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-18T11:37:41+00:00",
-    "sog": 0.2,
-    "rumo": 60,
+    "visto_em": "2026-12-18T11:58:39+00:00",
+    "sog": 0.3,
+    "rumo": 50,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -296,7 +296,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T11:32:30+00:00"
+    "visto_em": "2026-12-13T12:02:44+00:00"
    }
   },
   {
