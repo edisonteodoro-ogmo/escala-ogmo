@@ -1,14 +1,14 @@
 [
  {
-  "arquivo": "boletins/2026-12-18_07-13_134001_592505.png",
-  "titulo": "BOLETIM 02 STAR POLLUX 07/13",
+  "arquivo": "boletins/2026-12-18_07-13_141003_071592.png",
+  "titulo": "BOLETIM 02 STAR POLLUX 07/13 · RETIFICAÇÃO",
   "data": "18/12/2026",
   "periodo": "07/13",
-  "chave": "<e520489c-c89f-4eab-a8e6-ce56d72261bf@uol.com.br>_95STARPOLLUXBOLETIM02pdf",
+  "chave": "<289448d5-2e11-48d0-a476-dc799a3462ad@uol.com.br>_95STARPOLLUXBOLETIM02pdf",
   "grupo": "STAR POLLUX|02",
-  "retificacao": false,
-  "recebido_em": "2026-12-18T13:35:34-03:00",
-  "enviado_em": "2026-12-18T13:40:01-03:00"
+  "retificacao": true,
+  "recebido_em": "2026-12-18T14:06:26-03:00",
+  "enviado_em": "2026-12-18T14:10:03-03:00"
  },
  {
   "arquivo": "boletins/2026-12-18_01-07_085503_347418.png",
