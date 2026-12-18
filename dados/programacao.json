@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-18T05:31:59-03:00",
- "lido_em": "2026-12-18T05:22:10-03:00",
+ "atualizado_em": "2026-12-18T05:39:23-03:00",
+ "lido_em": "2026-12-18T05:39:23-03:00",
  "total": 12,
  "navios": [
   {
@@ -46,7 +46,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 dias",
+    "texto": "sem sinal há 8 dias",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T08:07:56+00:00"
+    "visto_em": "2026-12-10T08:39:29+00:00"
    }
   },
   {
@@ -146,7 +146,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T01:07:56+00:00"
+    "visto_em": "2026-12-18T01:39:29+00:00"
    }
   },
   {
@@ -268,7 +268,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T04:07:56+00:00"
+    "visto_em": "2026-12-18T04:39:29+00:00"
    }
   },
   {
