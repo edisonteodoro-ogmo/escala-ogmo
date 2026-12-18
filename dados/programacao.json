@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T10:13:16-03:00",
+ "atualizado_em": "2026-12-18T10:16:12-03:00",
  "lido_em": "2026-12-18T10:13:16-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T12:45:39+00:00"
+    "visto_em": "2026-12-10T13:16:12+00:00"
    }
   },
   {
@@ -77,12 +77,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.4 mn)",
-    "lat": -23.8414,
+    "lat": -23.8413,
     "lon": -45.4295,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-18T12:47:44+00:00",
+    "visto_em": "2026-12-18T13:08:44+00:00",
     "sog": 0,
-    "rumo": 62,
+    "rumo": 69,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8445,
-    "lon": -45.4383,
+    "lat": -23.8442,
+    "lon": -45.4384,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-18T12:57:06+00:00",
-    "sog": 0.1,
-    "rumo": 83,
+    "visto_em": "2026-12-18T13:06:09+00:00",
+    "sog": 0.3,
+    "rumo": 47,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -145,9 +145,9 @@
     "saida": "2026-12-15T00:14+00:00",
     "imo": 9393450,
     "mmsi": 256243000,
-    "status_ais": "navegando",
+    "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T00:45:39+00:00"
+    "visto_em": "2026-12-18T01:16:12+00:00"
    }
   },
   {
@@ -167,9 +167,9 @@
     "lat": -23.8497,
     "lon": -45.4469,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-18T12:46:43+00:00",
+    "visto_em": "2026-12-18T13:07:42+00:00",
     "sog": 0.1,
-    "rumo": 60,
+    "rumo": 67,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -255,13 +255,13 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 9 h",
+    "situacao": "movimento",
+    "texto": "navegando a 10.7 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-18T11:00+00:00",
-    "sog": 10.8,
+    "sog": 10.7,
     "calado": "10.2 m",
     "ultimo_porto": "La Plata Anch., Argentina",
     "saida": "2026-12-16T04:21+00:00",
@@ -269,7 +269,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T03:45:39+00:00"
+    "visto_em": "2026-12-18T13:10:12+00:00"
    }
   },
   {
