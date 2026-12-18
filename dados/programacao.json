@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T03:58:02-03:00",
+ "atualizado_em": "2026-12-18T04:05:21-03:00",
  "lido_em": "2026-12-18T03:58:02-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T06:33:31+00:00"
+    "visto_em": "2026-12-11T07:05:21+00:00"
    }
   },
   {
@@ -107,12 +107,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8442,
-    "lon": -45.4383,
+    "lat": -23.8446,
+    "lon": -45.4378,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-18T06:27:03+00:00",
-    "sog": 0.3,
-    "rumo": 85,
+    "visto_em": "2026-12-18T07:00:05+00:00",
+    "sog": 0,
+    "rumo": 61,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -133,7 +133,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h",
+    "texto": "sem sinal há 6 h",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Vitoria, Brazil",
@@ -146,7 +146,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T01:33:31+00:00"
+    "visto_em": "2026-12-18T01:05:21+00:00"
    }
   },
   {
@@ -162,13 +162,13 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.85,
-    "lon": -45.4467,
-    "dist_mn": 3.5,
-    "visto_em": "2026-12-18T06:19:35+00:00",
+    "texto": "fundeado na área do porto (a 3.4 mn)",
+    "lat": -23.8501,
+    "lon": -45.4465,
+    "dist_mn": 3.4,
+    "visto_em": "2026-12-18T07:01:39+00:00",
     "sog": 0,
-    "rumo": 81,
+    "rumo": 60,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -268,7 +268,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T04:33:31+00:00"
+    "visto_em": "2026-12-18T04:05:21+00:00"
    }
   },
   {
