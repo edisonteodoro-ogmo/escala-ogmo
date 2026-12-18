@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T08:09:15-03:00",
+ "atualizado_em": "2026-12-18T08:14:42-03:00",
  "lido_em": "2026-12-18T08:06:38-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T10:43:30+00:00"
+    "visto_em": "2026-12-10T11:14:42+00:00"
    }
   },
   {
@@ -146,7 +146,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T00:43:30+00:00"
+    "visto_em": "2026-12-18T01:14:42+00:00"
    }
   },
   {
@@ -255,7 +255,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "texto": "sem sinal há 7 h",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
@@ -268,7 +268,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T04:43:30+00:00"
+    "visto_em": "2026-12-18T04:14:42+00:00"
    }
   },
   {
