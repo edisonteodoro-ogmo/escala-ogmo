@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T07:11:41-03:00",
+ "atualizado_em": "2026-12-18T07:14:17-03:00",
  "lido_em": "2026-12-18T07:01:28-03:00",
  "total": 12,
  "navios": [
@@ -108,11 +108,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
     "lat": -23.8444,
-    "lon": -45.4384,
+    "lon": -45.4383,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-18T09:57:06+00:00",
-    "sog": 0.2,
-    "rumo": 87,
+    "visto_em": "2026-12-18T10:09:08+00:00",
+    "sog": 0.1,
+    "rumo": 40,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -162,13 +162,13 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 3.4 mn)",
+    "texto": "fundeado na área do porto (a 3.5 mn)",
     "lat": -23.85,
-    "lon": -45.4466,
-    "dist_mn": 3.4,
-    "visto_em": "2026-12-18T09:55:39+00:00",
-    "sog": 0.1,
-    "rumo": 88,
+    "lon": -45.4467,
+    "dist_mn": 3.5,
+    "visto_em": "2026-12-18T10:04:36+00:00",
+    "sog": 0,
+    "rumo": 63,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -202,7 +202,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T09:40:58+00:00"
+    "visto_em": "2026-12-18T10:13:23+00:00"
    }
   },
   {
@@ -227,20 +227,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em Livorno, Italy",
+    "texto": "atracado em Livorno, Italy · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
-    "destino": "Livorno, Italy",
-    "chegou": "2026-12-15T04:06+00:00",
+    "destino": "Cartagena, Spain",
+    "eta": "2026-12-21T10:00+00:00",
     "sog": 0.0,
     "calado": "6.4 m",
-    "ultimo_porto": "Sete, France",
-    "saida": "2026-12-13T19:55+00:00",
+    "ultimo_porto": "Livorno, Italy",
+    "saida": "2026-12-15T04:06+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T09:42:58+00:00"
+    "visto_em": "2026-12-18T10:12:23+00:00"
    }
   },
   {
