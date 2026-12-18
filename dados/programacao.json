@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-18T06:40:53-03:00",
- "lido_em": "2026-12-18T06:28:23-03:00",
+ "atualizado_em": "2026-12-18T06:43:58-03:00",
+ "lido_em": "2026-12-18T06:43:58-03:00",
  "total": 12,
  "navios": [
   {
@@ -202,7 +202,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T09:10:28+00:00"
+    "visto_em": "2026-12-18T09:40:58+00:00"
    }
   },
   {
@@ -233,14 +233,14 @@
     "destino": "Livorno, Italy",
     "chegou": "2026-12-15T04:06+00:00",
     "sog": 0.0,
-    "calado": "6.3 m",
+    "calado": "6.4 m",
     "ultimo_porto": "Sete, France",
     "saida": "2026-12-13T19:55+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T09:12:28+00:00"
+    "visto_em": "2026-12-18T09:42:58+00:00"
    }
   },
   {
