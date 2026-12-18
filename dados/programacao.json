@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T06:07:45-03:00",
+ "atualizado_em": "2026-12-18T06:10:30-03:00",
  "lido_em": "2026-12-18T05:56:02-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T08:39:29+00:00"
+    "visto_em": "2026-12-10T09:10:30+00:00"
    }
   },
   {
@@ -133,7 +133,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h",
+    "texto": "sem sinal há 8 h",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Vitoria, Brazil",
@@ -146,7 +146,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T01:39:29+00:00"
+    "visto_em": "2026-12-18T01:10:30+00:00"
    }
   },
   {
@@ -255,7 +255,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
@@ -268,7 +268,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T04:39:29+00:00"
+    "visto_em": "2026-12-18T04:10:30+00:00"
    }
   },
   {
