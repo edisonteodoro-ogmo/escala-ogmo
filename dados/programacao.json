@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T00:55:46-03:00",
+ "atualizado_em": "2026-12-18T00:58:20-03:00",
  "lido_em": "2026-12-18T00:53:03-03:00",
  "total": 12,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-18T03:31:00+00:00",
+    "visto_em": "2026-12-18T03:58:00+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -76,12 +76,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8409,
+    "lat": -23.841,
     "lon": -45.4273,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-18T03:44:28+00:00",
+    "visto_em": "2026-12-18T03:53:29+00:00",
     "sog": 0.1,
-    "rumo": 278,
+    "rumo": 319,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -296,7 +296,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-13T03:26:10+00:00"
+    "visto_em": "2026-12-13T03:58:26+00:00"
    }
   },
   {
@@ -314,12 +314,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7145,
+    "lat": -23.7144,
     "lon": -45.2945,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-18T03:26:53+00:00",
-    "sog": 0.1,
-    "rumo": 209,
+    "visto_em": "2026-12-18T03:53:54+00:00",
+    "sog": 0,
+    "rumo": 117,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
