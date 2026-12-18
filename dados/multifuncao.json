@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T19:06:45-03:00",
+ "atualizado_em": "2026-12-18T19:09:05-03:00",
  "atual": "18/12 1h",
  "anterior": "18/12 19h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 13,
+   "agora": 12,
    "6h": 9,
-   "11h": 42
+   "11h": 43
   },
   "Arrumador": {
    "agora": 17,
@@ -960,7 +960,7 @@
    "num": 443,
    "nome": "CLARISSA CUNHA MANSOUR",
    "cat": "Estivador",
-   "st": "agora",
+   "st": "11h",
    "est": 61
   },
   {
