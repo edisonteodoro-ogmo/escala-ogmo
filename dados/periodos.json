@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T09:15:49-03:00",
+ "atualizado_em": "2026-12-18T09:30:37-03:00",
  "dias": [
   {
    "data": "2026-12-18",
@@ -34,6 +34,18 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 61938,
+      "navio": "SÃO LUIZ",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
      }
     ],
     "3": [
