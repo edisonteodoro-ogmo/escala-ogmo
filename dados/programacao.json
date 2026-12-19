@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T02:22:57-03:00",
+ "atualizado_em": "2026-12-19T02:25:45-03:00",
  "lido_em": "2026-12-19T02:17:45-03:00",
  "total": 12,
  "navios": [
@@ -256,12 +256,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.7 nós · destino Paranagua, Brazil",
+    "texto": "navegando a 10.8 nós · destino Paranagua, Brazil",
     "nome_ais": "V BROS",
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua, Brazil",
     "eta": "2026-12-19T11:00+00:00",
-    "sog": 10.7,
+    "sog": 10.8,
     "calado": "9.9 m",
     "ultimo_porto": "La Plata Anch., Argentina",
     "saida": "2026-12-16T04:21+00:00",
@@ -269,7 +269,7 @@
     "mmsi": 538010087,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T04:52:50+00:00"
+    "visto_em": "2026-12-19T05:24:51+00:00"
    }
   },
   {
