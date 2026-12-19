@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T14:19:20-03:00",
+ "atualizado_em": "2026-12-19T14:21:40-03:00",
  "lido_em": "2026-12-19T14:19:20-03:00",
  "total": 12,
  "navios": [
@@ -285,7 +285,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h",
+    "texto": "sem sinal há 9 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T08:49:29+00:00"
+    "visto_em": "2026-12-19T08:21:40+00:00"
    }
   },
   {
