@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T13:25:46-03:00",
+ "atualizado_em": "2026-12-19T13:28:37-03:00",
  "lido_em": "2026-12-19T13:14:23-03:00",
  "total": 12,
  "navios": [
@@ -18,8 +18,8 @@
     "saida": "2026-12-13T22:18+00:00",
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
