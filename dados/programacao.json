@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T03:18:22-03:00",
+ "atualizado_em": "2026-12-19T03:20:56-03:00",
  "lido_em": "2026-12-19T03:07:10-03:00",
  "total": 12,
  "navios": [
@@ -71,7 +71,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "22/12 09:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -287,17 +286,14 @@
     "texto": "sem sinal há 6 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "destino": "Piraeus, Greece",
-    "eta": "2026-12-21T12:00+00:00",
     "sog": 0.3,
-    "calado": "7.2 m",
+    "calado": "7.6 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "navegando",
-    "destino_aqui": false,
-    "visto_em": "2026-12-18T23:49:54+00:00"
+    "visto_em": "2026-12-19T00:21:02+00:00"
    }
   },
   {
@@ -330,20 +326,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "SPAR POLLUX",
-    "horario": "22/12 08:00"
-   }
-  ],
-  "proximo": {
-   "navio": "QUEENSLAND",
-   "horario": "22/12 09:30"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
