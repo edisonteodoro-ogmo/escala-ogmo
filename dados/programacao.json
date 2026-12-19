@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T23:08:55-03:00",
+ "atualizado_em": "2026-12-18T23:11:19-03:00",
  "lido_em": "2026-12-18T23:02:11-03:00",
  "total": 12,
  "navios": [
@@ -103,7 +103,7 @@
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Napier, New Zealand",
-    "saida": "2026-12-18T04:02+00:00",
+    "saida": "2026-12-19T01:57+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
