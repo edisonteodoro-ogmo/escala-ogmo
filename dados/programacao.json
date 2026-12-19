@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T21:13:23-03:00",
+ "atualizado_em": "2026-12-18T21:18:59-03:00",
  "lido_em": "2026-12-18T21:10:55-03:00",
  "total": 12,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-19T00:01:00+00:00",
+    "visto_em": "2026-12-19T00:16:00+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -77,12 +77,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.5 mn)",
-    "lat": -23.842,
-    "lon": -45.4301,
+    "lat": -23.8417,
+    "lon": -45.4302,
     "dist_mn": 2.5,
-    "visto_em": "2026-12-18T23:57:03+00:00",
-    "sog": 0,
-    "rumo": 48,
+    "visto_em": "2026-12-19T00:12:04+00:00",
+    "sog": 0.6,
+    "rumo": 70,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.845,
-    "lon": -45.4388,
+    "lat": -23.8451,
+    "lon": -45.4386,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-18T23:54:11+00:00",
-    "sog": 0.7,
-    "rumo": 77,
+    "visto_em": "2026-12-19T00:15:06+00:00",
+    "sog": 0.1,
+    "rumo": 66,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -203,7 +203,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T23:46:46+00:00"
+    "visto_em": "2026-12-19T00:17:05+00:00"
    }
   },
   {
@@ -228,12 +228,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.6 nós · destino Cartagena, Spain",
+    "texto": "navegando a 8.8 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 9.6,
+    "sog": 8.8,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -241,7 +241,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T23:46:46+00:00"
+    "visto_em": "2026-12-19T00:19:05+00:00"
    }
   },
   {
