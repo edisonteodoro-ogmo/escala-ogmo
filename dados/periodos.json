@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T17:59:40-03:00",
+ "atualizado_em": "2026-12-19T18:18:16-03:00",
  "dias": [
   {
    "data": "2026-12-19",
@@ -93,7 +93,7 @@
       "req": 61969,
       "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
-      "ternos": 2,
+      "ternos": 1,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -109,7 +109,7 @@
       "req": 61970,
       "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
-      "ternos": 2,
+      "ternos": 1,
       "categorias": [
        "Arrumador",
        "Conferente",
