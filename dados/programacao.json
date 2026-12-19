@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T07:35:49-03:00",
+ "atualizado_em": "2026-12-19T07:40:59-03:00",
  "lido_em": "2026-12-19T07:33:31-03:00",
  "total": 12,
  "navios": [
@@ -259,8 +259,8 @@
     "saida": "2026-12-16T04:21+00:00",
     "mmsi": "538010087",
     "nome_ais": "V BROS",
-    "situacao": "caminho",
-    "texto": "navegando a 11.1 nós, a 193 mn · sem destino declarado",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
