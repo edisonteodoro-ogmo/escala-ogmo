@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T19:20:23-03:00",
+ "atualizado_em": "2026-12-19T19:39:29-03:00",
  "dias": [
   {
    "data": "2026-12-19",
@@ -17,19 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
-      "extra": "📍 sai 20/12 04:30",
-      "cargas": [
-       {
-        "carga": "ENTREGA RANCHO",
-        "tons": 4200,
-        "qtd": 1
-       },
-       {
-        "carga": "ENTREGA MATERIAL",
-        "tons": 200,
-        "qtd": 1
-       }
-      ]
+      "extra": "📍 sai 20/12 04:30"
      },
      {
       "req": 61914,
@@ -58,20 +46,7 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P1",
-      "cargas": [
-       {
-        "carga": "EMBARQUE DTA'S",
-        "tons": 114,
-        "qtd": 1
-       },
-       {
-        "carga": "EMBARQUE MATERIAL",
-        "tons": 25,
-        "qtd": 1
-       }
-      ],
-      "obs": "114 KG DE DTA ARMAZENADA 25 KG DE PEÇA RETORNANDO SOB TERMO DE RESPONSABILIDADE IGOR RODRIGUES DE OLIVEIRA +55 12 99659-4401"
+      "posicao": "P1"
      },
      {
       "req": 61967,
@@ -143,7 +118,24 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P3"
+      "posicao": "P3",
+      "cargas": [
+       {
+        "carga": "ENTREGA RANCHO",
+        "tons": 5500,
+        "qtd": 1
+       },
+       {
+        "carga": "ENTREGA DTA'S",
+        "tons": 445,
+        "qtd": 9
+       },
+       {
+        "carga": "ENTREGA MATERIAL",
+        "tons": 795,
+        "qtd": 1
+       }
+      ]
      },
      {
       "req": 61957,
