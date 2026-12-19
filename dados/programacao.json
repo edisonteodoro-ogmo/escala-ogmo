@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T12:08:45-03:00",
+ "atualizado_em": "2026-12-19T12:11:07-03:00",
  "lido_em": "2026-12-19T12:08:45-03:00",
  "total": 12,
  "navios": [
@@ -285,17 +285,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h",
+    "texto": "sem sinal há 7 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
+    "destino": "Piraeus, Greece",
+    "eta": "2026-12-21T12:00+00:00",
     "sog": 14.2,
-    "calado": "7.6 m",
+    "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "navegando",
-    "visto_em": "2026-12-19T08:40:52+00:00"
+    "destino_aqui": false,
+    "visto_em": "2026-12-19T08:11:14+00:00"
    }
   },
   {
