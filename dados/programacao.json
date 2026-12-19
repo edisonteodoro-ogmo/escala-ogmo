@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T08:02:10-03:00",
+ "atualizado_em": "2026-12-19T08:04:43-03:00",
  "lido_em": "2026-12-19T07:50:33-03:00",
  "total": 12,
  "navios": [
@@ -18,8 +18,8 @@
     "saida": "2026-12-13T22:18+00:00",
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 0 mn)",
     "lat": -23.8107,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -75,8 +75,8 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.5 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 2 mn)",
     "lat": -23.8418,
     "lon": -45.4302,
     "dist_mn": 2.5,
@@ -162,8 +162,8 @@
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 3.5 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 4 mn)",
     "lat": -23.8503,
     "lon": -45.4478,
     "dist_mn": 3.5,
@@ -308,8 +308,8 @@
    "ais": {
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 8.2 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 8 mn)",
     "lat": -23.7144,
     "lon": -45.2947,
     "dist_mn": 8.2,
