@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T09:13:03-03:00",
+ "atualizado_em": "2026-12-19T10:07:08-03:00",
  "dias": [
   {
    "data": "2026-12-19",
@@ -46,6 +46,33 @@
      }
     ],
     "2": [
+     {
+      "req": 61974,
+      "navio": "HEDDA KNUTSEN",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P1 19/12 11:30",
+      "cargas": [
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 114,
+        "qtd": 1
+       },
+       {
+        "carga": "EMBARQUE MATERIAL",
+        "tons": 25,
+        "qtd": 1
+       }
+      ],
+      "obs": "114 KG DE DTA ARMAZENADA 25 KG DE PEÇA RETORNANDO SOB TERMO DE RESPONSABILIDADE IGOR RODRIGUES DE OLIVEIRA +55 12 99659-4401"
+     },
      {
       "req": 61967,
       "navio": "SPAR POLLUX",
@@ -105,6 +132,20 @@
    "data": "2026-12-20",
    "periodos": {
     "1": [
+     {
+      "req": 61975,
+      "navio": "EAGLE PARANA",
+      "operador": "AQUARIUS",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P3 19/12 15:00"
+     },
      {
       "req": 61957,
       "navio": "SPAR POLLUX",
