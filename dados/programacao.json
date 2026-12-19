@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T02:17:45-03:00",
+ "atualizado_em": "2026-12-19T02:22:57-03:00",
  "lido_em": "2026-12-19T02:17:45-03:00",
  "total": 12,
  "navios": [
@@ -20,10 +20,10 @@
     "nome_ais": "SPAR POLLUX",
     "situacao": "atracado",
     "texto": "atracado em São Sebastião",
-    "lat": -23.8108,
+    "lat": -23.8107,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-19T05:01:00+00:00",
+    "visto_em": "2026-12-19T05:13:00+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T04:51:26+00:00"
+    "visto_em": "2026-12-11T05:22:57+00:00"
    }
   },
   {
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8445,
+    "lat": -23.8444,
     "lon": -45.4391,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-19T04:39:13+00:00",
-    "sog": 0.2,
-    "rumo": 48,
+    "visto_em": "2026-12-19T05:12:11+00:00",
+    "sog": 0,
+    "rumo": 63,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -147,7 +147,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T04:50:26+00:00"
+    "visto_em": "2026-12-19T04:49:57+00:00"
    }
   },
   {
@@ -164,12 +164,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8499,
-    "lon": -45.4479,
+    "lat": -23.8503,
+    "lon": -45.4478,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-19T05:10:39+00:00",
-    "sog": 0,
-    "rumo": 53,
+    "visto_em": "2026-12-19T05:16:43+00:00",
+    "sog": 0.1,
+    "rumo": 52,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
