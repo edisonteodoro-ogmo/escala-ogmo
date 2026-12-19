@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T14:55:20-03:00",
+ "atualizado_em": "2026-12-19T14:58:03-03:00",
  "lido_em": "2026-12-19T14:52:28-03:00",
  "total": 12,
  "navios": [
@@ -166,7 +166,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 4 mn)",
+    "texto": "sem sinal há 5 h (última posição a 4 mn)",
     "lat": -23.8501,
     "lon": -45.4478,
     "dist_mn": 3.5,
