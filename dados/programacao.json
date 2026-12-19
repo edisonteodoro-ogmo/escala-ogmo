@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-19T13:57:39-03:00",
- "lido_em": "2026-12-19T13:47:07-03:00",
+ "atualizado_em": "2026-12-19T14:02:49-03:00",
+ "lido_em": "2026-12-19T14:02:46-03:00",
  "total": 12,
  "navios": [
   {
@@ -137,8 +137,8 @@
     "saida": "2026-12-15T00:14+00:00",
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
-    "situacao": "movimento",
-    "texto": "navegando a 10.4 nós, a 310 mn · destino declarado: BR VIX",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
@@ -166,7 +166,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 4 mn)",
+    "texto": "sem sinal há 4 h (última posição a 4 mn)",
     "lat": -23.8501,
     "lon": -45.4478,
     "dist_mn": 3.5,
