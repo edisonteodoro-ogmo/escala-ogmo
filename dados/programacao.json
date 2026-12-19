@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T14:21:40-03:00",
+ "atualizado_em": "2026-12-19T14:24:15-03:00",
  "lido_em": "2026-12-19T14:19:20-03:00",
  "total": 12,
  "navios": [
@@ -19,7 +19,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 0 mn)",
+    "texto": "sem sinal há 4 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T16:51:53+00:00"
+    "visto_em": "2026-12-10T17:24:15+00:00"
    }
   },
   {
