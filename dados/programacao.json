@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T10:02:16-03:00",
+ "atualizado_em": "2026-12-19T10:06:42-03:00",
  "lido_em": "2026-12-19T10:02:16-03:00",
  "total": 12,
  "navios": [
@@ -285,7 +285,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h",
+    "texto": "sem sinal há 5 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "sog": 14.2,
@@ -295,7 +295,7 @@
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "navegando",
-    "visto_em": "2026-12-19T08:36:37+00:00"
+    "visto_em": "2026-12-19T08:06:48+00:00"
    }
   },
   {
