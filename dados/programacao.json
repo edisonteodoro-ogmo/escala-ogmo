@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T19:42:23-03:00",
+ "atualizado_em": "2026-12-19T19:51:17-03:00",
  "lido_em": "2026-12-19T19:42:23-03:00",
  "total": 12,
  "navios": [
@@ -263,7 +263,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 14 h (última posição a 193 mn)",
+    "texto": "sem sinal há 15 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
@@ -315,7 +315,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h (última posição a 8 mn)",
+    "texto": "sem sinal há 9 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
