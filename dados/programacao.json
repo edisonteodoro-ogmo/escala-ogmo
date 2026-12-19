@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T02:49:54-03:00",
+ "atualizado_em": "2026-12-19T02:54:45-03:00",
  "lido_em": "2026-12-19T02:49:54-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-11T05:22:57+00:00"
+    "visto_em": "2026-12-11T05:54:51+00:00"
    }
   },
   {
@@ -134,12 +134,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.6 nós · destino Vitoria, Brazil",
+    "texto": "navegando a 10.4 nós · destino Vitoria, Brazil",
     "nome_ais": "DRAWSKO",
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "destino": "Vitoria, Brazil",
     "eta": "2026-12-19T18:00+00:00",
-    "sog": 10.6,
+    "sog": 10.4,
     "calado": "9.9 m",
     "ultimo_porto": "Montevideo, Uruguay",
     "saida": "2026-12-15T00:14+00:00",
@@ -147,7 +147,7 @@
     "mmsi": 256243000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T04:49:57+00:00"
+    "visto_em": "2026-12-19T05:54:51+00:00"
    }
   },
   {
@@ -164,12 +164,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8499,
+    "lat": -23.85,
     "lon": -45.4479,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-19T05:43:43+00:00",
-    "sog": 0.1,
-    "rumo": 63,
+    "visto_em": "2026-12-19T05:52:41+00:00",
+    "sog": 0.3,
+    "rumo": 45,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
