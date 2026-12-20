@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-20T16:56:21-03:00",
- "lido_em": "2026-12-20T16:51:22-03:00",
+ "atualizado_em": "2026-12-20T17:06:41-03:00",
+ "lido_em": "2026-12-20T17:06:41-03:00",
  "total": 12,
  "navios": [
   {
@@ -78,11 +78,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.8397,
-    "lon": -45.427,
+    "lon": -45.4271,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-20T19:37:19+00:00",
+    "visto_em": "2026-12-20T20:04:20+00:00",
     "sog": 0,
-    "rumo": 246,
+    "rumo": 254,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -138,7 +138,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 29 h (última posição a 310 mn)",
+    "texto": "sem sinal há 30 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
