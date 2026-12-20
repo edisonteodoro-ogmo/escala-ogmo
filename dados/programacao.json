@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T06:39:55-03:00",
+ "atualizado_em": "2026-12-20T06:46:58-03:00",
  "lido_em": "2026-12-20T06:39:55-03:00",
  "total": 12,
  "navios": [
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T09:15:47+00:00"
+    "visto_em": "2026-12-10T09:47:04+00:00"
    }
   },
   {
@@ -263,7 +263,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 25 h (última posição a 193 mn)",
+    "texto": "sem sinal há 26 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
@@ -285,12 +285,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.9 nós · destino Piraeus, Greece",
+    "texto": "navegando a 13.8 nós · destino Piraeus, Greece",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
     "eta": "2026-12-21T12:00+00:00",
-    "sog": 13.9,
+    "sog": 13.8,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T09:14:47+00:00"
+    "visto_em": "2026-12-20T09:47:04+00:00"
    }
   },
   {
