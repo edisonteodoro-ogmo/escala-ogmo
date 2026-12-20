@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T12:42:15-03:00",
+ "atualizado_em": "2026-12-20T12:52:18-03:00",
  "lido_em": "2026-12-20T12:42:15-03:00",
  "total": 12,
  "navios": [
@@ -107,7 +107,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 3 mn)",
+    "texto": "sem sinal há 8 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4387,
     "dist_mn": 2.9,
@@ -263,7 +263,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 31 h (última posição a 193 mn)",
+    "texto": "sem sinal há 32 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
