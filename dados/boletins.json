@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-20_19-01_015504_403832.png",
+  "titulo": "BOLETIM 08 SPAR POLLUX 19/01",
+  "data": "20/12/2026",
+  "periodo": "19/01",
+  "chave": "<06f7a723-ad9b-405a-b4f9-bb630063045e@uol.com.br>_95SPARPOLLUXBOLETIM08pdf",
+  "grupo": "SPAR POLLUX|08",
+  "retificacao": false,
+  "recebido_em": "2026-12-20T01:54:14-03:00",
+  "enviado_em": "2026-12-20T01:55:04-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-19_13-19_182504_544878.png",
   "titulo": "BOLETIM 07 SPAR POLLUX 13/19",
   "data": "19/12/2026",
@@ -2055,27 +2066,5 @@
   "retificacao": false,
   "recebido_em": "2026-10-21T01:43:14-03:00",
   "enviado_em": "2026-10-22T08:42:04-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-20_13-19_084159_783369.png",
-  "titulo": "BOLETIM 01 ADVENTURER 13/19",
-  "data": "20/10/2026",
-  "periodo": "13/19",
-  "chave": "<d6a22594-3be5-44ab-96f6-77cc26a509b0@uol.com.br>_ADVENTURERBOLETIM01pdf",
-  "grupo": "ADVENTURER|01",
-  "retificacao": false,
-  "recebido_em": "2026-10-20T20:46:09-03:00",
-  "enviado_em": "2026-10-22T08:41:59-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-20_13-19_084153_892507.png",
-  "titulo": "BOLETIM 01 ADVENTURER 13/19",
-  "data": "20/10/2026",
-  "periodo": "13/19",
-  "chave": "<79afe050-9832-49d9-9f59-d0602b61be67@uol.com.br>_ADVENTURERBOLETIM01pdf",
-  "grupo": "ADVENTURER|01",
-  "retificacao": false,
-  "recebido_em": "2026-10-20T20:08:50-03:00",
-  "enviado_em": "2026-10-22T08:41:53-03:00"
  }
 ]
