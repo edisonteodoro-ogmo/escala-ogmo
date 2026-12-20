@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T21:23:58-03:00",
+ "atualizado_em": "2026-12-19T21:26:21-03:00",
  "lido_em": "2026-12-19T21:21:40-03:00",
  "total": 12,
  "navios": [
@@ -19,7 +19,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 10 h (última posição a 0 mn)",
+    "texto": "sem sinal há 11 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T23:55:57+00:00"
+    "visto_em": "2026-12-11T00:26:21+00:00"
    }
   },
   {
@@ -284,21 +284,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 15 h",
+    "situacao": "movimento",
+    "texto": "navegando a 13.6 nós · destino Piraeus, Greece",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
     "eta": "2026-12-21T12:00+00:00",
-    "sog": 14.2,
+    "sog": 13.6,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T08:55:57+00:00"
+    "visto_em": "2026-12-20T00:09:21+00:00"
    }
   },
   {
