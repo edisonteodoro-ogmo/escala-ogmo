@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T11:54:54-03:00",
+ "atualizado_em": "2026-12-20T11:59:37-03:00",
  "dias": [
   {
    "data": "2026-12-20",
@@ -111,6 +111,20 @@
    "data": "2026-12-21",
    "periodos": {
     "1": [
+     {
+      "req": 61981,
+      "navio": "ELKA LEBLON",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "aguardando",
+      "extra": "📍 entra P2 20/12 18:00"
+     },
      {
       "req": 61965,
       "navio": "SPAR POLLUX",
