@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-20T10:10:14-03:00",
- "lido_em": "2026-12-20T09:58:34-03:00",
+ "atualizado_em": "2026-12-20T10:15:27-03:00",
+ "lido_em": "2026-12-20T10:15:27-03:00",
  "total": 12,
  "navios": [
   {
@@ -71,6 +71,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "cais": "22/12 09:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -330,6 +331,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "SPAR POLLUX",
+    "horario": "22/12 08:00"
+   }
+  ],
+  "proximo": {
+   "navio": "QUEENSLAND",
+   "horario": "22/12 09:30"
+  },
+  "depois": []
+ },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
