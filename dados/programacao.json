@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T12:11:01-03:00",
+ "atualizado_em": "2026-12-20T12:16:19-03:00",
  "lido_em": "2026-12-20T12:11:01-03:00",
  "total": 12,
  "navios": [
@@ -19,7 +19,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 0 mn)",
+    "texto": "sem sinal há 7 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -76,7 +76,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 2 mn)",
+    "texto": "sem sinal há 7 h (última posição a 2 mn)",
     "lat": -23.8406,
     "lon": -45.4275,
     "dist_mn": 2.3,
