@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T11:27:22-03:00",
+ "atualizado_em": "2026-12-20T11:54:54-03:00",
  "dias": [
   {
    "data": "2026-12-20",
@@ -129,6 +129,22 @@
       "req": 61978,
       "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
+      "ternos": 3,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "2": [
+     {
+      "req": 61980,
+      "navio": "SPAR POLLUX",
+      "operador": "LOG LOGISTICA",
       "ternos": 2,
       "categorias": [
        "Arrumador",
@@ -140,7 +156,6 @@
       "onde": true
      }
     ],
-    "2": [],
     "3": [],
     "4": []
    },
