@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T18:39:11-03:00",
+ "atualizado_em": "2026-12-20T19:35:19-03:00",
  "dias": [
   {
    "data": "2026-12-20",
@@ -17,24 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P3",
-      "extra": "📍 sai 21/12 01:00",
-      "cargas": [
-       {
-        "carga": "ENTREGA RANCHO",
-        "tons": 5500,
-        "qtd": 1
-       },
-       {
-        "carga": "ENTREGA DTA'S",
-        "tons": 445,
-        "qtd": 9
-       },
-       {
-        "carga": "ENTREGA MATERIAL",
-        "tons": 795,
-        "qtd": 1
-       }
-      ]
+      "extra": "📍 sai 21/12 01:00"
      },
      {
       "req": 61971,
@@ -122,7 +105,9 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P2"
+      "posicao": "P2",
+      "obs": "TOTAL A SER MOVIMENTADO: 03 VOLUMES = 407 KGS 60 TAMBORES = 12.540 KGS 05 BALSAS DE ENTRADA = 687 KGS 05 BALSAS DE RETORNO = 687 KGS RANCHO = 10.700 KGS TOTALIZANDO = 25.021 KGS",
+      "resumo": "03 VOLUMES + 60 TAMBORES · 25.021 KG"
      },
      {
       "req": 61965,
