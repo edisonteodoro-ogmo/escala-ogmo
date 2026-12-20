@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T20:51:50-03:00",
+ "atualizado_em": "2026-12-20T20:54:26-03:00",
  "lido_em": "2026-12-20T20:47:14-03:00",
  "total": 12,
  "navios": [
@@ -50,16 +50,16 @@
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
-    "eta": "2026-12-25T08:00+00:00",
+    "eta": "2026-12-25T12:00+00:00",
     "sog": 11.7,
-    "calado": "7.0 m",
+    "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T23:23:31+00:00"
+    "visto_em": "2026-12-10T23:54:26+00:00"
    }
   },
   {
