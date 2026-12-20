@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T22:12:42-03:00",
+ "atualizado_em": "2026-12-19T22:24:46-03:00",
  "lido_em": "2026-12-19T22:10:27-03:00",
  "total": 12,
  "navios": [
@@ -19,7 +19,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 11 h (última posição a 0 mn)",
+    "texto": "sem sinal há 12 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -231,12 +231,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.7 nós · destino Cartagena, Spain",
+    "texto": "navegando a 9.6 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 9.7,
+    "sog": 9.6,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -244,7 +244,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T00:50:26+00:00"
+    "visto_em": "2026-12-20T01:20:46+00:00"
    }
   },
   {
