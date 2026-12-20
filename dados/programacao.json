@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T14:40:05-03:00",
+ "atualizado_em": "2026-12-20T14:42:39-03:00",
  "lido_em": "2026-12-20T14:34:39-03:00",
  "total": 12,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-20T17:30:59+00:00",
+    "visto_em": "2026-12-20T17:39:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
-    "lat": -23.8434,
+    "lat": -23.8435,
     "lon": -45.4368,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-20T17:30:20+00:00",
+    "visto_em": "2026-12-20T17:42:22+00:00",
     "sog": 0,
-    "rumo": 234,
+    "rumo": 232,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -193,12 +193,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 8.8 nós · destino San Lorenzo, Argentina",
+    "texto": "navegando a 9.2 nós · destino San Lorenzo, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo, Argentina",
     "eta": "2026-12-20T19:00+00:00",
-    "sog": 8.8,
+    "sog": 9.2,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -206,7 +206,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T17:08:56+00:00"
+    "visto_em": "2026-12-20T17:42:39+00:00"
    }
   },
   {
@@ -263,7 +263,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 33 h (última posição a 193 mn)",
+    "texto": "sem sinal há 34 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
@@ -285,12 +285,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.3 nós · destino Piraeus, Greece",
+    "texto": "navegando a 13.5 nós · destino Piraeus, Greece",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
     "eta": "2026-12-21T12:00+00:00",
-    "sog": 13.3,
+    "sog": 13.5,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T17:08:56+00:00"
+    "visto_em": "2026-12-20T17:41:39+00:00"
    }
   },
   {
@@ -316,12 +316,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7157,
+    "lat": -23.7154,
     "lon": -45.2945,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-20T17:20:53+00:00",
+    "visto_em": "2026-12-20T17:35:52+00:00",
     "sog": 0.1,
-    "rumo": 310,
+    "rumo": 78,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
