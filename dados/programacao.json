@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T08:05:06-03:00",
+ "atualizado_em": "2026-12-20T08:10:09-03:00",
  "lido_em": "2026-12-20T08:05:06-03:00",
  "total": 12,
  "navios": [
@@ -18,8 +18,8 @@
     "saida": "2026-12-13T22:18+00:00",
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
-    "situacao": "atracado",
-    "texto": "atracado em São Sebastião",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -75,8 +75,8 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.3 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 2 mn)",
     "lat": -23.8406,
     "lon": -45.4275,
     "dist_mn": 2.3,
@@ -138,7 +138,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 20 h (última posição a 310 mn)",
+    "texto": "sem sinal há 21 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
@@ -165,8 +165,8 @@
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 3.5 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 4 mn)",
     "lat": -23.8502,
     "lon": -45.4477,
     "dist_mn": 3.5,
