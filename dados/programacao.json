@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-20T11:42:51-03:00",
- "lido_em": "2026-12-20T11:38:09-03:00",
+ "atualizado_em": "2026-12-20T11:54:45-03:00",
+ "lido_em": "2026-12-20T11:54:45-03:00",
  "total": 12,
  "navios": [
   {
@@ -107,7 +107,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 6 h (última posição a 3 mn)",
+    "texto": "sem sinal há 7 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4387,
     "dist_mn": 2.9,
@@ -315,7 +315,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 8 mn)",
+    "texto": "sem sinal há 8 h (última posição a 8 mn)",
     "lat": -23.715,
     "lon": -45.2927,
     "dist_mn": 8.3,
