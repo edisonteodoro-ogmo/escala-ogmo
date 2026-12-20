@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T19:52:57-03:00",
+ "atualizado_em": "2026-12-20T19:55:39-03:00",
  "lido_em": "2026-12-20T19:45:01-03:00",
  "total": 12,
  "navios": [
@@ -109,11 +109,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.8 mn)",
     "lat": -23.8434,
-    "lon": -45.4369,
+    "lon": -45.437,
     "dist_mn": 2.8,
-    "visto_em": "2026-12-20T22:15:23+00:00",
-    "sog": 0,
-    "rumo": 216,
+    "visto_em": "2026-12-20T22:54:21+00:00",
+    "sog": 0.1,
+    "rumo": 159,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -198,7 +198,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.3,
+    "sog": 0.1,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -206,7 +206,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T22:21:11+00:00"
+    "visto_em": "2026-12-20T22:53:45+00:00"
    }
   },
   {
