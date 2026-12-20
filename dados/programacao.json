@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T07:55:05-03:00",
+ "atualizado_em": "2026-12-20T07:57:41-03:00",
  "lido_em": "2026-12-20T07:48:01-03:00",
  "total": 12,
  "navios": [
@@ -106,8 +106,8 @@
     "saida": "2026-12-19T01:57+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4387,
     "dist_mn": 2.9,
@@ -315,7 +315,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 3 h (última posição a 8 mn)",
+    "texto": "sem sinal há 4 h (última posição a 8 mn)",
     "lat": -23.715,
     "lon": -45.2927,
     "dist_mn": 8.3,
