@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T18:47:45-03:00",
+ "atualizado_em": "2026-12-20T18:52:39-03:00",
  "lido_em": "2026-12-20T18:41:52-03:00",
  "total": 12,
  "navios": [
@@ -198,7 +198,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.3,
+    "sog": 0.2,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -206,7 +206,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T21:20:45+00:00"
+    "visto_em": "2026-12-20T21:51:39+00:00"
    }
   },
   {
@@ -290,7 +290,7 @@
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
     "eta": "2026-12-20T20:30+00:00",
-    "sog": 0.6,
+    "sog": 0.4,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T21:19:45+00:00"
+    "visto_em": "2026-12-20T21:52:39+00:00"
    }
   },
   {
