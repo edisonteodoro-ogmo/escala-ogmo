@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T04:29:44-03:00",
+ "atualizado_em": "2026-12-20T04:34:35-03:00",
  "lido_em": "2026-12-20T04:27:33-03:00",
  "total": 12,
  "navios": [
@@ -231,12 +231,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 9.0 nós · destino Cartagena, Spain",
+    "texto": "navegando a 8.6 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 9.0,
+    "sog": 8.6,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -244,7 +244,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T07:02:36+00:00"
+    "visto_em": "2026-12-20T07:30:35+00:00"
    }
   },
   {
