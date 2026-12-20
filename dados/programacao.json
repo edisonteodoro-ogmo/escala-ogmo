@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T09:25:37-03:00",
+ "atualizado_em": "2026-12-20T09:27:57-03:00",
  "lido_em": "2026-12-20T09:25:37-03:00",
  "total": 12,
  "navios": [
@@ -193,7 +193,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em San Nicolas, Argentina · destino San Lorenzo, Argentina",
+    "texto": "fundeado em San Nicolas, Argentina · destino San Lorenzo, Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo, Argentina",
@@ -204,9 +204,9 @@
     "saida": "2026-12-17T21:47+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
-    "status_ais": "atracado",
+    "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T11:52:56+00:00"
+    "visto_em": "2026-12-20T12:26:57+00:00"
    }
   },
   {
@@ -285,12 +285,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.7 nós · destino Piraeus, Greece",
+    "texto": "navegando a 13.5 nós · destino Piraeus, Greece",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus, Greece",
     "eta": "2026-12-21T12:00+00:00",
-    "sog": 13.7,
+    "sog": 13.5,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -298,7 +298,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-20T11:55:56+00:00"
+    "visto_em": "2026-12-20T12:26:57+00:00"
    }
   },
   {
