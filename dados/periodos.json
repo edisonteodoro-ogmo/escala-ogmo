@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T13:51:22-03:00",
+ "atualizado_em": "2026-12-21T14:09:50-03:00",
  "dias": [
   {
    "data": "2026-12-21",
@@ -66,6 +66,20 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 62021,
+      "navio": "SPAR POLLUX",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
      }
     ],
     "4": [
@@ -74,6 +88,20 @@
       "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
       "ternos": 2,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     },
+     {
+      "req": 62022,
+      "navio": "SPAR POLLUX",
+      "operador": "PRONAVE",
+      "ternos": 7,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -109,6 +137,20 @@
       "rancho": true,
       "posicao": "aguardando",
       "extra": "📍 entra P1 21/12 17:00"
+     },
+     {
+      "req": 62023,
+      "navio": "SPAR POLLUX",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
      }
     ],
     "2": [],
