@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T19:20:58-03:00",
+ "atualizado_em": "2026-12-21T19:28:10-03:00",
  "lido_em": "2026-12-21T19:20:58-03:00",
  "total": 13,
  "navios": [
@@ -75,8 +75,8 @@
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.3 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 2 mn)",
     "lat": -23.8396,
     "lon": -45.4278,
     "dist_mn": 2.3,
@@ -106,8 +106,8 @@
     "saida": "2026-12-19T01:57+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
-    "situacao": "fundeado",
-    "texto": "fundeado na área do porto (a 2.9 mn)",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 h (última posição a 3 mn)",
     "lat": -23.844,
     "lon": -45.438,
     "dist_mn": 2.9,
@@ -199,7 +199,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -207,7 +207,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T21:54:05+00:00"
+    "visto_em": "2026-12-21T22:27:16+00:00"
    }
   },
   {
