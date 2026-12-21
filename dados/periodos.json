@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T18:50:42-03:00",
+ "atualizado_em": "2026-12-21T18:56:54-03:00",
  "dias": [
   {
    "data": "2026-12-21",
@@ -107,8 +107,7 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "fundeado",
-      "extra": "📍 entra P1 21/12 17:15"
+      "posicao": "P1"
      },
      {
       "req": 62023,
