@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T03:42:20-03:00",
+ "atualizado_em": "2026-12-21T03:45:08-03:00",
  "lido_em": "2026-12-21T03:35:18-03:00",
  "total": 12,
  "navios": [
@@ -78,11 +78,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
     "lat": -23.8396,
-    "lon": -45.428,
+    "lon": -45.4279,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-21T05:46:38+00:00",
+    "visto_em": "2026-12-21T06:43:38+00:00",
     "sog": 0,
-    "rumo": 236,
+    "rumo": 240,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -198,7 +198,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.2,
+    "sog": 0.0,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -206,7 +206,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T06:12:30+00:00"
+    "visto_em": "2026-12-21T06:42:15+00:00"
    }
   },
   {
@@ -263,7 +263,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 46 h (última posição a 193 mn)",
+    "texto": "sem sinal há 47 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
