@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T03:59:58-03:00",
+ "atualizado_em": "2026-12-21T04:07:15-03:00",
  "lido_em": "2026-12-21T03:52:41-03:00",
  "total": 12,
  "navios": [
@@ -71,17 +71,18 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "cais": "22/12 21:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8398,
-    "lon": -45.4279,
+    "lat": -23.8397,
+    "lon": -45.4281,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-21T06:55:38+00:00",
+    "visto_em": "2026-12-21T07:04:38+00:00",
     "sog": 0,
-    "rumo": 250,
+    "rumo": 242,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -137,7 +138,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 40 h (última posição a 310 mn)",
+    "texto": "sem sinal há 41 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
@@ -169,7 +170,7 @@
     "lat": -23.8491,
     "lon": -45.4466,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-21T06:55:51+00:00",
+    "visto_em": "2026-12-21T07:01:55+00:00",
     "sog": 0,
     "rumo": 177,
     "calado": 4.6,
@@ -230,12 +231,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.3 nós · destino Cartagena, Spain",
+    "texto": "navegando a 10.2 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 11.3,
+    "sog": 10.2,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -243,7 +244,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T06:35:18+00:00"
+    "visto_em": "2026-12-21T07:06:21+00:00"
    }
   },
   {
@@ -330,6 +331,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "SPAR POLLUX",
+    "horario": "22/12 20:30"
+   }
+  ],
+  "proximo": {
+   "navio": "QUEENSLAND",
+   "horario": "22/12 21:30"
+  },
+  "depois": []
+ },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
