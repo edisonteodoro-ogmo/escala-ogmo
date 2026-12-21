@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-21T07:02:43-03:00",
- "titulo": "Planilha: troca na Multifunção",
- "imagem": "planilha/20261221_070243_838825.png",
+ "atualizado_em": "2026-12-21T12:57:18-03:00",
+ "titulo": "21/12/2026 · 13/19",
+ "imagem": "planilha/20261221_125718_095283.png",
  "historico": [
+  {
+   "quando": "2026-12-21T12:57:18-03:00",
+   "titulo": "21/12/2026 · 13/19",
+   "imagem": "planilha/20261221_125718_095283.png"
+  },
   {
    "quando": "2026-12-21T07:02:43-03:00",
    "titulo": "Planilha: troca na Multifunção",
@@ -197,11 +202,6 @@
    "quando": "2026-12-11T12:00:03-03:00",
    "titulo": "11/12/2026 · 07/13",
    "imagem": "planilha/20261211_120003_699550.png"
-  },
-  {
-   "quando": "2026-12-10T20:53:27-03:00",
-   "titulo": "10/12/2026 · 01/07",
-   "imagem": "planilha/20261210_205327_287710.png"
   }
  ]
 }
