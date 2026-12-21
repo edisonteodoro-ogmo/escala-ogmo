@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T14:04:17-03:00",
+ "atualizado_em": "2026-12-21T14:14:11-03:00",
  "lido_em": "2026-12-21T13:59:25-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-21T16:51:59+00:00",
+    "visto_em": "2026-12-21T17:03:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -139,7 +139,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 50 h (última posição a 310 mn)",
+    "texto": "sem sinal há 51 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
@@ -171,9 +171,9 @@
     "lat": -23.849,
     "lon": -45.4464,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-21T16:59:04+00:00",
+    "visto_em": "2026-12-21T17:10:54+00:00",
     "sog": 0,
-    "rumo": 207,
+    "rumo": 198,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -199,7 +199,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.3,
+    "sog": 0.2,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -207,7 +207,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T16:42:34+00:00"
+    "visto_em": "2026-12-21T17:12:18+00:00"
    }
   },
   {
