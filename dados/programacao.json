@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-21T11:08:46-03:00",
- "lido_em": "2026-12-21T11:03:27-03:00",
- "total": 12,
+ "atualizado_em": "2026-12-21T11:18:53-03:00",
+ "lido_em": "2026-12-21T11:18:52-03:00",
+ "total": 13,
  "navios": [
   {
    "nome": "SPAR POLLUX",
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-21T13:57:59+00:00",
+    "visto_em": "2026-12-21T14:09:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -64,7 +64,7 @@
   },
   {
    "nome": "QUEENSLAND",
-   "faixa": "NAVIOS PROGRAMADOS C",
+   "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "04/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
@@ -93,7 +93,7 @@
   },
   {
    "nome": "WHITE PEARL",
-   "faixa": "NAVIOS PROGRAMADOS D",
+   "faixa": "NAVIOS PROGRAMADOS C",
    "previsao": "07/11/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "4.500 UN",
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.844,
+    "lat": -23.8441,
     "lon": -45.438,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-21T14:06:23+00:00",
+    "visto_em": "2026-12-21T14:15:29+00:00",
     "sog": 0,
-    "rumo": 207,
+    "rumo": 206,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -124,7 +124,7 @@
   },
   {
    "nome": "DRAWSKO",
-   "faixa": "NAVIOS PROGRAMADOS D",
+   "faixa": "NAVIOS PROGRAMADOS C",
    "previsao": "26/12/2026",
    "carga": "CEVADA / MALTE",
    "qtd": "20.000 t",
@@ -156,7 +156,7 @@
   },
   {
    "nome": "ADRIATIC ROSE",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "15/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "5.000 UN",
@@ -184,7 +184,7 @@
   },
   {
    "nome": "DISCOVERER",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "15/12/2026",
    "carga": "TRIGO",
    "qtd": "30.000 t",
@@ -331,6 +331,35 @@
     "destino_aqui": true,
     "eta": "2026-12-01T09:00+00:00"
    }
+  },
+  {
+   "nome": "BBC GENEVA",
+   "faixa": "NAVIOS PROGRAMADOS G",
+   "previsao": "02/01/2027",
+   "carga": "CARGA PROJETO",
+   "qtd": "500 t",
+   "operador": "PROPORTO BRASIL",
+   "local": "ARMAZEM CDSS",
+   "situacao": "PROGRAMADO",
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 3 dias",
+    "nome_ais": "BBC GENEVA",
+    "link": "https://www.vesselfinder.com/?imo=9964467",
+    "destino": "Salvador, Brazil",
+    "eta": "2026-12-30T14:00+00:00",
+    "sog": 13.5,
+    "calado": "7.1 m",
+    "ultimo_porto": "Sainte Catherine, Canada",
+    "saida": "2026-12-12T03:07+00:00",
+    "imo": 9964467,
+    "mmsi": 305578000,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-18T14:18:53+00:00"
+   }
   }
  ],
  "cais": {
@@ -347,7 +376,7 @@
   },
   "depois": []
  },
- "ais_navios": 11,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
