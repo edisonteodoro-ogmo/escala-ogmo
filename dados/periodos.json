@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T08:32:13-03:00",
+ "atualizado_em": "2026-12-21T08:39:57-03:00",
  "dias": [
   {
    "data": "2026-12-21",
@@ -17,6 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
+      "extra": "📍 sai 21/12 19:00",
       "obs": "TOTAL A SER MOVIMENTADO: 03 VOLUMES = 407 KGS 60 TAMBORES = 12.540 KGS 05 BALSAS DE ENTRADA = 687 KGS 05 BALSAS DE RETORNO = 687 KGS RANCHO = 10.700 KGS TOTALIZANDO = 25.021 KGS",
       "resumo": "03 VOLUMES + 60 TAMBORES · 25.021 KG"
      },
@@ -41,20 +42,6 @@
       "navio": "SPAR POLLUX",
       "operador": "LOG LOGISTICA",
       "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     },
-     {
-      "req": 62006,
-      "navio": "SPAR POLLUX",
-      "operador": "PRONAVE",
-      "ternos": 7,
       "categorias": [
        "Arrumador",
        "Conferente",
