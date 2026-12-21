@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T11:39:39-03:00",
- "lido_em": "2026-12-21T11:34:36-03:00",
+ "atualizado_em": "2026-12-21T11:50:24-03:00",
+ "lido_em": "2026-12-21T11:50:24-03:00",
  "total": 13,
  "navios": [
   {
@@ -77,12 +77,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.3 mn)",
-    "lat": -23.8394,
-    "lon": -45.428,
+    "lat": -23.8395,
+    "lon": -45.4279,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-21T14:01:51+00:00",
+    "visto_em": "2026-12-21T14:40:53+00:00",
     "sog": 0,
-    "rumo": 225,
+    "rumo": 236,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -169,11 +169,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
     "lat": -23.849,
-    "lon": -45.4464,
+    "lon": -45.4465,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-21T14:07:56+00:00",
+    "visto_em": "2026-12-21T14:46:56+00:00",
     "sog": 0,
-    "rumo": 215,
+    "rumo": 202,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -264,7 +264,7 @@
     "mmsi": "538010087",
     "nome_ais": "V BROS",
     "situacao": "velho",
-    "texto": "sem sinal há 54 h (última posição a 193 mn)",
+    "texto": "sem sinal há 55 h (última posição a 193 mn)",
     "lat": -26.0317,
     "lon": -47.9601,
     "dist_mn": 192.9,
@@ -358,7 +358,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T14:18:53+00:00"
+    "visto_em": "2026-12-18T14:50:30+00:00"
    }
   }
  ],
