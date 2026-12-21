@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T17:14:07-03:00",
+ "atualizado_em": "2026-12-21T17:21:08-03:00",
  "lido_em": "2026-12-21T17:11:16-03:00",
  "total": 13,
  "navios": [
@@ -71,6 +71,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "cais": "22/12 21:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -198,7 +199,7 @@
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "San Lorenzo Anch., Argentina",
     "chegou": "2026-12-20T19:42+00:00",
-    "sog": 0.2,
+    "sog": 0.1,
     "calado": "7.6 m",
     "ultimo_porto": "San Nicolas, Argentina",
     "saida": "2026-12-20T13:01+00:00",
@@ -206,7 +207,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T19:47:55+00:00"
+    "visto_em": "2026-12-21T20:18:14+00:00"
    }
   },
   {
@@ -361,6 +362,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "SPAR POLLUX",
+    "horario": "22/12 20:30"
+   }
+  ],
+  "proximo": {
+   "navio": "QUEENSLAND",
+   "horario": "22/12 21:30"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
