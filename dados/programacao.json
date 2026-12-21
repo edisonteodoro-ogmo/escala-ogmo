@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T03:24:48-03:00",
- "lido_em": "2026-12-21T03:20:10-03:00",
+ "atualizado_em": "2026-12-21T03:35:18-03:00",
+ "lido_em": "2026-12-21T03:35:18-03:00",
  "total": 12,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-21T06:18:58+00:00",
+    "visto_em": "2026-12-21T06:33:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -108,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8443,
-    "lon": -45.4384,
+    "lat": -23.8442,
+    "lon": -45.4385,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-21T06:21:22+00:00",
+    "visto_em": "2026-12-21T06:27:24+00:00",
     "sog": 0,
-    "rumo": 114,
+    "rumo": 138,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -231,12 +231,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.4 nós · destino Cartagena, Spain",
+    "texto": "navegando a 11.3 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 11.4,
+    "sog": 11.3,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -244,7 +244,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T06:05:04+00:00"
+    "visto_em": "2026-12-21T06:35:18+00:00"
    }
   },
   {
