@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T11:26:56-03:00",
- "lido_em": "2026-12-21T11:18:52-03:00",
+ "atualizado_em": "2026-12-21T11:34:37-03:00",
+ "lido_em": "2026-12-21T11:34:36-03:00",
  "total": 13,
  "navios": [
   {
@@ -212,7 +212,7 @@
   },
   {
    "nome": "S.ARAS",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "23/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "10.000 UN",
@@ -222,7 +222,7 @@
   },
   {
    "nome": "STAR NAVARRA",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "15/01/2027",
    "carga": "SULFATO SÓDIO",
    "qtd": "10.000 t",
@@ -250,7 +250,7 @@
   },
   {
    "nome": "V BROS",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "30/01/2027",
    "carga": "TRIGO",
    "qtd": "30.000 t",
@@ -276,7 +276,7 @@
   },
   {
    "nome": "BALHA ONE",
-   "faixa": "NAVIOS PROGRAMADOS F",
+   "faixa": "NAVIOS PROGRAMADOS E",
    "previsao": "09/01/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
@@ -305,7 +305,7 @@
   },
   {
    "nome": "DANUBE 1",
-   "faixa": "NAVIOS PROGRAMADOS G",
+   "faixa": "NAVIOS PROGRAMADOS F",
    "previsao": "01/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "3.500 UN",
