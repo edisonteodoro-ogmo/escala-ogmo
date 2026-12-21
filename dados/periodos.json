@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T14:47:16-03:00",
+ "atualizado_em": "2026-12-21T14:52:32-03:00",
  "dias": [
   {
    "data": "2026-12-21",
@@ -17,6 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P2",
+      "extra": "📍 sai 21/12 20:30",
       "obs": "TOTAL A SER MOVIMENTADO: 03 VOLUMES = 407 KGS 60 TAMBORES = 12.540 KGS 05 BALSAS DE ENTRADA = 687 KGS 05 BALSAS DE RETORNO = 687 KGS RANCHO = 10.700 KGS TOTALIZANDO = 25.021 KGS",
       "resumo": "03 VOLUMES + 60 TAMBORES · 25.021 KG"
      },
@@ -135,7 +136,7 @@
       ],
       "rancho": true,
       "posicao": "aguardando",
-      "extra": "📍 previsto 21/12 17:00"
+      "extra": "📍 entra P1 21/12 18:30"
      },
      {
       "req": 62023,
