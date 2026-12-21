@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T08:29:06-03:00",
+ "atualizado_em": "2026-12-21T08:31:53-03:00",
  "lido_em": "2026-12-21T08:18:19-03:00",
  "total": 12,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-21T11:18:59+00:00",
+    "visto_em": "2026-12-21T11:27:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -71,7 +71,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "22/12 21:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -80,7 +79,7 @@
     "lat": -23.8395,
     "lon": -45.4278,
     "dist_mn": 2.3,
-    "visto_em": "2026-12-21T11:04:46+00:00",
+    "visto_em": "2026-12-21T11:22:46+00:00",
     "sog": 0,
     "rumo": 233,
     "calado": 7.7,
@@ -290,7 +289,7 @@
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus Anch., Greece",
     "chegou": "2026-12-20T21:23+00:00",
-    "sog": 0.6,
+    "sog": 0.7,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -298,7 +297,7 @@
     "mmsi": 341573002,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T10:58:01+00:00"
+    "visto_em": "2026-12-21T11:30:59+00:00"
    }
   },
   {
@@ -316,12 +315,12 @@
     "nome_ais": "DANUBE 1",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
-    "lat": -23.7156,
-    "lon": -45.2946,
+    "lat": -23.7152,
+    "lon": -45.2949,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-21T10:32:53+00:00",
+    "visto_em": "2026-12-21T11:23:50+00:00",
     "sog": 0.1,
-    "rumo": 326,
+    "rumo": 336,
     "calado": 6.7,
     "imo": 9190987,
     "status_ais": "fundeado",
@@ -331,20 +330,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "SPAR POLLUX",
-    "horario": "22/12 20:30"
-   }
-  ],
-  "proximo": {
-   "navio": "QUEENSLAND",
-   "horario": "22/12 21:30"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
