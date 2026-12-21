@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T10:58:05-03:00",
- "lido_em": "2026-12-21T10:47:01-03:00",
+ "atualizado_em": "2026-12-21T11:03:59-03:00",
+ "lido_em": "2026-12-21T11:03:27-03:00",
  "total": 12,
  "navios": [
   {
@@ -125,12 +125,13 @@
   {
    "nome": "DRAWSKO",
    "faixa": "NAVIOS PROGRAMADOS D",
-   "previsao": "12/12/2026",
+   "previsao": "26/12/2026",
    "carga": "CEVADA / MALTE",
    "qtd": "20.000 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
+   "marca": "alterado",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Montevideo, Uruguay",
@@ -276,12 +277,13 @@
   {
    "nome": "BALHA ONE",
    "faixa": "NAVIOS PROGRAMADOS F",
-   "previsao": "04/01/2027",
+   "previsao": "09/01/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
+   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
