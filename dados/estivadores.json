@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T19:02:07-03:00",
+ "atualizado_em": "2026-12-21T19:05:32-03:00",
  "total": 64,
  "resumo": {
   "total": 64,
@@ -10,8 +10,8 @@
   "guin": 24,
   "emp": 9,
   "pte": 19,
-  "pego": 13,
-  "livre": 42
+  "pego": 9,
+  "livre": 46
  },
  "pessoas": [
   {
@@ -52,7 +52,7 @@
    "guin": 3,
    "emp": null,
    "pte": 3,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 5,
@@ -82,7 +82,7 @@
    "guin": 4,
    "emp": null,
    "pte": 4,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 8,
@@ -92,7 +92,7 @@
    "guin": 5,
    "emp": null,
    "pte": 5,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 9,
@@ -142,7 +142,7 @@
    "guin": 8,
    "emp": null,
    "pte": 8,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 14,
@@ -152,7 +152,7 @@
    "guin": null,
    "emp": 2,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 15,
@@ -172,7 +172,7 @@
    "guin": 9,
    "emp": 3,
    "pte": 9,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 17,
@@ -191,7 +191,7 @@
    "guin": null,
    "emp": 4,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 19,
@@ -240,7 +240,7 @@
    "guin": 12,
    "emp": 6,
    "pte": 12,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 24,
@@ -260,7 +260,7 @@
    "guin": 14,
    "emp": null,
    "pte": null,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 26,
@@ -299,7 +299,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 30,
@@ -338,7 +338,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 34,
@@ -357,7 +357,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 36,
@@ -376,7 +376,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 38,
@@ -396,7 +396,7 @@
    "guin": null,
    "emp": 8,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 40,
@@ -474,7 +474,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 48,
@@ -603,7 +603,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "livre"
+   "sit": "pego"
   },
   {
    "num": 61,
@@ -646,5 +646,5 @@
    "sit": "livre"
   }
  ],
- "atual": "21/12 13h"
+ "atual": "21/12 1h"
 }
