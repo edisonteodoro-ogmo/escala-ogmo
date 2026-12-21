@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T07:00:00-03:00",
+ "atualizado_em": "2026-12-21T07:02:33-03:00",
  "atual": "21/12 7h",
  "anterior": "20/12 1h",
  "categorias": [
@@ -11,9 +11,9 @@
  ],
  "resumo": {
   "Estivador": {
-   "agora": 31,
+   "agora": 32,
    "6h": 7,
-   "11h": 26
+   "11h": 25
   },
   "Arrumador": {
    "agora": 27,
@@ -700,7 +700,7 @@
    "num": 403,
    "nome": "JOSE AUGUSTO DA SILVA JUNIOR",
    "cat": "Estivador",
-   "st": "11h",
+   "st": "agora",
    "est": 42
   },
   {
