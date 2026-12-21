@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T17:58:50-03:00",
+ "atualizado_em": "2026-12-21T18:09:16-03:00",
  "lido_em": "2026-12-21T17:58:50-03:00",
  "total": 13,
  "navios": [
@@ -139,7 +139,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 54 h (última posição a 310 mn)",
+    "texto": "sem sinal há 55 h (última posição a 310 mn)",
     "lat": -21.4425,
     "lon": -40.4381,
     "dist_mn": 309.6,
