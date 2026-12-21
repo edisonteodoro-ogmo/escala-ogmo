@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T23:47:17-03:00",
+ "atualizado_em": "2026-12-20T23:57:19-03:00",
  "lido_em": "2026-12-20T23:47:17-03:00",
  "total": 12,
  "navios": [
@@ -167,12 +167,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.4 mn)",
-    "lat": -23.8489,
-    "lon": -45.4468,
+    "lat": -23.8488,
+    "lon": -45.4469,
     "dist_mn": 3.4,
-    "visto_em": "2026-12-21T02:43:58+00:00",
+    "visto_em": "2026-12-21T02:52:58+00:00",
     "sog": 0,
-    "rumo": 167,
+    "rumo": 163,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -231,12 +231,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 6.4 nós · destino Cartagena, Spain",
+    "texto": "navegando a 6.5 nós · destino Cartagena, Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-21T10:00+00:00",
-    "sog": 6.4,
+    "sog": 6.5,
     "calado": "6.4 m",
     "ultimo_porto": "Livorno, Italy",
     "saida": "2026-12-18T10:36+00:00",
@@ -244,7 +244,7 @@
     "mmsi": 538007656,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-21T02:26:42+00:00"
+    "visto_em": "2026-12-21T02:57:19+00:00"
    }
   },
   {
