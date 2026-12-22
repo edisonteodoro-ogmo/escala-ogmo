@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T17:22:01-03:00",
+ "atualizado_em": "2026-12-22T17:29:36-03:00",
  "lido_em": "2026-12-22T17:22:01-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-22T20:18:59+00:00",
+    "visto_em": "2026-12-22T20:28:00+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -138,14 +138,14 @@
     "saida": "2026-12-21T23:22+00:00",
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
-    "situacao": "velho",
-    "texto": "sem sinal há 16 h (última posição a 323 mn)",
-    "lat": -21.104,
-    "lon": -40.3785,
-    "dist_mn": 322.6,
-    "visto_em": "2026-12-22T03:42:19+00:00",
-    "sog": 12,
-    "rumo": 192,
+    "situacao": "caminho",
+    "texto": "navegando a 11.8 nós, a 154 mn · destino São Sebastião",
+    "lat": -23.35,
+    "lon": -42.6424,
+    "dist_mn": 154.3,
+    "visto_em": "2026-12-22T20:28:49+00:00",
+    "sog": 11.8,
+    "rumo": 253,
     "calado": 8.8,
     "imo": 9393450,
     "status_ais": "navegando",
@@ -274,7 +274,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-22T19:56:27+00:00"
+    "visto_em": "2026-12-22T20:26:36+00:00"
    }
   },
   {
@@ -289,12 +289,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.8 nós · destino Alger (Algiers), Algeria",
+    "texto": "navegando a 13.4 nós · destino Alger (Algiers), Algeria",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
     "eta": "2026-12-26T03:00+00:00",
-    "sog": 13.8,
+    "sog": 13.4,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
@@ -302,7 +302,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-22T19:59:27+00:00"
+    "visto_em": "2026-12-22T20:29:36+00:00"
    }
   },
   {
@@ -359,7 +359,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T19:59:27+00:00"
+    "visto_em": "2026-12-18T20:29:36+00:00"
    }
   }
  ],
