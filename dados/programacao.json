@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-22T08:40:30-03:00",
- "lido_em": "2026-12-22T08:28:07-03:00",
+ "atualizado_em": "2026-12-22T08:43:14-03:00",
+ "lido_em": "2026-12-22T08:43:14-03:00",
  "total": 13,
  "navios": [
   {
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T11:12:54+00:00"
+    "visto_em": "2026-12-10T11:43:14+00:00"
    }
   },
   {
@@ -80,9 +80,9 @@
     "lat": -23.8413,
     "lon": -45.4298,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-22T11:14:28+00:00",
+    "visto_em": "2026-12-22T11:38:28+00:00",
     "sog": 0,
-    "rumo": 61,
+    "rumo": 59,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -139,7 +139,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h (última posição a 323 mn)",
+    "texto": "sem sinal há 8 h (última posição a 323 mn)",
     "lat": -21.104,
     "lon": -40.3785,
     "dist_mn": 322.6,
@@ -168,12 +168,12 @@
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
-    "lat": -23.8503,
+    "lat": -23.8502,
     "lon": -45.4477,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-22T11:11:04+00:00",
+    "visto_em": "2026-12-22T11:35:07+00:00",
     "sog": 0,
-    "rumo": 66,
+    "rumo": 62,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
