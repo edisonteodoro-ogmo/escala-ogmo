@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T07:13:29-03:00",
+ "atualizado_em": "2026-12-22T08:18:16-03:00",
  "dias": [
   {
    "data": "2026-12-22",
@@ -41,7 +41,22 @@
       "onde": true
      }
     ],
-    "2": [],
+    "2": [
+     {
+      "req": 62036,
+      "navio": "SPAR POLLUX",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
     "3": [],
     "4": []
    },
