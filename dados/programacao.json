@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T07:08:29-03:00",
+ "atualizado_em": "2026-12-22T07:10:50-03:00",
  "lido_em": "2026-12-22T07:06:16-03:00",
  "total": 13,
  "navios": [
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-22T09:39:59+00:00",
+    "visto_em": "2026-12-22T10:03:59+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T09:40:31+00:00"
+    "visto_em": "2026-12-10T10:10:56+00:00"
    }
   },
   {
@@ -71,17 +71,18 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "cais": "23/12 01:00",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.4 mn)",
     "lat": -23.841,
-    "lon": -45.4298,
+    "lon": -45.4297,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-22T09:35:25+00:00",
+    "visto_em": "2026-12-22T09:59:26+00:00",
     "sog": 0,
-    "rumo": 56,
+    "rumo": 58,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -107,12 +108,12 @@
     "nome_ais": "WHITE PEARL",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.9 mn)",
-    "lat": -23.8449,
+    "lat": -23.8447,
     "lon": -45.4388,
     "dist_mn": 2.9,
-    "visto_em": "2026-12-22T09:51:29+00:00",
+    "visto_em": "2026-12-22T10:00:32+00:00",
     "sog": 0,
-    "rumo": 63,
+    "rumo": 44,
     "calado": 5,
     "imo": 7615309,
     "status_ais": "fundeado",
@@ -170,9 +171,9 @@
     "lat": -23.8502,
     "lon": -45.4477,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-22T09:35:06+00:00",
+    "visto_em": "2026-12-22T10:11:02+00:00",
     "sog": 0,
-    "rumo": 58,
+    "rumo": 70,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -361,6 +362,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "SPAR POLLUX",
+    "horario": "23/12 00:30"
+   }
+  ],
+  "proximo": {
+   "navio": "QUEENSLAND",
+   "horario": "23/12 01:00"
+  },
+  "depois": []
+ },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
