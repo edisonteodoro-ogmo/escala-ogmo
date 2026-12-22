@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T07:03:53-03:00",
+ "atualizado_em": "2026-12-22T07:13:29-03:00",
  "dias": [
   {
    "data": "2026-12-22",
@@ -17,6 +17,7 @@
       ],
       "rancho": true,
       "posicao": "P1",
+      "extra": "📍 sai 22/12 22:00",
       "cargas": [
        {
         "carga": "ENTREGA RANCHO",
