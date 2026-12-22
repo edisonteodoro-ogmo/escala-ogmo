@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T21:05:17-03:00",
- "lido_em": "2026-12-21T21:00:03-03:00",
+ "atualizado_em": "2026-12-21T21:17:29-03:00",
+ "lido_em": "2026-12-21T21:17:07-03:00",
  "total": 13,
  "navios": [
   {
@@ -19,7 +19,7 @@
     "mmsi": "257474670",
     "nome_ais": "SPAR POLLUX",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 0 mn)",
+    "texto": "sem sinal há 5 h (última posição a 0 mn)",
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
@@ -167,7 +167,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 4 h (última posição a 3 mn)",
+    "texto": "sem sinal há 5 h (última posição a 3 mn)",
     "lat": -23.8489,
     "lon": -45.4466,
     "dist_mn": 3.4,
@@ -358,7 +358,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T23:47:12+00:00"
+    "visto_em": "2026-12-19T00:17:35+00:00"
    }
   }
  ],
