@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T21:20:34-03:00",
+ "atualizado_em": "2026-12-21T22:12:32-03:00",
  "dias": [
   {
    "data": "2026-12-21",
@@ -15,9 +15,7 @@
        "Conferente",
        "Estivador"
       ],
-      "rancho": true,
-      "posicao": "P2",
-      "extra": "📍 sai 21/12 21:00"
+      "rancho": true
      },
      {
       "req": 61978,
