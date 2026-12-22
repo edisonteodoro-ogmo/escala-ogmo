@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T22:25:33-03:00",
+ "atualizado_em": "2026-12-21T22:33:21-03:00",
  "lido_em": "2026-12-21T22:22:23-03:00",
  "total": 13,
  "navios": [
@@ -194,17 +194,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 3.6 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
+    "texto": "atracado em San Lorenzo Anch., Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
-    "sog": 3.6,
+    "sog": 0.6,
     "calado": "7.7 m",
     "ultimo_porto": "San Lorenzo Anch., Argentina",
     "saida": "2026-12-22T00:57+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
-    "status_ais": "navegando",
-    "visto_em": "2026-12-22T01:01:10+00:00"
+    "status_ais": "atracado",
+    "visto_em": "2026-12-22T01:31:21+00:00"
    }
   },
   {
