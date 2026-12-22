@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T10:05:45-03:00",
+ "atualizado_em": "2026-12-22T10:08:09-03:00",
  "lido_em": "2026-12-22T10:05:45-03:00",
  "total": 13,
  "navios": [
@@ -265,7 +265,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua Anch., Brazil",
     "chegou": "2026-12-20T06:29+00:00",
-    "sog": 0.2,
+    "sog": 0.0,
     "calado": "9.9 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-20T05:00+00:00",
@@ -273,7 +273,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-22T12:35:47+00:00"
+    "visto_em": "2026-12-22T13:06:15+00:00"
    }
   },
   {
@@ -294,7 +294,7 @@
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Piraeus Anch., Greece",
     "chegou": "2026-12-20T21:23+00:00",
-    "sog": 0.2,
+    "sog": 0.0,
     "calado": "7.2 m",
     "ultimo_porto": "Dumyat (Damietta), Egypt",
     "saida": "2026-12-15T20:36+00:00",
@@ -302,7 +302,7 @@
     "mmsi": 341573002,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-22T12:37:47+00:00"
+    "visto_em": "2026-12-22T13:07:15+00:00"
    }
   },
   {
