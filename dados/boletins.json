@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-22_19-01_021004_437353.png",
+  "titulo": "BOLETIM 16 SPAR POLLUX 19/01",
+  "data": "22/12/2026",
+  "periodo": "19/01",
+  "chave": "<2b58fb44-8111-4a16-81ac-9e0ea2846940@uol.com.br>_95SPARPOLLUXBOLETIM16pdf",
+  "grupo": "SPAR POLLUX|16",
+  "retificacao": false,
+  "recebido_em": "2026-12-22T02:09:22-03:00",
+  "enviado_em": "2026-12-22T02:10:04-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-21_13-19_205525_056671.png",
   "titulo": "BOLETIM 15 SPAR POLLUX 13/19",
   "data": "21/12/2026",
@@ -2066,38 +2077,5 @@
   "retificacao": false,
   "recebido_em": "2026-10-23T08:03:21-03:00",
   "enviado_em": "2026-10-23T08:43:43-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-22_13-19_084339_024011.png",
-  "titulo": "BOLETIM 03 ATAYAL MARINER 13/19",
-  "data": "22/10/2026",
-  "periodo": "13/19",
-  "chave": "<6aa7f17c-d55e-4db3-8aed-579395468736@uol.com.br>_76ATAYALMARINERBOLETIM3pdf",
-  "grupo": "ATAYAL MARINER|03",
-  "retificacao": false,
-  "recebido_em": "2026-10-22T19:33:30-03:00",
-  "enviado_em": "2026-10-23T08:43:39-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-22_07-13_084334_163993.png",
-  "titulo": "BOLETIM 02 ATAYAL MARINER 07/13",
-  "data": "22/10/2026",
-  "periodo": "07/13",
-  "chave": "<8536e16c-9240-47e4-b85a-55b609de244b@uol.com.br>_76ATAYALMARINERBOLETIM2pdf",
-  "grupo": "ATAYAL MARINER|02",
-  "retificacao": false,
-  "recebido_em": "2026-10-22T13:51:35-03:00",
-  "enviado_em": "2026-10-23T08:43:34-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-22_01-07_084329_232904.png",
-  "titulo": "BOLETIM 01 ATAYAL MARINER 01/07",
-  "data": "22/10/2026",
-  "periodo": "01/07",
-  "chave": "<12091c7d-338f-482b-a4dc-464f51b580c7@uol.com.br>_76ATAYALMARINERBOLETIM1pdf",
-  "grupo": "ATAYAL MARINER|01",
-  "retificacao": false,
-  "recebido_em": "2026-10-22T07:41:16-03:00",
-  "enviado_em": "2026-10-23T08:43:29-03:00"
  }
 ]
