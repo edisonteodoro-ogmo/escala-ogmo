@@ -1,14 +1,14 @@
 [
  {
-  "arquivo": "boletins/2026-12-23_07-13_141003_515353.png",
-  "titulo": "BOLETIM 01 QUENSLAND 07/13",
+  "arquivo": "boletins/2026-12-23_07-13_141035_868682.png",
+  "titulo": "BOLETIM 01 QUENSLAND 07/13 · RETIFICAÇÃO",
   "data": "23/12/2026",
   "periodo": "07/13",
-  "chave": "<12ac88e7-5750-4bfb-a411-02b43b8793fd@uol.com.br>_97QUENSLANDBOLETIM01pdf",
+  "chave": "<5dcc259e-758a-410a-aeca-0725b8e253d7@uol.com.br>_97QUENSLANDBOLETIM01pdf",
   "grupo": "QUENSLAND|01",
-  "retificacao": false,
-  "recebido_em": "2026-12-23T13:54:42-03:00",
-  "enviado_em": "2026-12-23T14:10:03-03:00"
+  "retificacao": true,
+  "recebido_em": "2026-12-23T13:59:07-03:00",
+  "enviado_em": "2026-12-23T14:10:35-03:00"
  },
  {
   "arquivo": "boletins/2026-12-22_19-01_221013_098699.png",
