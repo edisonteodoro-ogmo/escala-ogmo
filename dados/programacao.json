@@ -1,17 +1,17 @@
 {
- "atualizado_em": "2026-12-23T10:52:48-03:00",
- "lido_em": "2026-12-23T10:38:36-03:00",
+ "atualizado_em": "2026-12-23T10:55:13-03:00",
+ "lido_em": "2026-12-23T10:55:12-03:00",
  "total": 12,
  "navios": [
   {
    "nome": "QUEENSLAND",
-   "faixa": "NAVIOS ATRACADO",
+   "faixa": "NAVIOS OPERANDO",
    "previsao": "04/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "ATRACADO",
+   "situacao": "OPERANDO",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -98,7 +98,7 @@
    "qtd": "20.000 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
-   "situacao": "PROGRAMADO",
+   "situacao": "FUNDEADO",
    "marca": "alterado",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
@@ -214,7 +214,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T13:21:36+00:00"
+    "visto_em": "2026-12-23T13:54:19+00:00"
    }
   },
   {
