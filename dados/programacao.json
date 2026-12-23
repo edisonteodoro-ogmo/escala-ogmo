@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-22T22:31:42-03:00",
- "lido_em": "2026-12-22T22:21:39-03:00",
+ "atualizado_em": "2026-12-22T22:40:55-03:00",
+ "lido_em": "2026-12-22T22:40:55-03:00",
  "total": 13,
  "navios": [
   {
@@ -23,7 +23,7 @@
     "lat": -23.8108,
     "lon": -45.3965,
     "dist_mn": 0.2,
-    "visto_em": "2026-12-23T01:13:00+00:00",
+    "visto_em": "2026-12-23T01:37:00+00:00",
     "sog": 0,
     "rumo": 227,
     "calado": 8.3,
@@ -77,12 +77,12 @@
     "nome_ais": "QUEENSLAND",
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 2.4 mn)",
-    "lat": -23.8415,
-    "lon": -45.4279,
+    "lat": -23.8413,
+    "lon": -45.4278,
     "dist_mn": 2.4,
-    "visto_em": "2026-12-23T01:17:54+00:00",
+    "visto_em": "2026-12-23T01:29:54+00:00",
     "sog": 0,
-    "rumo": 329,
+    "rumo": 317,
     "calado": 7.7,
     "imo": 9186390,
     "status_ais": "fundeado",
@@ -169,11 +169,11 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 3.5 mn)",
     "lat": -23.8505,
-    "lon": -45.4472,
+    "lon": -45.4473,
     "dist_mn": 3.5,
-    "visto_em": "2026-12-23T01:23:06+00:00",
+    "visto_em": "2026-12-23T01:35:07+00:00",
     "sog": 0,
-    "rumo": 329,
+    "rumo": 335,
     "calado": 4.6,
     "imo": 9115949,
     "status_ais": "fundeado",
@@ -271,7 +271,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T01:08:54+00:00"
+    "visto_em": "2026-12-23T01:38:55+00:00"
    }
   },
   {
@@ -286,12 +286,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.7 nós · destino Alger (Algiers), Algeria",
+    "texto": "navegando a 13.6 nós · destino Alger (Algiers), Algeria",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
     "eta": "2026-12-26T03:00+00:00",
-    "sog": 13.7,
+    "sog": 13.6,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
@@ -299,7 +299,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T01:07:54+00:00"
+    "visto_em": "2026-12-23T01:30:55+00:00"
    }
   },
   {
@@ -318,9 +318,9 @@
     "situacao": "fundeado",
     "texto": "fundeado na área do porto (a 8.2 mn)",
     "lat": -23.7148,
-    "lon": -45.2953,
+    "lon": -45.295,
     "dist_mn": 8.2,
-    "visto_em": "2026-12-23T00:26:50+00:00",
+    "visto_em": "2026-12-23T01:32:51+00:00",
     "sog": 0,
     "rumo": 97,
     "calado": 6.7,
@@ -356,7 +356,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T01:09:54+00:00"
+    "visto_em": "2026-12-19T01:40:55+00:00"
    }
   }
  ],
