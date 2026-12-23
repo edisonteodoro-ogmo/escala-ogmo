@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T09:03:10-03:00",
+ "atualizado_em": "2026-12-23T09:07:40-03:00",
  "dias": [
   {
    "data": "2026-12-23",
@@ -55,16 +55,17 @@
       "extra": "📍 entra P1 23/12 10:00",
       "cargas": [
        {
-        "carga": "EMBARQUE MATERIAL",
-        "tons": 2487,
+        "carga": "EMBARQUE RANCHO",
+        "tons": 500,
         "qtd": 0
        },
        {
         "carga": "EMBARQUE DTA'S",
-        "tons": 3482,
+        "tons": 4636,
         "qtd": 0
        }
-      ]
+      ],
+      "obs": "SOLICITADO POR FABIO RODRIGUES PEÇAS ARMAZENADAS - 4636 Kg RANCHO BOA PRAÇA - 500 Kg"
      },
      {
       "req": 62050,
