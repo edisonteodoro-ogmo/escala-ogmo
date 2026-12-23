@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T20:51:33-03:00",
+ "atualizado_em": "2026-12-23T20:53:46-03:00",
  "lido_em": "2026-12-23T20:40:32-03:00",
  "total": 12,
  "navios": [
@@ -68,7 +68,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "24/12 05:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Tauranga, New Zealand",
@@ -333,20 +332,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "QUEENSLAND",
-    "horario": "24/12 04:00"
-   }
-  ],
-  "proximo": {
-   "navio": "WHITE PEARL",
-   "horario": "24/12 05:30"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
