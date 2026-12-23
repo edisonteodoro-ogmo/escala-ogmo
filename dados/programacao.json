@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T08:55:30-03:00",
+ "atualizado_em": "2026-12-23T08:58:06-03:00",
  "lido_em": "2026-12-23T08:45:01-03:00",
  "total": 12,
  "navios": [
@@ -40,7 +40,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "23/12 07:15",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -332,14 +331,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "QUEENSLAND",
-   "horario": "23/12 07:15"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
