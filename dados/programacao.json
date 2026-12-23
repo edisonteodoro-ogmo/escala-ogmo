@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T17:50:51-03:00",
+ "atualizado_em": "2026-12-23T17:53:03-03:00",
  "lido_em": "2026-12-23T17:44:58-03:00",
  "total": 12,
  "navios": [
@@ -56,7 +56,7 @@
     "mmsi": 538012957,
     "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-10T20:22:51+00:00"
+    "visto_em": "2026-12-10T20:53:09+00:00"
    }
   },
   {
@@ -259,7 +259,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h",
+    "texto": "sem sinal há 8 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
@@ -272,7 +272,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T13:22:51+00:00"
+    "visto_em": "2026-12-23T12:53:09+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T20:22:51+00:00"
+    "visto_em": "2026-12-18T20:53:09+00:00"
    }
   }
  ],
