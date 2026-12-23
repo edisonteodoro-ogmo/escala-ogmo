@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T21:52:35-03:00",
+ "atualizado_em": "2026-12-22T21:55:08-03:00",
  "lido_em": "2026-12-22T21:48:00-03:00",
  "total": 13,
  "navios": [
@@ -71,7 +71,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "23/12 02:30",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -233,17 +232,17 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "navegando a 6.5 nós · sem destino declarado · último porto Cartagena Anch., Spain",
+    "texto": "navegando · sem destino declarado · último porto Cartagena Anch., Spain",
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
-    "sog": 6.5,
+    "sog": 0.2,
     "calado": "6.5 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-22T23:54+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "navegando",
-    "visto_em": "2026-12-23T00:21:38+00:00"
+    "visto_em": "2026-12-23T00:54:14+00:00"
    }
   },
   {
@@ -360,20 +359,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "SPAR POLLUX",
-    "horario": "23/12 01:30"
-   }
-  ],
-  "proximo": {
-   "navio": "QUEENSLAND",
-   "horario": "23/12 02:30"
-  },
-  "depois": []
- },
  "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
