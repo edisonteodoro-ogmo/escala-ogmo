@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-23T16:50:38-03:00",
- "lido_em": "2026-12-23T16:39:08-03:00",
+ "atualizado_em": "2026-12-23T16:56:05-03:00",
+ "lido_em": "2026-12-23T16:56:03-03:00",
  "total": 12,
  "navios": [
   {
@@ -16,7 +16,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 17 h (última posição a 2 mn)",
+    "texto": "sem sinal há 18 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
