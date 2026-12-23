@@ -1,8 +1,36 @@
 {
- "atualizado_em": "2026-12-23T08:58:06-03:00",
- "lido_em": "2026-12-23T08:45:01-03:00",
+ "atualizado_em": "2026-12-23T09:00:49-03:00",
+ "lido_em": "2026-12-23T09:00:48-03:00",
  "total": 12,
  "navios": [
+  {
+   "nome": "QUEENSLAND",
+   "faixa": "NAVIOS ATRACADO",
+   "previsao": "04/12/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "7.000 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO",
+   "situacao": "ATRACADO",
+   "ais": {
+    "mmsi": "636017944",
+    "nome_ais": "QUEENSLAND",
+    "situacao": "velho",
+    "texto": "sem sinal há 10 h (última posição a 2 mn)",
+    "lat": -23.8414,
+    "lon": -45.4282,
+    "dist_mn": 2.4,
+    "visto_em": "2026-12-23T01:44:54+00:00",
+    "sog": 0.2,
+    "rumo": 337,
+    "calado": 7.7,
+    "imo": 9186390,
+    "status_ais": "fundeado",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-12-04T12:00+00:00"
+   }
+  },
   {
    "nome": "ELISABETTA",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -29,34 +57,6 @@
     "status_ais": "-",
     "destino_aqui": true,
     "visto_em": "2026-12-10T11:55:30+00:00"
-   }
-  },
-  {
-   "nome": "QUEENSLAND",
-   "faixa": "NAVIOS PROGRAMADOS B",
-   "previsao": "04/12/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "7.000 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "mmsi": "636017944",
-    "nome_ais": "QUEENSLAND",
-    "situacao": "velho",
-    "texto": "sem sinal há 10 h (última posição a 2 mn)",
-    "lat": -23.8414,
-    "lon": -45.4282,
-    "dist_mn": 2.4,
-    "visto_em": "2026-12-23T01:44:54+00:00",
-    "sog": 0.2,
-    "rumo": 337,
-    "calado": 7.7,
-    "imo": 9186390,
-    "status_ais": "fundeado",
-    "destino": "BRSSO",
-    "destino_aqui": true,
-    "eta": "2026-12-04T12:00+00:00"
    }
   },
   {
