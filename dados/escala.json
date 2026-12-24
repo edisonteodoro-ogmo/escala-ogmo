@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-24T06:58:32-03:00",
+ "atualizado_em": "2026-12-24T12:59:44-03:00",
  "titulo": "Planilha: período sem trabalho",
- "imagem": "planilha/20261224_065832_899619.png",
+ "imagem": "planilha/20261224_125944_525018.png",
  "historico": [
+  {
+   "quando": "2026-12-24T12:59:44-03:00",
+   "titulo": "Planilha: período sem trabalho",
+   "imagem": "planilha/20261224_125944_525018.png"
+  },
   {
    "quando": "2026-12-24T06:58:32-03:00",
    "titulo": "Planilha: período sem trabalho",
