@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:39:24-03:00",
+ "atualizado_em": "2026-12-24T13:42:06-03:00",
  "lido_em": "2026-12-24T13:34:40-03:00",
  "total": 11,
  "navios": [
@@ -47,20 +47,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 13.0 nós",
+    "texto": "a caminho de São Sebastião a 12.7 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 13.0,
+    "sog": 12.7,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T16:08:13+00:00"
+    "visto_em": "2026-12-24T16:41:06+00:00"
    }
   },
   {
@@ -108,7 +108,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 38 h (última posição a 4 mn)",
+    "texto": "sem sinal há 39 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -148,7 +148,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T16:08:13+00:00"
+    "visto_em": "2026-12-24T16:41:06+00:00"
    }
   },
   {
@@ -214,7 +214,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T16:09:13+00:00"
+    "visto_em": "2026-12-24T16:42:06+00:00"
    }
   },
   {
@@ -259,7 +259,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 38 h (última posição a 8 mn)",
+    "texto": "sem sinal há 39 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
