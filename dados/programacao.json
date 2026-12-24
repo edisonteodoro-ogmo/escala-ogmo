@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T12:29:45-03:00",
+ "atualizado_em": "2026-12-24T12:36:30-03:00",
  "lido_em": "2026-12-24T12:29:45-03:00",
  "total": 11,
  "navios": [
@@ -43,6 +43,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
+   "cais": "25/12 12:30",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
@@ -185,7 +186,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T15:03:41+00:00"
+    "visto_em": "2026-12-24T15:33:38+00:00"
    }
   },
   {
@@ -258,7 +259,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 37 h (última posição a 8 mn)",
+    "texto": "sem sinal há 38 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
@@ -309,7 +310,12 @@
     "navio": "WHITE PEARL",
     "horario": "24/12 18:00"
    }
-  ]
+  ],
+  "proximo": {
+   "navio": "ELISABETTA",
+   "horario": "25/12 12:30"
+  },
+  "depois": []
  },
  "ais_navios": 10,
  "porto": {
