@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:42:26-03:00",
+ "atualizado_em": "2026-12-24T14:06:24-03:00",
  "dias": [
   {
    "data": "2026-12-24",
@@ -19,22 +19,7 @@
   {
    "data": "2026-12-25",
    "periodos": {
-    "1": [
-     {
-      "req": 62122,
-      "navio": "ELISABETTA",
-      "operador": "PRONAVE",
-      "ternos": 7,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
-      "onde": true
-     }
-    ],
+    "1": [],
     "2": [
      {
       "req": 62128,
