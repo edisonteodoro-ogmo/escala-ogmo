@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:42:06-03:00",
+ "atualizado_em": "2026-12-24T13:44:44-03:00",
  "lido_em": "2026-12-24T13:34:40-03:00",
  "total": 11,
  "navios": [
@@ -229,12 +229,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.6 nós · destino Alger (Algiers), Algeria",
+    "texto": "navegando a 11.9 nós · destino Alger (Algiers), Algeria",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
     "eta": "2026-12-26T03:00+00:00",
-    "sog": 12.6,
+    "sog": 11.9,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
@@ -242,7 +242,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T16:08:04+00:00"
+    "visto_em": "2026-12-24T16:43:50+00:00"
    }
   },
   {
