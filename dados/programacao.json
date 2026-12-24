@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T04:25:43-03:00",
+ "atualizado_em": "2026-12-24T04:28:15-03:00",
  "lido_em": "2026-12-24T04:18:59-03:00",
  "total": 11,
  "navios": [
@@ -15,12 +15,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 13.2 nós",
+    "texto": "a caminho de São Sebastião a 12.8 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 13.2,
+    "sog": 12.8,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T06:55:55+00:00"
+    "visto_em": "2026-12-24T07:28:15+00:00"
    }
   },
   {
@@ -229,12 +229,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.2 nós · destino Alger (Algiers), Algeria",
+    "texto": "navegando a 13.6 nós · destino Alger (Algiers), Algeria",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
     "eta": "2026-12-26T03:00+00:00",
-    "sog": 13.2,
+    "sog": 13.6,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
@@ -242,7 +242,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T06:55:55+00:00"
+    "visto_em": "2026-12-24T07:25:15+00:00"
    }
   },
   {
