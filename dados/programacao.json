@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T04:19:01-03:00",
+ "atualizado_em": "2026-12-24T04:25:43-03:00",
  "lido_em": "2026-12-24T04:18:59-03:00",
  "total": 11,
  "navios": [
@@ -40,6 +40,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "cais": "24/12 04:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Marsden Point, New Zealand",
@@ -147,7 +148,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T06:47:23+00:00"
+    "visto_em": "2026-12-24T07:22:50+00:00"
    }
   },
   {
@@ -205,7 +206,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua Anch., Brazil",
     "chegou": "2026-12-20T06:29+00:00",
-    "sog": 0.0,
+    "sog": 0.2,
     "calado": "9.9 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-20T05:00+00:00",
@@ -213,7 +214,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T06:53:23+00:00"
+    "visto_em": "2026-12-24T07:23:50+00:00"
    }
   },
   {
@@ -302,6 +303,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "QUEENSLAND",
+    "horario": "24/12 03:30"
+   }
+  ],
+  "proximo": {
+   "navio": "WHITE PEARL",
+   "horario": "24/12 04:30"
+  },
+  "depois": []
+ },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
