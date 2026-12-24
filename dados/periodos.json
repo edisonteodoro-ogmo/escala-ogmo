@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T11:21:55-03:00",
+ "atualizado_em": "2026-12-24T12:13:17-03:00",
  "dias": [
   {
    "data": "2026-12-24",
@@ -19,10 +19,70 @@
   {
    "data": "2026-12-25",
    "periodos": {
-    "1": [],
-    "2": [],
-    "3": [],
-    "4": []
+    "1": [
+     {
+      "req": 62122,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.6 nós",
+      "onde": true
+     }
+    ],
+    "2": [
+     {
+      "req": 62128,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.6 nós",
+      "onde": true
+     }
+    ],
+    "3": [
+     {
+      "req": 62130,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.6 nós",
+      "onde": true
+     }
+    ],
+    "4": [
+     {
+      "req": 62132,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.6 nós",
+      "onde": true
+     }
+    ]
    },
    "desc": {
     "1": "07-13",
