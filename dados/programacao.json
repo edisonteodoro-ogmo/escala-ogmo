@@ -1,8 +1,40 @@
 {
- "atualizado_em": "2026-12-24T05:10:06-03:00",
- "lido_em": "2026-12-24T05:07:54-03:00",
+ "atualizado_em": "2026-12-24T05:24:14-03:00",
+ "lido_em": "2026-12-24T05:24:13-03:00",
  "total": 11,
  "navios": [
+  {
+   "nome": "WHITE PEARL",
+   "faixa": "NAVIOS ATRACADO",
+   "previsao": "07/11/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "4.500 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO",
+   "situacao": "ATRACADO",
+   "cais": "24/12 04:30",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9917957",
+    "ultimo_porto": "Marsden Point, New Zealand",
+    "saida": "2026-12-24T04:29+00:00",
+    "mmsi": "450430000",
+    "nome_ais": "WHITE PEARL",
+    "situacao": "velho",
+    "texto": "sem sinal há 30 h (última posição a 3 mn)",
+    "lat": -23.8449,
+    "lon": -45.4383,
+    "dist_mn": 2.9,
+    "visto_em": "2026-12-23T01:42:38+00:00",
+    "sog": 0.1,
+    "rumo": 337,
+    "calado": 5,
+    "imo": 7615309,
+    "status_ais": "fundeado",
+    "destino": "BR SSO",
+    "destino_aqui": true,
+    "eta": "2026-11-18T16:00+00:00"
+   }
+  },
   {
    "nome": "ELISABETTA",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -29,38 +61,6 @@
     "status_ais": "navegando",
     "destino_aqui": true,
     "visto_em": "2026-12-24T07:59:29+00:00"
-   }
-  },
-  {
-   "nome": "WHITE PEARL",
-   "faixa": "NAVIOS PROGRAMADOS C",
-   "previsao": "07/11/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "4.500 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "cais": "24/12 04:30",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9917957",
-    "ultimo_porto": "Marsden Point, New Zealand",
-    "saida": "2026-12-24T04:29+00:00",
-    "mmsi": "450430000",
-    "nome_ais": "WHITE PEARL",
-    "situacao": "velho",
-    "texto": "sem sinal há 30 h (última posição a 3 mn)",
-    "lat": -23.8449,
-    "lon": -45.4383,
-    "dist_mn": 2.9,
-    "visto_em": "2026-12-23T01:42:38+00:00",
-    "sog": 0.1,
-    "rumo": 337,
-    "calado": 5,
-    "imo": 7615309,
-    "status_ais": "fundeado",
-    "destino": "BR SSO",
-    "destino_aqui": true,
-    "eta": "2026-11-18T16:00+00:00"
    }
   },
   {
