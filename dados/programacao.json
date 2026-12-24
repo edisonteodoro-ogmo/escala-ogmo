@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:07:18-03:00",
+ "atualizado_em": "2026-12-24T13:10:13-03:00",
  "lido_em": "2026-12-24T13:02:08-03:00",
  "total": 11,
  "navios": [
@@ -47,20 +47,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 12.9 nós",
+    "texto": "a caminho de São Sebastião a 13.0 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 12.9,
+    "sog": 13.0,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
-    "status_ais": "navegando",
+    "status_ais": "-",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T15:39:23+00:00"
+    "visto_em": "2026-12-24T16:08:13+00:00"
    }
   },
   {
@@ -80,7 +80,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 41 h (última posição a 136 mn)",
+    "texto": "sem sinal há 42 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -148,7 +148,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T15:38:23+00:00"
+    "visto_em": "2026-12-24T16:08:13+00:00"
    }
   },
   {
@@ -214,7 +214,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T15:39:23+00:00"
+    "visto_em": "2026-12-24T16:09:13+00:00"
    }
   },
   {
