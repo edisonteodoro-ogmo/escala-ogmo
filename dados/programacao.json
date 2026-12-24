@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T01:53:29-03:00",
+ "atualizado_em": "2026-12-24T02:02:47-03:00",
  "lido_em": "2026-12-24T01:48:03-03:00",
  "total": 12,
  "navios": [
@@ -72,7 +72,7 @@
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Marsden Point, New Zealand",
-    "saida": "2026-12-23T04:57+00:00",
+    "saida": "2026-12-24T04:29+00:00",
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
@@ -109,7 +109,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 30 h (última posição a 136 mn)",
+    "texto": "sem sinal há 31 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -216,7 +216,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T04:30:23+00:00"
+    "visto_em": "2026-12-24T05:00:47+00:00"
    }
   },
   {
