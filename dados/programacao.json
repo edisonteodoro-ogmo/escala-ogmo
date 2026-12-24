@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T11:24:40-03:00",
+ "atualizado_em": "2026-12-24T11:31:58-03:00",
  "lido_em": "2026-12-24T11:24:40-03:00",
  "total": 11,
  "navios": [
@@ -185,7 +185,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T14:00:58+00:00"
+    "visto_em": "2026-12-24T14:31:05+00:00"
    }
   },
   {
@@ -302,6 +302,15 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "WHITE PEARL",
+    "horario": "24/12 18:00"
+   }
+  ]
+ },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
