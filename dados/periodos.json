@@ -1,79 +1,12 @@
 {
- "atualizado_em": "2026-12-23T23:13:25-03:00",
+ "atualizado_em": "2026-12-24T07:06:53-03:00",
  "dias": [
   {
-   "data": "2026-12-23",
+   "data": "2026-12-24",
    "periodos": {
-    "1": [
-     {
-      "req": 62049,
-      "navio": "QUEENSLAND - ANIMAIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "2": [
-     {
-      "req": 62097,
-      "navio": "EAGLE PARAISO",
-      "operador": "AQUARIUS",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P3",
-      "extra": "📍 sai 24/12 14:00"
-     },
-     {
-      "req": 62100,
-      "navio": "ELI KNUTSEN",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 25/12 06:00"
-     },
-     {
-      "req": 62050,
-      "navio": "QUEENSLAND - ANIMAIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "3": [
-     {
-      "req": 62051,
-      "navio": "QUEENSLAND - ANIMAIS",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
+    "1": [],
+    "2": [],
+    "3": [],
     "4": []
    },
    "desc": {
@@ -84,7 +17,7 @@
    }
   },
   {
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "periodos": {
     "1": [],
     "2": [],
