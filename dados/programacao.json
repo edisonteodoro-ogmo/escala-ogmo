@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T01:48:03-03:00",
+ "atualizado_em": "2026-12-24T01:50:44-03:00",
  "lido_em": "2026-12-24T01:48:03-03:00",
  "total": 12,
  "navios": [
@@ -16,7 +16,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 26 h (última posição a 2 mn)",
+    "texto": "sem sinal há 27 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
@@ -43,12 +43,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 13.0 nós",
+    "texto": "a caminho de São Sebastião a 12.5 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 13.0,
+    "sog": 12.5,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -56,7 +56,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T04:17:40+00:00"
+    "visto_em": "2026-12-24T04:50:50+00:00"
    }
   },
   {
@@ -76,7 +76,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 26 h (última posição a 3 mn)",
+    "texto": "sem sinal há 27 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -137,7 +137,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 26 h (última posição a 4 mn)",
+    "texto": "sem sinal há 27 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -258,21 +258,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 15 h",
+    "situacao": "movimento",
+    "texto": "navegando a 13.2 nós · destino Alger (Algiers), Algeria",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
     "eta": "2026-12-26T03:00+00:00",
-    "sog": 13.7,
+    "sog": 13.2,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "-",
+    "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T13:18:40+00:00"
+    "visto_em": "2026-12-24T04:43:50+00:00"
    }
   },
   {
