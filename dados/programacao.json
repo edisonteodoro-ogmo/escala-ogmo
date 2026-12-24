@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-24T00:40:14-03:00",
- "lido_em": "2026-12-24T00:25:52-03:00",
+ "atualizado_em": "2026-12-24T00:42:59-03:00",
+ "lido_em": "2026-12-24T00:42:59-03:00",
  "total": 12,
  "navios": [
   {
@@ -43,12 +43,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 13.0 nós",
+    "texto": "a caminho de São Sebastião a 13.3 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 13.0,
+    "sog": 13.3,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -56,7 +56,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T03:10:30+00:00"
+    "visto_em": "2026-12-24T03:43:05+00:00"
    }
   },
   {
@@ -68,7 +68,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "24/12 05:30",
+   "cais": "24/12 04:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Tauranga, New Zealand",
@@ -272,7 +272,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-23T13:11:30+00:00"
+    "visto_em": "2026-12-23T13:43:05+00:00"
    }
   },
   {
@@ -329,7 +329,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T03:11:30+00:00"
+    "visto_em": "2026-12-19T03:43:05+00:00"
    }
   }
  ],
@@ -338,12 +338,12 @@
   "saindo": [
    {
     "navio": "QUEENSLAND",
-    "horario": "24/12 04:00"
+    "horario": "24/12 03:30"
    }
   ],
   "proximo": {
    "navio": "WHITE PEARL",
-   "horario": "24/12 05:30"
+   "horario": "24/12 04:30"
   },
   "depois": []
  },
