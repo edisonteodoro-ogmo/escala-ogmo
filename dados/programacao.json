@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T06:29:58-03:00",
+ "atualizado_em": "2026-12-24T06:32:54-03:00",
  "lido_em": "2026-12-24T06:27:39-03:00",
  "total": 11,
  "navios": [
@@ -46,12 +46,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
-    "texto": "a caminho de São Sebastião a 12.4 nós",
+    "texto": "a caminho de São Sebastião a 12.3 nós",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 12.4,
+    "sog": 12.3,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
@@ -59,7 +59,7 @@
     "mmsi": 538012957,
     "status_ais": "navegando",
     "destino_aqui": true,
-    "visto_em": "2026-12-24T09:00:40+00:00"
+    "visto_em": "2026-12-24T09:32:01+00:00"
    }
   },
   {
@@ -241,7 +241,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-24T08:56:40+00:00"
+    "visto_em": "2026-12-24T09:32:01+00:00"
    }
   },
   {
@@ -258,7 +258,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 31 h (última posição a 8 mn)",
+    "texto": "sem sinal há 32 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
