@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T20:56:21-03:00",
+ "atualizado_em": "2026-12-23T21:09:07-03:00",
  "dias": [
   {
    "data": "2026-12-23",
@@ -30,7 +30,8 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P3"
+      "posicao": "P3",
+      "extra": "📍 sai 24/12 14:00"
      },
      {
       "req": 62100,
@@ -43,7 +44,8 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "P1"
+      "posicao": "P1",
+      "extra": "📍 sai 25/12 06:00"
      },
      {
       "req": 62050,
