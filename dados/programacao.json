@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T10:40:07-03:00",
+ "atualizado_em": "2026-12-25T10:42:32-03:00",
  "lido_em": "2026-12-25T10:35:06-03:00",
  "total": 11,
  "navios": [
@@ -44,6 +44,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
+   "cais": "25/12 13:00",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
@@ -230,7 +231,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 8 h",
+    "texto": "sem sinal há 9 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
@@ -243,7 +244,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T05:11:47+00:00"
+    "visto_em": "2026-12-25T04:42:38+00:00"
    }
   },
   {
@@ -287,7 +288,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 6 dias",
+    "texto": "sem sinal há 7 dias",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -300,10 +301,18 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T13:11:47+00:00"
+    "visto_em": "2026-12-18T13:42:38+00:00"
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "proximo": {
+   "navio": "ELISABETTA",
+   "horario": "25/12 13:00"
+  },
+  "depois": []
+ },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
