@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T13:04:19-03:00",
+ "atualizado_em": "2026-12-25T13:13:54-03:00",
  "lido_em": "2026-12-25T12:59:28-03:00",
  "total": 11,
  "navios": [
@@ -44,6 +44,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
+   "fundeado": true,
    "cais": "25/12 13:00",
    "ais": {
     "fonte": "vesselfinder",
@@ -188,7 +189,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T15:43:22+00:00"
+    "visto_em": "2026-12-25T16:13:00+00:00"
    }
   },
   {
