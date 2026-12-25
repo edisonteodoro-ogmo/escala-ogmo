@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T20:06:36-03:00",
+ "atualizado_em": "2026-12-25T20:11:22-03:00",
  "dias": [
   {
    "data": "2026-12-25",
@@ -18,15 +18,7 @@
       ],
       "rancho": true,
       "posicao": "P3",
-      "extra": "📍 sai 26/12 19:00",
-      "cargas": [
-       {
-        "carga": "EMBARQUE DTA'S",
-        "tons": 53,
-        "qtd": 0
-       }
-      ],
-      "obs": "53 KG DE PEÇAS ARMAZENADAS IGOR RODRIGUES DE OLIVEIRA +55 12 99659-4401"
+      "extra": "📍 sai 26/12 19:00"
      }
     ],
     "3": [
