@@ -1,8 +1,13 @@
 {
- "atualizado_em": "2026-12-25T12:18:11-03:00",
- "titulo": "Atualização manual",
- "imagem": "planilha/20261225_121811_855585.png",
+ "atualizado_em": "2026-12-25T12:56:04-03:00",
+ "titulo": "25/12/2026 · 13/19",
+ "imagem": "planilha/20261225_125604_660087.png",
  "historico": [
+  {
+   "quando": "2026-12-25T12:56:04-03:00",
+   "titulo": "25/12/2026 · 13/19",
+   "imagem": "planilha/20261225_125604_660087.png"
+  },
   {
    "quando": "2026-12-25T12:18:11-03:00",
    "titulo": "Atualização manual",
