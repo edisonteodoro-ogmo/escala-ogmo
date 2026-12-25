@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T12:48:58-03:00",
+ "atualizado_em": "2026-12-25T12:59:52-03:00",
  "dias": [
   {
    "data": "2026-12-25",
@@ -17,8 +17,7 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "fundeado",
-      "extra": "📍 entra P3 25/12 11:00",
+      "posicao": "P3",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
