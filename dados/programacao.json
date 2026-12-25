@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T12:28:21-03:00",
+ "atualizado_em": "2026-12-25T12:31:12-03:00",
  "lido_em": "2026-12-25T12:28:21-03:00",
  "total": 11,
  "navios": [
@@ -44,7 +44,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
-   "cais": "25/12 13:30",
+   "cais": "25/12 13:00",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
@@ -309,7 +309,7 @@
   "fonte": "praticagem",
   "proximo": {
    "navio": "ELISABETTA",
-   "horario": "25/12 13:30"
+   "horario": "25/12 13:00"
   },
   "depois": []
  },
