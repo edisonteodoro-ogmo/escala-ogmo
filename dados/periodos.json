@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T17:50:27-03:00",
+ "atualizado_em": "2026-12-25T18:06:18-03:00",
  "dias": [
   {
    "data": "2026-12-25",
@@ -34,7 +34,7 @@
       "req": 62130,
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
-      "ternos": 7,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -50,7 +50,7 @@
       "req": 62132,
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
-      "ternos": 7,
+      "ternos": 1,
       "categorias": [
        "Arrumador",
        "Conferente",
