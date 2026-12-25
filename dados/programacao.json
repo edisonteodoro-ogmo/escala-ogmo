@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T13:48:40-03:00",
+ "atualizado_em": "2026-12-25T13:51:12-03:00",
  "lido_em": "2026-12-25T13:48:40-03:00",
  "total": 11,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 62 h (última posição a 3 mn)",
+    "texto": "sem sinal há 63 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -232,7 +232,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 11 h",
+    "texto": "sem sinal há 12 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Alger (Algiers), Algeria",
@@ -245,7 +245,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T05:19:24+00:00"
+    "visto_em": "2026-12-25T04:51:18+00:00"
    }
   },
   {
@@ -302,7 +302,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T16:19:24+00:00"
+    "visto_em": "2026-12-18T16:51:18+00:00"
    }
   }
  ],
