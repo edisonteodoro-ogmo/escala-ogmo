@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-25T12:31:12-03:00",
- "lido_em": "2026-12-25T12:28:21-03:00",
+ "atualizado_em": "2026-12-25T12:43:22-03:00",
+ "lido_em": "2026-12-25T12:43:22-03:00",
  "total": 11,
  "navios": [
   {
@@ -20,7 +20,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 61 h (última posição a 3 mn)",
+    "texto": "sem sinal há 62 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -109,7 +109,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 61 h (última posição a 4 mn)",
+    "texto": "sem sinal há 62 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -188,7 +188,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T15:13:04+00:00"
+    "visto_em": "2026-12-25T15:43:22+00:00"
    }
   },
   {
@@ -261,7 +261,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 61 h (última posição a 8 mn)",
+    "texto": "sem sinal há 62 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
