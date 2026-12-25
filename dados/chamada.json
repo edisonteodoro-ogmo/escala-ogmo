@@ -1,8 +1,14 @@
 {
- "atualizado_em": "2026-12-25T19:00:57-03:00",
- "titulo": "Escala 19h · 25/12/2026",
- "imagem": "chamada/20261225_190057_844176.png",
+ "atualizado_em": "2026-12-25T19:01:08-03:00",
+ "titulo": "Escala 1h · 25/12/2026",
+ "imagem": "chamada/20261225_190108_428284.png",
  "historico": [
+  {
+   "quando": "2026-12-25T19:01:08-03:00",
+   "titulo": "Escala 1h · 25/12/2026",
+   "imagem": "chamada/20261225_190108_428284.png",
+   "chave": "2026-12-25|4"
+  },
   {
    "quando": "2026-12-25T19:00:57-03:00",
    "titulo": "Escala 19h · 25/12/2026",
