@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-25T14:15:57-03:00",
- "lido_em": "2026-12-25T14:03:45-03:00",
+ "atualizado_em": "2026-12-25T14:21:12-03:00",
+ "lido_em": "2026-12-25T14:21:11-03:00",
  "total": 11,
  "navios": [
   {
@@ -37,30 +37,30 @@
   },
   {
    "nome": "ELISABETTA",
-   "faixa": "NAVIOS PROGRAMADOS A",
+   "faixa": "NAVIOS ATRACADO",
    "previsao": "24/12/2026",
    "carga": "BARRILHA",
    "qtd": "14.844 t",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
-   "situacao": "PROGRAMADO",
+   "situacao": "ATRACADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "caminho",
-    "texto": "a caminho de São Sebastião",
+    "situacao": "atracado",
+    "texto": "atracado, provavelmente em São Sebastião (ETA já passou; chegada ainda não confirmada no VesselFinder)",
     "nome_ais": "ELISABETTA",
     "link": "https://www.vesselfinder.com/?imo=1058145",
     "destino": "Sao Sebastiao, Brazil",
     "eta": "2026-12-25T12:00+00:00",
-    "sog": 0.4,
+    "sog": 0.0,
     "calado": "7.6 m",
     "ultimo_porto": "Antofagasta Anch., Chile",
     "saida": "2026-12-06T23:12+00:00",
     "imo": 1058145,
     "mmsi": 538012957,
-    "status_ais": "navegando",
+    "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-25T16:47:40+00:00"
+    "visto_em": "2026-12-25T17:18:19+00:00"
    }
   },
   {
@@ -148,7 +148,7 @@
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T16:46:40+00:00"
+    "visto_em": "2026-12-25T17:19:19+00:00"
    }
   },
   {
@@ -215,7 +215,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T16:47:40+00:00"
+    "visto_em": "2026-12-25T17:15:19+00:00"
    }
   },
   {
