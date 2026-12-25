@@ -1,21 +1,6 @@
 {
- "atualizado_em": "2026-12-24T15:51:11-03:00",
+ "atualizado_em": "2026-12-25T09:32:42-03:00",
  "dias": [
-  {
-   "data": "2026-12-24",
-   "periodos": {
-    "1": [],
-    "2": [],
-    "3": [],
-    "4": []
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-25",
    "periodos": {
@@ -34,6 +19,28 @@
       "rancho": false,
       "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
       "onde": true
+     },
+     {
+      "req": 62163,
+      "navio": "SAO SEBASTIAO",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "fundeado",
+      "extra": "📍 entra P3 25/12 11:00",
+      "cargas": [
+       {
+        "carga": "EMBARQUE DTA'S",
+        "tons": 53,
+        "qtd": 0
+       }
+      ],
+      "obs": "53 KG DE PEÇAS ARMAZENADAS IGOR RODRIGUES DE OLIVEIRA +55 12 99659-4401"
      }
     ],
     "3": [
@@ -55,6 +62,81 @@
     "4": [
      {
       "req": 62132,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
+      "onde": true
+     }
+    ]
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-26",
+   "periodos": {
+    "1": [
+     {
+      "req": 62133,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
+      "onde": true
+     }
+    ],
+    "2": [
+     {
+      "req": 62135,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
+      "onde": true
+     }
+    ],
+    "3": [
+     {
+      "req": 62136,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 12.7 nós",
+      "onde": true
+     }
+    ],
+    "4": [
+     {
+      "req": 62138,
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
       "ternos": 7,
