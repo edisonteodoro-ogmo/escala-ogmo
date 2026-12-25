@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T13:16:05-03:00",
+ "atualizado_em": "2026-12-25T09:32:23-03:00",
  "total": 64,
  "resumo": {
   "total": 64,
@@ -10,8 +10,8 @@
   "guin": 24,
   "emp": 9,
   "pte": 19,
-  "pego": 1,
-  "livre": 54
+  "pego": 0,
+  "livre": 55
  },
  "pessoas": [
   {
@@ -406,7 +406,7 @@
    "guin": null,
    "emp": null,
    "pte": null,
-   "sit": "pego"
+   "sit": "livre"
   },
   {
    "num": 41,
@@ -646,6 +646,6 @@
    "sit": "livre"
   }
  ],
- "atual": "24/12 13h",
+ "atual": "25/12 7h",
  "sem_servico": true
 }
