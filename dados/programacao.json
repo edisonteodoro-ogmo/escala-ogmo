@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T10:35:06-03:00",
+ "atualizado_em": "2026-12-25T10:37:23-03:00",
  "lido_em": "2026-12-25T10:35:06-03:00",
  "total": 11,
  "navios": [
@@ -44,7 +44,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
-   "cais": "25/12 13:00",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
@@ -188,7 +187,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-25T13:03:37+00:00"
+    "visto_em": "2026-12-25T13:36:29+00:00"
    }
   },
   {
@@ -305,14 +304,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "proximo": {
-   "navio": "ELISABETTA",
-   "horario": "25/12 13:00"
-  },
-  "depois": []
- },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
