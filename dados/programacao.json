@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-24T16:05:44-03:00",
- "lido_em": "2026-12-24T15:58:34-03:00",
+ "atualizado_em": "2026-12-25T09:31:56-03:00",
+ "lido_em": "2026-12-25T09:31:56-03:00",
  "total": 11,
  "navios": [
   {
@@ -12,6 +12,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "ATRACADO",
+   "fundeado": true,
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9917957",
     "ultimo_porto": "Marsden Point, New Zealand",
@@ -19,7 +20,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 41 h (última posição a 3 mn)",
+    "texto": "sem sinal há 58 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -43,7 +44,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
-   "cais": "25/12 12:30",
+   "cais": "25/12 13:00",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "caminho",
@@ -80,7 +81,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 45 h (última posição a 136 mn)",
+    "texto": "sem sinal há 62 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -108,7 +109,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 41 h (última posição a 4 mn)",
+    "texto": "sem sinal há 58 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -159,7 +160,8 @@
    "qtd": "10.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "PROGRAMADO"
+   "situacao": "PROGRAMADO",
+   "fundeado": true
   },
   {
    "nome": "STAR NAVARRA",
@@ -259,7 +261,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 41 h (última posição a 8 mn)",
+    "texto": "sem sinal há 58 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
@@ -305,15 +307,9 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "WHITE PEARL",
-    "horario": "24/12 18:15"
-   }
-  ],
   "proximo": {
    "navio": "ELISABETTA",
-   "horario": "25/12 12:30"
+   "horario": "25/12 13:00"
   },
   "depois": []
  },
