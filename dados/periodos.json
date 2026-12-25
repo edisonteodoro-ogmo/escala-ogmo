@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T10:37:50-03:00",
+ "atualizado_em": "2026-12-25T10:42:53-03:00",
  "dias": [
   {
    "data": "2026-12-25",
@@ -17,7 +17,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      },
      {
@@ -32,6 +32,7 @@
       ],
       "rancho": true,
       "posicao": "fundeado",
+      "extra": "📍 entra P3 25/12 11:00",
       "cargas": [
        {
         "carga": "EMBARQUE DTA'S",
@@ -54,7 +55,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ],
@@ -70,7 +71,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ]
@@ -97,7 +98,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ],
@@ -113,7 +114,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ],
@@ -129,7 +130,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ],
@@ -145,7 +146,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.7 nós",
+      "extra": "🛰️ ETA 25/12 09:00 · a caminho de São Sebastião a 5.9 nós",
       "onde": true
      }
     ]
