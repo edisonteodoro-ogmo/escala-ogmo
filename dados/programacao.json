@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T11:05:07-03:00",
+ "atualizado_em": "2026-12-26T11:07:20-03:00",
  "lido_em": "2026-12-26T11:05:07-03:00",
  "total": 11,
  "navios": [
@@ -176,16 +176,16 @@
     "nome_ais": "STAR NAVARRA",
     "link": "https://www.vesselfinder.com/?imo=9548823",
     "destino": "Cartagena, Spain",
-    "eta": "2026-12-22T21:00+00:00",
+    "eta": "2026-12-26T21:00+00:00",
     "sog": 0.0,
-    "calado": "6.5 m",
+    "calado": "8.1 m",
     "ultimo_porto": "Escombreras, Spain",
     "saida": "2026-12-23T00:55+00:00",
     "imo": 9548823,
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T13:34:09+00:00"
+    "visto_em": "2026-12-26T14:07:26+00:00"
    }
   },
   {
