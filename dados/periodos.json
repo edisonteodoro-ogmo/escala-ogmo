@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T12:17:43-03:00",
+ "atualizado_em": "2026-12-26T12:22:28-03:00",
  "dias": [
   {
    "data": "2026-12-26",
@@ -98,7 +98,7 @@
       "req": 62165,
       "navio": "ELISABETTA",
       "operador": "LOG LOGISTICA",
-      "ternos": 1,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -123,6 +123,20 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 62166,
+      "navio": "ELISABETTA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
      }
     ],
     "3": [
@@ -139,6 +153,20 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 62167,
+      "navio": "ELISABETTA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
      }
     ],
     "4": [
@@ -147,6 +175,20 @@
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
       "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     },
+     {
+      "req": 62168,
+      "navio": "ELISABETTA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
       "categorias": [
        "Arrumador",
        "Conferente",
