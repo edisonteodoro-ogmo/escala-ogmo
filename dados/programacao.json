@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T03:43:29-03:00",
+ "atualizado_em": "2026-12-26T03:46:05-03:00",
  "lido_em": "2026-12-26T03:43:29-03:00",
  "total": 11,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 76 h (última posição a 3 mn)",
+    "texto": "sem sinal há 77 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -109,7 +109,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 76 h (última posição a 4 mn)",
+    "texto": "sem sinal há 77 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -185,7 +185,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T06:13:05+00:00"
+    "visto_em": "2026-12-26T06:43:05+00:00"
    }
   },
   {
