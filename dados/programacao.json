@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-26T02:02:42-03:00",
- "lido_em": "2026-12-26T01:47:56-03:00",
+ "atualizado_em": "2026-12-26T02:05:22-03:00",
+ "lido_em": "2026-12-26T02:05:21-03:00",
  "total": 11,
  "navios": [
   {
@@ -37,13 +37,13 @@
   },
   {
    "nome": "ELISABETTA",
-   "faixa": "NAVIOS ATRACADO",
+   "faixa": "NAVIOS OPERANDO",
    "previsao": "24/12/2026",
    "carga": "BARRILHA",
    "qtd": "14.844 t",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
-   "situacao": "ATRACADO",
+   "situacao": "OPERANDO",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "atracado",
