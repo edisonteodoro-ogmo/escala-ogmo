@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T07:49:51-03:00",
+ "atualizado_em": "2026-12-26T07:54:24-03:00",
  "lido_em": "2026-12-26T07:49:51-03:00",
  "total": 11,
  "navios": [
@@ -48,7 +48,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 80 h (última posição a 3 mn)",
+    "texto": "sem sinal há 81 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
