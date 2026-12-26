@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T03:27:03-03:00",
+ "atualizado_em": "2026-12-26T03:34:16-03:00",
  "lido_em": "2026-12-26T03:27:03-03:00",
  "total": 11,
  "navios": [
@@ -241,7 +241,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T04:02:42+00:00"
+    "visto_em": "2026-12-26T03:34:16+00:00"
    }
   },
   {
@@ -258,7 +258,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 76 h (última posição a 8 mn)",
+    "texto": "sem sinal há 77 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
@@ -298,7 +298,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T06:02:42+00:00"
+    "visto_em": "2026-12-19T06:34:16+00:00"
    }
   }
  ],
