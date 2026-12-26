@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T17:24:50-03:00",
+ "atualizado_em": "2026-12-26T17:32:18-03:00",
  "lido_em": "2026-12-26T17:24:50-03:00",
  "total": 11,
  "navios": [
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-26T19:52:09+00:00"
+    "visto_em": "2026-12-26T19:52:18+00:00"
    }
   },
   {
@@ -149,7 +149,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T20:01:09+00:00"
+    "visto_em": "2026-12-26T20:31:18+00:00"
    }
   },
   {
@@ -208,7 +208,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua Anch., Brazil",
     "chegou": "2026-12-20T06:29+00:00",
-    "sog": 0.1,
+    "sog": 0.0,
     "calado": "9.9 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-20T05:00+00:00",
@@ -216,7 +216,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T20:00:09+00:00"
+    "visto_em": "2026-12-26T20:30:18+00:00"
    }
   },
   {
