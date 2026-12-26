@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-26T11:15:40-03:00",
- "lido_em": "2026-12-26T11:05:07-03:00",
+ "atualizado_em": "2026-12-26T11:21:39-03:00",
+ "lido_em": "2026-12-26T11:21:39-03:00",
  "total": 11,
  "navios": [
   {
@@ -230,21 +230,21 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 10 h",
+    "situacao": "outro",
+    "texto": "fundeado em Piraeus Anch., Greece · destino ALGDZ",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "destino": "Alger (Algiers), Algeria",
-    "eta": "2026-12-26T03:00+00:00",
-    "sog": 12.2,
+    "destino": "ALGDZ",
+    "eta": "2026-12-26T15:05+00:00",
+    "sog": 0.7,
     "calado": "7.2 m",
     "ultimo_porto": "Piraeus Anch., Greece",
     "saida": "2026-12-22T19:28+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "navegando",
+    "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T03:51:03+00:00"
+    "visto_em": "2026-12-26T14:04:39+00:00"
    }
   },
   {
@@ -301,7 +301,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T13:51:03+00:00"
+    "visto_em": "2026-12-18T14:21:39+00:00"
    }
   }
  ],
