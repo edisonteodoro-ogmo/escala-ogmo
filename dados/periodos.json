@@ -1,66 +1,6 @@
 {
- "atualizado_em": "2026-12-25T23:23:06-03:00",
+ "atualizado_em": "2026-12-26T07:06:48-03:00",
  "dias": [
-  {
-   "data": "2026-12-25",
-   "periodos": {
-    "1": [],
-    "2": [
-     {
-      "req": 62163,
-      "navio": "SAO SEBASTIAO",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P3",
-      "extra": "📍 sai 26/12 19:00"
-     }
-    ],
-    "3": [
-     {
-      "req": 62130,
-      "navio": "ELISABETTA",
-      "operador": "PRONAVE",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
-    "4": [
-     {
-      "req": 62132,
-      "navio": "ELISABETTA",
-      "operador": "PRONAVE",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2026-12-26",
    "periodos": {
@@ -69,7 +9,7 @@
       "req": 62133,
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
-      "ternos": 7,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -115,6 +55,81 @@
     "4": [
      {
       "req": 62138,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ]
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2026-12-27",
+   "periodos": {
+    "1": [
+     {
+      "req": 62140,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "2": [
+     {
+      "req": 62144,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "3": [
+     {
+      "req": 62145,
+      "navio": "ELISABETTA",
+      "operador": "PRONAVE",
+      "ternos": 7,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false,
+      "extra": "🛰️ atracado em São Sebastião",
+      "onde": true
+     }
+    ],
+    "4": [
+     {
+      "req": 62146,
       "navio": "ELISABETTA",
       "operador": "PRONAVE",
       "ternos": 7,
