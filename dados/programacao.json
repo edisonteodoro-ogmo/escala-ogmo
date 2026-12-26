@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T14:57:23-03:00",
+ "atualizado_em": "2026-12-26T15:00:17-03:00",
  "lido_em": "2026-12-26T14:54:39-03:00",
  "total": 11,
  "navios": [
@@ -236,7 +236,7 @@
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "ALGDZ",
     "eta": "2026-12-26T15:05+00:00",
-    "sog": 0.4,
+    "sog": 0.0,
     "calado": "7.2 m",
     "ultimo_porto": "Alger (Algiers) Anch., Algeria",
     "saida": "2026-12-26T14:08+00:00",
@@ -244,7 +244,7 @@
     "mmsi": 341573002,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-26T16:52:51+00:00"
+    "visto_em": "2026-12-26T17:42:17+00:00"
    }
   },
   {
@@ -301,7 +301,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-18T17:29:51+00:00"
+    "visto_em": "2026-12-18T18:00:17+00:00"
    }
   }
  ],
