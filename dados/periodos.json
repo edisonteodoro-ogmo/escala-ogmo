@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T14:18:20-03:00",
+ "atualizado_em": "2026-12-27T15:18:00-03:00",
  "dias": [
   {
    "data": "2026-12-27",
@@ -71,7 +71,7 @@
       "req": 62167,
       "navio": "ELISABETTA",
       "operador": "LOG LOGISTICA",
-      "ternos": 1,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -87,7 +87,7 @@
       "req": 62168,
       "navio": "ELISABETTA",
       "operador": "LOG LOGISTICA",
-      "ternos": 1,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
