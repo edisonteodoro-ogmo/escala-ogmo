@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T08:11:14-03:00",
+ "atualizado_em": "2026-12-27T08:17:50-03:00",
  "lido_em": "2026-12-27T08:08:10-03:00",
  "total": 11,
  "navios": [
@@ -73,6 +73,7 @@
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
+   "cais": "28/12 20:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Vitoria, Brazil",
@@ -235,7 +236,7 @@
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "ALGDZ",
     "eta": "2026-12-26T15:05+00:00",
-    "sog": 0.1,
+    "sog": 0.2,
     "calado": "7.2 m",
     "ultimo_porto": "Alger (Algiers) Anch., Algeria",
     "saida": "2026-12-26T14:08+00:00",
@@ -243,7 +244,7 @@
     "mmsi": 341573002,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T08:46:01+00:00"
+    "visto_em": "2026-12-27T11:04:56+00:00"
    }
   },
   {
@@ -300,10 +301,24 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T10:46:01+00:00"
+    "visto_em": "2026-12-19T11:17:56+00:00"
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "ELISABETTA",
+    "horario": "28/12 19:30"
+   }
+  ],
+  "proximo": {
+   "navio": "DRAWSKO",
+   "horario": "28/12 20:30"
+  },
+  "depois": []
+ },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
