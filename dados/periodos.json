@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T16:22:07-03:00",
+ "atualizado_em": "2026-12-27T16:37:04-03:00",
  "dias": [
   {
    "data": "2026-12-27",
@@ -137,6 +137,31 @@
       "rancho": false,
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
+     },
+     {
+      "req": 62176,
+      "navio": "RIO 2016",
+      "operador": "TRIAINA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": true,
+      "posicao": "P1",
+      "cargas": [
+       {
+        "carga": "EMBARQUE MATERIAL",
+        "tons": 308,
+        "qtd": 0
+       },
+       {
+        "carga": "EMBARQUE WILHELMSEN",
+        "tons": 700,
+        "qtd": 0
+       }
+      ]
      }
     ],
     "2": [
