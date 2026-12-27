@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T05:59:25-03:00",
+ "atualizado_em": "2026-12-27T06:01:56-03:00",
  "lido_em": "2026-12-27T05:59:25-03:00",
  "total": 11,
  "navios": [
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-27T08:30:30+00:00"
+    "visto_em": "2026-12-27T08:59:56+00:00"
    }
   },
   {
@@ -81,7 +81,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 106 h (última posição a 136 mn)",
+    "texto": "sem sinal há 107 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -149,7 +149,7 @@
     "mmsi": 538007659,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T08:28:30+00:00"
+    "visto_em": "2026-12-27T09:00:56+00:00"
    }
   },
   {
@@ -216,7 +216,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T08:27:30+00:00"
+    "visto_em": "2026-12-27T08:59:56+00:00"
    }
   },
   {
