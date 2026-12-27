@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T08:08:11-03:00",
+ "atualizado_em": "2026-12-27T08:11:14-03:00",
  "lido_em": "2026-12-27T08:08:10-03:00",
  "total": 11,
  "navios": [
@@ -73,7 +73,6 @@
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "FUNDEADO",
    "fundeado": true,
-   "cais": "28/12 20:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Vitoria, Brazil",
@@ -81,7 +80,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 108 h (última posição a 136 mn)",
+    "texto": "sem sinal há 109 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -305,20 +304,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "ELISABETTA",
-    "horario": "28/12 19:30"
-   }
-  ],
-  "proximo": {
-   "navio": "DRAWSKO",
-   "horario": "28/12 20:30"
-  },
-  "depois": []
- },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
