@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T16:19:34-03:00",
+ "atualizado_em": "2026-12-27T16:26:33-03:00",
  "lido_em": "2026-12-27T16:19:34-03:00",
  "total": 11,
  "navios": [
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-27T18:54:01+00:00"
+    "visto_em": "2026-12-27T19:24:39+00:00"
    }
   },
   {
@@ -135,10 +135,12 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "navegando · sem destino declarado · último porto San Lorenzo, Argentina",
+    "situacao": "movimento",
+    "texto": "navegando · destino San Lorenzo Anch., Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
+    "destino": "San Lorenzo Anch., Argentina",
+    "chegou": "2026-12-27T18:34+00:00",
     "sog": 0.1,
     "calado": "5.6 m",
     "ultimo_porto": "San Lorenzo, Argentina",
@@ -146,7 +148,8 @@
     "imo": 9577886,
     "mmsi": 538007659,
     "status_ais": "navegando",
-    "visto_em": "2026-12-27T18:55:01+00:00"
+    "destino_aqui": false,
+    "visto_em": "2026-12-27T19:25:39+00:00"
    }
   },
   {
@@ -213,7 +216,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T18:54:01+00:00"
+    "visto_em": "2026-12-27T19:24:39+00:00"
    }
   },
   {
