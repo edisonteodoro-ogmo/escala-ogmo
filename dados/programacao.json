@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T05:36:13-03:00",
+ "atualizado_em": "2026-12-28T05:41:01-03:00",
  "lido_em": "2026-12-28T05:33:42-03:00",
  "total": 11,
  "navios": [
@@ -231,7 +231,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 13 h",
+    "texto": "sem sinal há 14 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "ALGDZ",
@@ -244,7 +244,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T19:09:19+00:00"
+    "visto_em": "2026-12-27T18:41:01+00:00"
    }
   },
   {
@@ -301,7 +301,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T08:09:19+00:00"
+    "visto_em": "2026-12-19T08:41:01+00:00"
    }
   }
  ],
