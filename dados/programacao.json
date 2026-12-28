@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T02:50:47-03:00",
+ "atualizado_em": "2026-12-28T02:53:20-03:00",
  "lido_em": "2026-12-28T02:50:47-03:00",
  "total": 11,
  "navios": [
@@ -28,7 +28,7 @@
     "mmsi": 538012957,
     "status_ais": "atracado",
     "destino_aqui": true,
-    "visto_em": "2026-12-28T05:20:15+00:00"
+    "visto_em": "2026-12-28T05:50:26+00:00"
    }
   },
   {
@@ -135,21 +135,18 @@
    "situacao": "PROGRAMADO",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando a 2.5 nós · destino San Lorenzo Anch., Argentina",
+    "situacao": "outro",
+    "texto": "navegando a 1.4 nós · sem destino declarado · último porto San Lorenzo Anch., Argentina",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
-    "destino": "San Lorenzo Anch., Argentina",
-    "chegou": "2026-12-27T18:34+00:00",
-    "sog": 2.5,
+    "sog": 1.4,
     "calado": "5.6 m",
-    "ultimo_porto": "San Lorenzo, Argentina",
-    "saida": "2026-12-27T17:35+00:00",
+    "ultimo_porto": "San Lorenzo Anch., Argentina",
+    "saida": "2026-12-28T05:24+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
     "status_ais": "navegando",
-    "destino_aqui": false,
-    "visto_em": "2026-12-28T05:23:15+00:00"
+    "visto_em": "2026-12-28T05:52:26+00:00"
    }
   },
   {
@@ -208,7 +205,7 @@
     "link": "https://www.vesselfinder.com/?imo=9474204",
     "destino": "Paranagua Anch., Brazil",
     "chegou": "2026-12-20T06:29+00:00",
-    "sog": 0.0,
+    "sog": 0.1,
     "calado": "9.9 m",
     "ultimo_porto": "Paranagua Anch., Brazil",
     "saida": "2026-12-20T05:00+00:00",
@@ -216,7 +213,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-28T05:21:15+00:00"
+    "visto_em": "2026-12-28T05:51:26+00:00"
    }
   },
   {
