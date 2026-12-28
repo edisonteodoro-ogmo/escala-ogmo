@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T14:41:16-03:00",
+ "atualizado_em": "2026-12-28T14:46:29-03:00",
  "lido_em": "2026-12-28T14:38:24-03:00",
  "total": 13,
  "navios": [
@@ -48,7 +48,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 135 h (última posição a 3 mn)",
+    "texto": "sem sinal há 136 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -109,7 +109,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 135 h (última posição a 4 mn)",
+    "texto": "sem sinal há 136 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -344,7 +344,25 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo"
+   "marca": "novo",
+   "ais": {
+    "mmsi": "636017944",
+    "nome_ais": "QUEENSLAND",
+    "situacao": "velho",
+    "texto": "sem sinal há 136 h (última posição a 2 mn)",
+    "lat": -23.8414,
+    "lon": -45.4282,
+    "dist_mn": 2.4,
+    "visto_em": "2026-12-23T01:44:54+00:00",
+    "sog": 0.2,
+    "rumo": 337,
+    "calado": 7.7,
+    "imo": 9186390,
+    "status_ais": "fundeado",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-12-04T12:00+00:00"
+   }
   }
  ],
  "cais": {
@@ -361,7 +379,7 @@
   },
   "depois": []
  },
- "ais_navios": 11,
+ "ais_navios": 12,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
