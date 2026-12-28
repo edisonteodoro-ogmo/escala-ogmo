@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T19:44:47-03:00",
+ "atualizado_em": "2026-12-28T19:47:15-03:00",
  "lido_em": "2026-12-28T19:34:37-03:00",
  "total": 13,
  "navios": [
@@ -318,7 +318,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 40 h",
+    "texto": "sem sinal há 41 h",
     "nome_ais": "STINGER",
     "link": "https://www.vesselfinder.com/?imo=9762871",
     "destino": "Baltimore, USA, United States (USA)",
@@ -331,7 +331,7 @@
     "mmsi": 636017008,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T06:15:18+00:00"
+    "visto_em": "2026-12-27T05:47:22+00:00"
    }
   },
   {
