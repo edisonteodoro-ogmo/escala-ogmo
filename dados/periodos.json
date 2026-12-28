@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T20:14:02-03:00",
+ "atualizado_em": "2026-12-28T20:58:27-03:00",
  "dias": [
   {
    "data": "2026-12-28",
@@ -15,9 +15,7 @@
        "Conferente",
        "Estivador"
       ],
-      "rancho": false,
-      "extra": "🛰️ ETA 31/12 20:59 · a caminho de São Sebastião",
-      "onde": true
+      "rancho": false
      },
      {
       "req": 62176,
@@ -58,9 +56,7 @@
        "Conferente",
        "Estivador"
       ],
-      "rancho": false,
-      "extra": "🛰️ ETA 31/12 20:59 · a caminho de São Sebastião",
-      "onde": true
+      "rancho": false
      }
     ],
     "3": [],
@@ -76,7 +72,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ a caminho de São Sebastião a 4.3 nós",
       "onde": true
      }
     ]
@@ -103,7 +99,7 @@
        "Estivador"
       ],
       "rancho": false,
-      "extra": "🛰️ fundeado em São Sebastião",
+      "extra": "🛰️ a caminho de São Sebastião a 4.3 nós",
       "onde": true
      }
     ],
