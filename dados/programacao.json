@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-28T14:35:55-03:00",
- "lido_em": "2026-12-28T14:23:18-03:00",
- "total": 11,
+ "atualizado_em": "2026-12-28T14:38:25-03:00",
+ "lido_em": "2026-12-28T14:38:24-03:00",
+ "total": 13,
  "navios": [
   {
    "nome": "ELISABETTA",
@@ -222,7 +222,7 @@
   },
   {
    "nome": "BALHA ONE",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "09/01/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
@@ -250,7 +250,7 @@
   },
   {
    "nome": "DANUBE 1",
-   "faixa": "NAVIOS PROGRAMADOS F",
+   "faixa": "NAVIOS PROGRAMADOS E",
    "previsao": "01/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "3.500 UN",
@@ -279,13 +279,14 @@
   },
   {
    "nome": "BBC GENEVA",
-   "faixa": "NAVIOS PROGRAMADOS G",
-   "previsao": "02/01/2027",
+   "faixa": "NAVIOS PROGRAMADOS F",
+   "previsao": "10/01/2027",
    "carga": "CARGA PROJETO",
    "qtd": "500 t",
    "operador": "PROPORTO BRASIL",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
+   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
@@ -304,6 +305,46 @@
     "destino_aqui": false,
     "visto_em": "2026-12-18T17:28:43+00:00"
    }
+  },
+  {
+   "nome": "STINGER",
+   "faixa": "NAVIOS PROGRAMADOS G",
+   "previsao": "28/01/2027",
+   "carga": "CEVADA",
+   "qtd": "25.000 t",
+   "operador": "PRONAVE",
+   "local": "ARMAZEM CDSS",
+   "situacao": "PROGRAMADO",
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "velho",
+    "texto": "sem sinal há 36 h",
+    "nome_ais": "STINGER",
+    "link": "https://www.vesselfinder.com/?imo=9762871",
+    "destino": "Baltimore, USA, United States (USA)",
+    "eta": "2027-01-08T20:00+00:00",
+    "sog": 11.9,
+    "calado": "10.3 m",
+    "ultimo_porto": "Santos, Brazil",
+    "saida": "2026-12-22T06:54+00:00",
+    "imo": 9762871,
+    "mmsi": 636017008,
+    "status_ais": "-",
+    "destino_aqui": false,
+    "visto_em": "2026-12-27T05:38:25+00:00"
+   }
+  },
+  {
+   "nome": "QUEENSLAND",
+   "faixa": "NAVIOS PROGRAMADOS G",
+   "previsao": "10/02/2027",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "7.000 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO",
+   "situacao": "PROGRAMADO",
+   "marca": "novo"
   }
  ],
  "cais": {
@@ -320,7 +361,7 @@
   },
   "depois": []
  },
- "ais_navios": 10,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
