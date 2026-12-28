@@ -1,36 +1,8 @@
 {
- "atualizado_em": "2026-12-28T20:51:21-03:00",
- "lido_em": "2026-12-28T20:39:03-03:00",
- "total": 13,
+ "atualizado_em": "2026-12-28T20:56:04-03:00",
+ "lido_em": "2026-12-28T20:56:02-03:00",
+ "total": 12,
  "navios": [
-  {
-   "nome": "ELISABETTA",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "24/12/2026",
-   "carga": "BARRILHA",
-   "qtd": "14.844 t",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO / DIRETO",
-   "situacao": "OPERANDO",
-   "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "caminho",
-    "texto": "a caminho de São Sebastião",
-    "nome_ais": "ELISABETTA",
-    "link": "https://www.vesselfinder.com/?imo=1058145",
-    "destino": "BRSSO > RECALADA",
-    "eta": "2026-12-31T23:59+00:00",
-    "sog": 0.0,
-    "calado": "6.9 m",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-25T16:48+00:00",
-    "imo": 1058145,
-    "mmsi": 538012957,
-    "status_ais": "navegando",
-    "destino_aqui": true,
-    "visto_em": "2026-12-28T23:41:35+00:00"
-   }
-  },
   {
    "nome": "WHITE PEARL",
    "faixa": "NAVIOS PROGRAMADOS B",
@@ -188,7 +160,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-28T23:22:53+00:00"
+    "visto_em": "2026-12-28T23:53:04+00:00"
    }
   },
   {
@@ -378,7 +350,7 @@
   },
   "depois": []
  },
- "ais_navios": 12,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
