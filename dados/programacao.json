@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T08:39:58-03:00",
+ "atualizado_em": "2026-12-28T08:47:16-03:00",
  "lido_em": "2026-12-28T08:32:40-03:00",
  "total": 11,
  "navios": [
@@ -48,7 +48,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 129 h (última posição a 3 mn)",
+    "texto": "sem sinal há 130 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -109,7 +109,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 129 h (última posição a 4 mn)",
+    "texto": "sem sinal há 130 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -231,7 +231,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 16 h",
+    "texto": "sem sinal há 17 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "ALGDZ",
@@ -244,7 +244,7 @@
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T19:16:28+00:00"
+    "visto_em": "2026-12-27T18:47:16+00:00"
    }
   },
   {
@@ -301,7 +301,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T11:16:28+00:00"
+    "visto_em": "2026-12-19T11:47:16+00:00"
    }
   }
  ],
