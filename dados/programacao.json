@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-29T11:53:50-03:00",
- "lido_em": "2026-12-29T11:43:30-03:00",
- "total": 12,
+ "atualizado_em": "2026-12-29T11:58:50-03:00",
+ "lido_em": "2026-12-29T11:58:48-03:00",
+ "total": 11,
  "navios": [
   {
    "nome": "DRAWSKO",
@@ -134,34 +134,6 @@
    }
   },
   {
-   "nome": "STAR NAVARRA",
-   "faixa": "NAVIOS PROGRAMADOS C",
-   "previsao": "15/01/2027",
-   "carga": "SULFATO SÓDIO",
-   "qtd": "10.000 t",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "PROGRAMADO",
-   "ais": {
-    "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "atracado em Escombreras, Spain · destino Cartagena, Spain",
-    "nome_ais": "STAR NAVARRA",
-    "link": "https://www.vesselfinder.com/?imo=9548823",
-    "destino": "Cartagena, Spain",
-    "eta": "2026-12-26T21:00+00:00",
-    "sog": 0.0,
-    "calado": "8.1 m",
-    "ultimo_porto": "Escombreras, Spain",
-    "saida": "2026-12-23T00:55+00:00",
-    "imo": 9548823,
-    "mmsi": 538007656,
-    "status_ais": "atracado",
-    "destino_aqui": false,
-    "visto_em": "2026-12-29T14:34:43+00:00"
-   }
-  },
-  {
    "nome": "V BROS",
    "faixa": "NAVIOS PROGRAMADOS C",
    "previsao": "30/01/2027",
@@ -192,12 +164,13 @@
   {
    "nome": "BALHA ONE",
    "faixa": "NAVIOS PROGRAMADOS D",
-   "previsao": "09/01/2027",
+   "previsao": "13/01/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
+   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
@@ -342,7 +315,7 @@
    }
   ]
  },
- "ais_navios": 11,
+ "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
