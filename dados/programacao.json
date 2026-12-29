@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-29T01:01:12-03:00",
- "lido_em": "2026-12-29T00:46:37-03:00",
+ "atualizado_em": "2026-12-29T01:04:22-03:00",
+ "lido_em": "2026-12-29T01:04:22-03:00",
  "total": 12,
  "navios": [
   {
@@ -19,7 +19,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 149 h (última posição a 136 mn)",
+    "texto": "sem sinal há 150 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -288,7 +288,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 45 h",
+    "texto": "sem sinal há 46 h",
     "nome_ais": "STINGER",
     "link": "https://www.vesselfinder.com/?imo=9762871",
     "destino": "Baltimore, USA, United States (USA)",
@@ -301,7 +301,7 @@
     "mmsi": 636017008,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T06:33:22+00:00"
+    "visto_em": "2026-12-27T06:04:29+00:00"
    }
   },
   {
