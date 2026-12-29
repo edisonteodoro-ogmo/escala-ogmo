@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T15:00:49-03:00",
+ "atualizado_em": "2026-12-29T15:10:29-03:00",
  "lido_em": "2026-12-29T15:00:49-03:00",
  "total": 11,
  "navios": [
@@ -173,21 +173,21 @@
    "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando a 1.5 nós · destino Cartagena, Spain",
+    "situacao": "outro",
+    "texto": "atracado em Alger (Algiers), Algeria · destino Cartagena, Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
-    "sog": 1.5,
+    "sog": 0.0,
     "calado": "7.4 m",
     "ultimo_porto": "Alger (Algiers), Algeria",
     "saida": "2026-12-29T01:12+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "navegando",
+    "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T17:37:25+00:00"
+    "visto_em": "2026-12-29T18:09:36+00:00"
    }
   },
   {
@@ -231,7 +231,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h",
+    "texto": "sem sinal há 8 h",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -244,7 +244,7 @@
     "mmsi": 305578000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T10:38:25+00:00"
+    "visto_em": "2026-12-29T10:10:36+00:00"
    }
   },
   {
