@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T01:55:08-03:00",
+ "atualizado_em": "2026-12-29T02:04:31-03:00",
  "lido_em": "2026-12-29T01:55:08-03:00",
  "total": 12,
  "navios": [
@@ -19,7 +19,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 150 h (última posição a 136 mn)",
+    "texto": "sem sinal há 151 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -201,12 +201,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.3 nós · destino Cartagena, Spain",
+    "texto": "navegando a 13.1 nós · destino Cartagena, Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
-    "sog": 13.3,
+    "sog": 13.1,
     "calado": "7.4 m",
     "ultimo_porto": "Alger (Algiers), Algeria",
     "saida": "2026-12-29T01:12+00:00",
@@ -214,7 +214,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T04:31:03+00:00"
+    "visto_em": "2026-12-29T05:03:37+00:00"
    }
   },
   {
@@ -272,7 +272,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T04:33:03+00:00"
+    "visto_em": "2026-12-19T05:04:37+00:00"
    }
   },
   {
