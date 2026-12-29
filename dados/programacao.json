@@ -1,17 +1,17 @@
 {
- "atualizado_em": "2026-12-29T06:46:44-03:00",
- "lido_em": "2026-12-29T06:34:20-03:00",
+ "atualizado_em": "2026-12-29T06:49:27-03:00",
+ "lido_em": "2026-12-29T06:49:25-03:00",
  "total": 12,
  "navios": [
   {
    "nome": "DRAWSKO",
-   "faixa": "NAVIOS ATRACADO",
+   "faixa": "NAVIOS OPERANDO",
    "previsao": "23/12/2026",
    "carga": "CEVADA / MALTE",
    "qtd": "20.000 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
-   "situacao": "ATRACADO",
+   "situacao": "OPERANDO",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -301,7 +301,7 @@
     "mmsi": 636017008,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T09:19:15+00:00"
+    "visto_em": "2026-12-27T09:49:27+00:00"
    }
   },
   {
