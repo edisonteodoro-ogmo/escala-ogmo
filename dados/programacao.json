@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T05:11:24-03:00",
+ "atualizado_em": "2026-12-29T05:13:59-03:00",
  "lido_em": "2026-12-29T05:11:24-03:00",
  "total": 12,
  "navios": [
@@ -201,12 +201,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.7 nós · destino Cartagena, Spain",
+    "texto": "navegando a 13.6 nós · destino Cartagena, Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
-    "sog": 13.7,
+    "sog": 13.6,
     "calado": "7.4 m",
     "ultimo_porto": "Alger (Algiers), Algeria",
     "saida": "2026-12-29T01:12+00:00",
@@ -214,7 +214,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T07:40:26+00:00"
+    "visto_em": "2026-12-29T08:13:05+00:00"
    }
   },
   {
@@ -259,12 +259,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.5 nós · destino Salvador, Brazil",
+    "texto": "navegando a 14.7 nós · destino Salvador, Brazil",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
     "eta": "2026-12-30T11:00+00:00",
-    "sog": 14.5,
+    "sog": 14.7,
     "calado": "6.3 m",
     "ultimo_porto": "Sainte Catherine, Canada",
     "saida": "2026-12-12T03:07+00:00",
@@ -272,7 +272,7 @@
     "mmsi": 305578000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T07:40:26+00:00"
+    "visto_em": "2026-12-29T08:13:05+00:00"
    }
   },
   {
