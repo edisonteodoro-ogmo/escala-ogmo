@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-29_07-13_201017_637962.png",
+  "titulo": "BOLETIM 02 DRAWSKO 07/13 · RETIFICAÇÃO",
+  "data": "29/12/2026",
+  "periodo": "07/13",
+  "chave": "<2ecf6799-bc02-40a2-8bc3-c5dead9c26f7@uol.com.br>_100DRAWSKOBOLETIM02pdf",
+  "grupo": "DRAWSKO|02",
+  "retificacao": true,
+  "recebido_em": "2026-12-29T20:05:00-03:00",
+  "enviado_em": "2026-12-29T20:10:17-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-29_13-19_201006_755227.png",
   "titulo": "BOLETIM 03 DRAWSKO 13/19",
   "data": "29/12/2026",
@@ -9,17 +20,6 @@
   "retificacao": false,
   "recebido_em": "2026-12-29T20:02:57-03:00",
   "enviado_em": "2026-12-29T20:10:06-03:00"
- },
- {
-  "arquivo": "boletins/2026-12-29_07-13_135520_754533.png",
-  "titulo": "BOLETIM 02 DRAWSKO 07/13",
-  "data": "29/12/2026",
-  "periodo": "07/13",
-  "chave": "<dd163509-719a-4a5d-909b-a327221e802b@uol.com.br>_100DRAWSKOBOLETIM02pdf",
-  "grupo": "DRAWSKO|02",
-  "retificacao": false,
-  "recebido_em": "2026-12-29T13:44:33-03:00",
-  "enviado_em": "2026-12-29T13:55:20-03:00"
  },
  {
   "arquivo": "boletins/2026-12-29_01-07_075501_520596.png",
