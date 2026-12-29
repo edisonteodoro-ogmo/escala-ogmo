@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-28T22:14:56-03:00",
- "lido_em": "2026-12-28T22:00:14-03:00",
+ "atualizado_em": "2026-12-28T22:18:06-03:00",
+ "lido_em": "2026-12-28T22:17:58-03:00",
  "total": 12,
  "navios": [
   {
@@ -76,7 +76,7 @@
    "qtd": "5.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "PROGRAMADO",
+   "situacao": "FUNDEADO",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
