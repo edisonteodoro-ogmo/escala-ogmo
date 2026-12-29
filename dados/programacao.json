@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T11:58:50-03:00",
+ "atualizado_em": "2026-12-29T12:01:04-03:00",
  "lido_em": "2026-12-29T11:58:48-03:00",
  "total": 11,
  "navios": [
@@ -174,12 +174,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.9 nós · destino Cartagena, Spain",
+    "texto": "navegando a 13.8 nós · destino Cartagena, Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
-    "sog": 13.9,
+    "sog": 13.8,
     "calado": "7.4 m",
     "ultimo_porto": "Alger (Algiers), Algeria",
     "saida": "2026-12-29T01:12+00:00",
@@ -187,7 +187,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T14:28:37+00:00"
+    "visto_em": "2026-12-29T15:00:04+00:00"
    }
   },
   {
@@ -244,7 +244,7 @@
     "mmsi": 305578000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T10:29:37+00:00"
+    "visto_em": "2026-12-29T11:01:04+00:00"
    }
   },
   {
