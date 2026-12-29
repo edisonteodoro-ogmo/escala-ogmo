@@ -1,8 +1,39 @@
 {
- "atualizado_em": "2026-12-28T23:37:06-03:00",
- "lido_em": "2026-12-28T23:24:43-03:00",
+ "atualizado_em": "2026-12-28T23:40:07-03:00",
+ "lido_em": "2026-12-28T23:39:45-03:00",
  "total": 12,
  "navios": [
+  {
+   "nome": "DRAWSKO",
+   "faixa": "NAVIOS ATRACADO",
+   "previsao": "23/12/2026",
+   "carga": "CEVADA / MALTE",
+   "qtd": "20.000 t",
+   "operador": "PRONAVE",
+   "local": "ARMAZEM CDSS / ARMAZEM CDSS",
+   "situacao": "ATRACADO",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9393450",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-12-29T00:11+00:00",
+    "mmsi": "256243000",
+    "nome_ais": "DRAWSKO",
+    "situacao": "velho",
+    "texto": "sem sinal há 148 h (última posição a 136 mn)",
+    "lat": -23.4468,
+    "lon": -42.9566,
+    "dist_mn": 136.2,
+    "visto_em": "2026-12-22T22:00:49+00:00",
+    "sog": 11.8,
+    "rumo": 244,
+    "calado": 8.8,
+    "imo": 9393450,
+    "status_ais": "navegando",
+    "destino": "BR  SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-23T12:00+00:00"
+   }
+  },
   {
    "nome": "WHITE PEARL",
    "faixa": "NAVIOS PROGRAMADOS B",
@@ -33,37 +64,6 @@
     "destino": "BR SSO",
     "destino_aqui": true,
     "eta": "2026-11-18T16:00+00:00"
-   }
-  },
-  {
-   "nome": "DRAWSKO",
-   "faixa": "NAVIOS PROGRAMADOS B",
-   "previsao": "23/12/2026",
-   "carga": "CEVADA / MALTE",
-   "qtd": "20.000 t",
-   "operador": "PRONAVE",
-   "local": "ARMAZEM CDSS / ARMAZEM CDSS",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9393450",
-    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
-    "saida": "2026-12-29T00:11+00:00",
-    "mmsi": "256243000",
-    "nome_ais": "DRAWSKO",
-    "situacao": "velho",
-    "texto": "sem sinal há 148 h (última posição a 136 mn)",
-    "lat": -23.4468,
-    "lon": -42.9566,
-    "dist_mn": 136.2,
-    "visto_em": "2026-12-22T22:00:49+00:00",
-    "sog": 11.8,
-    "rumo": 244,
-    "calado": 8.8,
-    "imo": 9393450,
-    "status_ais": "navegando",
-    "destino": "BR  SSO",
-    "destino_aqui": true,
-    "eta": "2026-12-23T12:00+00:00"
    }
   },
   {
