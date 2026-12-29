@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T21:28:02-03:00",
+ "atualizado_em": "2026-12-28T21:35:13-03:00",
  "lido_em": "2026-12-28T21:28:02-03:00",
  "total": 12,
  "navios": [
@@ -338,12 +338,6 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "ELISABETTA",
-    "horario": "28/12 20:30"
-   }
-  ],
   "proximo": {
    "navio": "DRAWSKO",
    "horario": "28/12 21:30"
