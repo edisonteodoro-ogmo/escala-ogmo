@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T22:50:46-03:00",
+ "atualizado_em": "2026-12-28T22:55:32-03:00",
  "lido_em": "2026-12-28T22:50:46-03:00",
  "total": 12,
  "navios": [
@@ -204,17 +204,17 @@
     "texto": "sem sinal há 31 h",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "destino": "CARES",
+    "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
     "sog": 0.1,
-    "calado": "7.2 m",
+    "calado": "7.4 m",
     "ultimo_porto": "Alger (Algiers) Anch., Algeria",
     "saida": "2026-12-26T14:08+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T18:23:27+00:00"
+    "visto_em": "2026-12-27T18:55:32+00:00"
    }
   },
   {
@@ -272,7 +272,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-19T01:23:27+00:00"
+    "visto_em": "2026-12-19T01:55:32+00:00"
    }
   },
   {
