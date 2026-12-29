@@ -1,71 +1,15 @@
 {
- "atualizado_em": "2026-12-28T23:12:44-03:00",
+ "atualizado_em": "2026-12-29T07:04:47-03:00",
  "dias": [
   {
-   "data": "2026-12-28",
+   "data": "2026-12-29",
    "periodos": {
     "1": [
      {
-      "req": 62169,
-      "navio": "ELISABETTA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     },
-     {
-      "req": 62176,
-      "navio": "RIO 2016",
-      "operador": "TRIAINA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": true,
-      "posicao": "P1",
-      "extra": "📍 sai 29/12 00:00",
-      "cargas": [
-       {
-        "carga": "EMBARQUE MATERIAL",
-        "tons": 300,
-        "qtd": 0
-       },
-       {
-        "carga": "EMBARQUE WILHELMSEN",
-        "tons": 700,
-        "qtd": 0
-       }
-      ],
-      "obs": "SOLICITADO POR HENRIQUE"
-     }
-    ],
-    "2": [
-     {
-      "req": 62171,
-      "navio": "ELISABETTA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 2,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ],
-    "3": [],
-    "4": [
-     {
-      "req": 62243,
+      "req": 62244,
       "navio": "DRAWSKO",
       "operador": "PRONAVE",
-      "ternos": 1,
+      "ternos": 2,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -75,7 +19,10 @@
       "extra": "🛰️ atracado em São Sebastião",
       "onde": true
      }
-    ]
+    ],
+    "2": [],
+    "3": [],
+    "4": []
    },
    "desc": {
     "1": "07-13",
@@ -85,24 +32,9 @@
    }
   },
   {
-   "data": "2026-12-29",
+   "data": "2026-12-30",
    "periodos": {
-    "1": [
-     {
-      "req": 62244,
-      "navio": "DRAWSKO",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ atracado em São Sebastião",
-      "onde": true
-     }
-    ],
+    "1": [],
     "2": [],
     "3": [],
     "4": []
