@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T15:38:16-03:00",
+ "atualizado_em": "2026-12-29T15:40:57-03:00",
  "lido_em": "2026-12-29T15:33:07-03:00",
  "total": 11,
  "navios": [
@@ -174,20 +174,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "atracado em Alger (Algiers), Algeria · destino Cartagena, Spain",
+    "texto": "atracado em Escombreras, Spain · destino Cartagena, Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "Cartagena, Spain",
     "eta": "2026-12-29T17:00+00:00",
     "sog": 0.0,
     "calado": "7.4 m",
-    "ultimo_porto": "Alger (Algiers), Algeria",
-    "saida": "2026-12-29T01:12+00:00",
+    "ultimo_porto": "Escombreras, Spain",
+    "saida": "2026-12-29T17:41+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T18:09:36+00:00"
+    "visto_em": "2026-12-29T18:39:57+00:00"
    }
   },
   {
@@ -244,7 +244,7 @@
     "mmsi": 305578000,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-29T10:10:36+00:00"
+    "visto_em": "2026-12-29T10:40:57+00:00"
    }
   },
   {
