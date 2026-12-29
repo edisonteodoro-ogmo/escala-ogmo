@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-28T21:22:42-03:00",
- "lido_em": "2026-12-28T21:12:33-03:00",
+ "atualizado_em": "2026-12-28T21:28:02-03:00",
+ "lido_em": "2026-12-28T21:28:02-03:00",
  "total": 12,
  "navios": [
   {
@@ -48,8 +48,8 @@
    "cais": "28/12 21:30",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
-    "ultimo_porto": "Vitoria, Brazil",
-    "saida": "2026-12-21T23:22+00:00",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-12-29T00:11+00:00",
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
@@ -160,7 +160,7 @@
     "mmsi": 538007656,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-28T23:53:04+00:00"
+    "visto_em": "2026-12-29T00:27:09+00:00"
    }
   },
   {
