@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-30_19-01_021000_700028.png",
+  "titulo": "BOLETIM 04 DRAWSKO 19/01",
+  "data": "30/12/2026",
+  "periodo": "19/01",
+  "chave": "<d69ec363-d570-4602-80ba-9a8ef27994b1@uol.com.br>_100DRAWSKOBOLETIM04pdf",
+  "grupo": "DRAWSKO|04",
+  "retificacao": false,
+  "recebido_em": "2026-12-30T02:04:40-03:00",
+  "enviado_em": "2026-12-30T02:10:00-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-29_07-13_201017_637962.png",
   "titulo": "BOLETIM 02 DRAWSKO 07/13 · RETIFICAÇÃO",
   "data": "29/12/2026",
@@ -2264,27 +2275,5 @@
   "retificacao": true,
   "recebido_em": "2026-10-31T01:10:22-03:00",
   "enviado_em": "2026-10-31T01:24:59-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-30_13-19_202501_490599.png",
-  "titulo": "BOLETIM 02 RAMI M 13/19",
-  "data": "30/10/2026",
-  "periodo": "13/19",
-  "chave": "<bc83cda6-8c9c-4426-8327-b9523d8f5648@uol.com.br>_77RAMIMBOLETIM02pdf",
-  "grupo": "RAMI M|02",
-  "retificacao": false,
-  "recebido_em": "2026-10-30T20:20:45-03:00",
-  "enviado_em": "2026-10-30T20:25:01-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-30_07-13_180959_310352.png",
-  "titulo": "BOLETIM 01 RAMI M 07/13 · RETIFICAÇÃO",
-  "data": "30/10/2026",
-  "periodo": "07/13",
-  "chave": "<01eb3f38-f265-46ef-afe0-01a4d3ce94dc@uol.com.br>_77RAMIMBOLETIM01pdf",
-  "grupo": "RAMI M|01",
-  "retificacao": true,
-  "recebido_em": "2026-10-30T17:55:52-03:00",
-  "enviado_em": "2026-10-30T18:09:59-03:00"
  }
 ]
