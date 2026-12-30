@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T17:42:17-03:00",
+ "atualizado_em": "2026-12-30T17:44:44-03:00",
  "lido_em": "2026-12-30T17:34:32-03:00",
  "total": 11,
  "navios": [
@@ -51,7 +51,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 186 h (última posição a 3 mn)",
+    "texto": "sem sinal há 187 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -79,7 +79,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 186 h (última posição a 4 mn)",
+    "texto": "sem sinal há 187 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -187,7 +187,7 @@
     "mmsi": 341573002,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-30T20:12:26+00:00"
+    "visto_em": "2026-12-30T20:42:44+00:00"
    }
   },
   {
@@ -245,7 +245,7 @@
     "mmsi": 305578000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-30T18:14:26+00:00"
+    "visto_em": "2026-12-30T18:44:44+00:00"
    }
   },
   {
@@ -291,7 +291,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 186 h (última posição a 2 mn)",
+    "texto": "sem sinal há 187 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
