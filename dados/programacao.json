@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T08:56:02-03:00",
+ "atualizado_em": "2026-12-30T08:58:27-03:00",
  "lido_em": "2026-12-30T08:53:47-03:00",
  "total": 11,
  "navios": [
@@ -306,15 +306,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "DRAWSKO",
-    "horario": "01/01 15:00"
-   }
-  ]
- },
  "ais_navios": 10,
  "porto": {
   "lat": -23.8105,
