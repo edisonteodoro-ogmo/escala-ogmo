@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T17:45:04-03:00",
+ "atualizado_em": "2026-12-30T18:19:45-03:00",
  "dias": [
   {
    "data": "2026-12-30",
@@ -41,7 +41,7 @@
       "req": 62265,
       "navio": "DRAWSKO",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 3,
       "categorias": [
        "Arrumador",
        "Conferente",
@@ -57,7 +57,7 @@
       "req": 62266,
       "navio": "DRAWSKO",
       "operador": "PRONAVE",
-      "ternos": 6,
+      "ternos": 3,
       "categorias": [
        "Arrumador",
        "Conferente",
