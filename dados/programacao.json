@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T14:19:02-03:00",
+ "atualizado_em": "2026-12-30T14:23:45-03:00",
  "lido_em": "2026-12-30T14:19:02-03:00",
  "total": 11,
  "navios": [
@@ -199,6 +199,7 @@
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
+   "fundeado": true,
    "ais": {
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
@@ -273,7 +274,7 @@
     "mmsi": 636017008,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-27T16:53:39+00:00"
+    "visto_em": "2026-12-27T17:23:52+00:00"
    }
   },
   {
