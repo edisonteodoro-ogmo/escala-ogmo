@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T11:50:01-03:00",
+ "atualizado_em": "2026-12-31T11:52:40-03:00",
  "lido_em": "2026-12-31T11:39:45-03:00",
  "total": 11,
  "navios": [
@@ -51,7 +51,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 204 h (última posição a 3 mn)",
+    "texto": "sem sinal há 205 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -291,7 +291,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 204 h (última posição a 2 mn)",
+    "texto": "sem sinal há 205 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
