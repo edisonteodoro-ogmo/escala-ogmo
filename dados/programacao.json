@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T12:13:05-03:00",
+ "atualizado_em": "2026-12-31T12:15:50-03:00",
  "lido_em": "2026-12-31T12:13:05-03:00",
  "total": 11,
  "navios": [
@@ -118,20 +118,20 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
-    "texto": "fundeado em San Lorenzo, Argentina · destino Santos, Brazil",
+    "texto": "fundeado em La Plata Anch., Argentina · destino Santos, Brazil",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
     "eta": "2027-01-04T05:00+00:00",
     "sog": 0.0,
     "calado": "10.3 m",
-    "ultimo_porto": "San Lorenzo, Argentina",
-    "saida": "2026-12-30T16:38+00:00",
+    "ultimo_porto": "La Plata Anch., Argentina",
+    "saida": "2026-12-31T14:29+00:00",
     "imo": 9577886,
     "mmsi": 538007659,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T14:43:48+00:00"
+    "visto_em": "2026-12-31T15:13:56+00:00"
    }
   },
   {
@@ -159,7 +159,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T14:42:48+00:00"
+    "visto_em": "2026-12-31T15:12:56+00:00"
    }
   },
   {
@@ -174,21 +174,21 @@
    "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "movimento",
-    "texto": "navegando · destino Cartagena, Spain",
+    "situacao": "outro",
+    "texto": "fundeado em Cartagena Anch., Spain",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
-    "destino": "Cartagena, Spain",
-    "eta": "2026-12-29T17:00+00:00",
+    "destino": "Cartagena Anch., Spain",
+    "chegou": "2026-12-31T14:19+00:00",
     "sog": 0.2,
     "calado": "7.4 m",
     "ultimo_porto": "Escombreras, Spain",
     "saida": "2026-12-31T13:30+00:00",
     "imo": 9336282,
     "mmsi": 341573002,
-    "status_ais": "navegando",
+    "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T14:44:48+00:00"
+    "visto_em": "2026-12-31T15:13:56+00:00"
    }
   },
   {
