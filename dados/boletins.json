@@ -1,5 +1,16 @@
 [
  {
+  "arquivo": "boletins/2026-12-31_19-01_015501_282141.png",
+  "titulo": "BOLETIM 08 DRAWSKO 19/01",
+  "data": "31/12/2026",
+  "periodo": "19/01",
+  "chave": "<60e145cc-7125-4630-85c0-9476bde02349@uol.com.br>_100DRAWSKOBOLETIM08pdf",
+  "grupo": "DRAWSKO|08",
+  "retificacao": false,
+  "recebido_em": "2026-12-31T01:49:07-03:00",
+  "enviado_em": "2026-12-31T01:55:01-03:00"
+ },
+ {
   "arquivo": "boletins/2026-12-30_13-19_204002_519645.png",
   "titulo": "BOLETIM 07 DRAWSKO 13/19",
   "data": "30/12/2026",
@@ -2198,115 +2209,5 @@
   "retificacao": false,
   "recebido_em": "2026-11-01T14:11:41-03:00",
   "enviado_em": "2026-11-01T14:40:00-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_19-01_001005_680031.png",
-  "titulo": "BOLETIM 07 RAMI M 19/01",
-  "data": "31/10/2026",
-  "periodo": "19/01",
-  "chave": "<fb1e461a-28cf-4648-b49e-dc70fbbe8555@uol.com.br>_77RAMIMBOLETIM07pdf",
-  "grupo": "RAMI M|07",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T23:59:46-03:00",
-  "enviado_em": "2026-11-01T00:10:05-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_13-19_201021_032632.png",
-  "titulo": "BOLETIM 06 RAMI M 13/19",
-  "data": "31/10/2026",
-  "periodo": "13/19",
-  "chave": "<8ccc1174-d9d6-4130-af37-86ca2f806a49@uol.com.br>_77RAMIMBOLETIM06pdf",
-  "grupo": "RAMI M|06",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T19:56:23-03:00",
-  "enviado_em": "2026-10-31T20:10:21-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_07-13_175543_848147.png",
-  "titulo": "BOLETIM 05 RAMI M 07/13",
-  "data": "31/10/2026",
-  "periodo": "07/13",
-  "chave": "<ad0f29fb-9159-4953-a9a5-3c2f96a076bf@uol.com.br>_77RAMIMBOLETIM05pdf",
-  "grupo": "RAMI M|05",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T17:52:02-03:00",
-  "enviado_em": "2026-10-31T17:55:43-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_01-07_175538_095596.png",
-  "titulo": "BOLETIM 04 RAMI M 01/07",
-  "data": "31/10/2026",
-  "periodo": "01/07",
-  "chave": "<ad0f29fb-9159-4953-a9a5-3c2f96a076bf@uol.com.br>_77RAMIMBOLETIM04pdf",
-  "grupo": "RAMI M|04",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T17:52:02-03:00",
-  "enviado_em": "2026-10-31T17:55:38-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_07-13_152556_767474.png",
-  "titulo": "BOLETIM 05 RAMI M 07/13",
-  "data": "31/10/2026",
-  "periodo": "07/13",
-  "chave": "<900d07b7-189c-48e2-a4e8-21316e7f9d5b@uol.com.br>_77RAMIMBOLETIM04pdf",
-  "grupo": "RAMI M|05",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T15:15:39-03:00",
-  "enviado_em": "2026-10-31T15:25:56-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_13-19_152547_308959.png",
-  "titulo": "BOLETIM 02 RAMI M 13/19",
-  "data": "31/10/2026",
-  "periodo": "13/19",
-  "chave": "<900d07b7-189c-48e2-a4e8-21316e7f9d5b@uol.com.br>_77RAMIMBOLETIM02pdf",
-  "grupo": "RAMI M|02",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T15:15:39-03:00",
-  "enviado_em": "2026-10-31T15:25:47-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_07-13_152519_778119.png",
-  "titulo": "BOLETIM 05 RAMI M 07/13",
-  "data": "31/10/2026",
-  "periodo": "07/13",
-  "chave": "<900d07b7-189c-48e2-a4e8-21316e7f9d5b@uol.com.br>_77RAMIMBOLETIM05pdf",
-  "grupo": "RAMI M|05",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T15:15:39-03:00",
-  "enviado_em": "2026-10-31T15:25:19-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_07-13_134020_127434.png",
-  "titulo": "BOLETIM 05 RAMI M 07/13",
-  "data": "31/10/2026",
-  "periodo": "07/13",
-  "chave": "<153f780e-e9f4-46ca-a791-6d2cc8667177@uol.com.br>_77RAMIMBOLETIM05pdf",
-  "grupo": "RAMI M|05",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T13:38:34-03:00",
-  "enviado_em": "2026-10-31T13:40:20-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_01-07_074020_763183.png",
-  "titulo": "BOLETIM 04 RAMI M 01/07",
-  "data": "31/10/2026",
-  "periodo": "01/07",
-  "chave": "<738b66dd-8794-431d-b0f2-94661d2f2d44@uol.com.br>_77RAMIMBOLETIM04pdf",
-  "grupo": "RAMI M|04",
-  "retificacao": false,
-  "recebido_em": "2026-10-31T07:35:14-03:00",
-  "enviado_em": "2026-10-31T07:40:20-03:00"
- },
- {
-  "arquivo": "boletins/2026-10-31_19-01_012459_095922.png",
-  "titulo": "BOLETIM 03 RAMI M 19/01 · RETIFICAÇÃO",
-  "data": "31/10/2026",
-  "periodo": "19/01",
-  "chave": "<cfef4582-418c-48f3-ac9c-1299156c9da8@uol.com.br>_77RAMIMBOLETIM03pdf",
-  "grupo": "RAMI M|03",
-  "retificacao": true,
-  "recebido_em": "2026-10-31T01:10:22-03:00",
-  "enviado_em": "2026-10-31T01:24:59-03:00"
  }
 ]
