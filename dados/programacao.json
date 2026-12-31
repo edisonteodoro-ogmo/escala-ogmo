@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T09:34:51-03:00",
+ "atualizado_em": "2026-12-31T09:37:17-03:00",
  "lido_em": "2026-12-31T09:29:56-03:00",
  "total": 11,
  "navios": [
@@ -117,12 +117,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.2 nós · destino Santos, Brazil",
+    "texto": "navegando a 11.7 nós · destino Santos, Brazil",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
     "eta": "2027-01-04T05:00+00:00",
-    "sog": 11.2,
+    "sog": 11.7,
     "calado": "10.3 m",
     "ultimo_porto": "San Lorenzo, Argentina",
     "saida": "2026-12-30T16:38+00:00",
@@ -130,7 +130,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T12:05:31+00:00"
+    "visto_em": "2026-12-31T12:36:23+00:00"
    }
   },
   {
@@ -158,7 +158,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T12:03:31+00:00"
+    "visto_em": "2026-12-31T12:36:23+00:00"
    }
   },
   {
@@ -187,7 +187,7 @@
     "mmsi": 341573002,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T12:03:31+00:00"
+    "visto_em": "2026-12-31T12:36:23+00:00"
    }
   },
   {
@@ -204,7 +204,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 202 h (última posição a 8 mn)",
+    "texto": "sem sinal há 203 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
