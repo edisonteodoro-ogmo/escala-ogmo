@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T09:05:31-03:00",
+ "atualizado_em": "2026-12-31T09:10:34-03:00",
  "lido_em": "2026-12-31T08:56:06-03:00",
  "total": 11,
  "navios": [
@@ -231,8 +231,8 @@
    "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "velho",
-    "texto": "sem sinal há 17 h",
+    "situacao": "outro",
+    "texto": "atracado em Salvador, Brazil",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -243,9 +243,9 @@
     "saida": "2026-12-12T03:07+00:00",
     "imo": 9964467,
     "mmsi": 305578000,
-    "status_ais": "-",
+    "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-30T18:38:39+00:00"
+    "visto_em": "2026-12-31T12:07:34+00:00"
    }
   },
   {
