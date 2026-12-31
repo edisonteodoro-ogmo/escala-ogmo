@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-31T13:48:23-03:00",
- "lido_em": "2026-12-31T13:35:31-03:00",
- "total": 11,
+ "atualizado_em": "2026-12-31T13:51:40-03:00",
+ "lido_em": "2026-12-31T13:51:36-03:00",
+ "total": 13,
  "navios": [
   {
    "nome": "DRAWSKO",
@@ -12,6 +12,7 @@
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS / ARMAZEM CDSS",
    "situacao": "OPERANDO",
+   "marca": "novo",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Sao Sebastiao Anch., Brazil",
@@ -36,7 +37,7 @@
   },
   {
    "nome": "WHITE PEARL",
-   "faixa": "NAVIOS PROGRAMADOS B",
+   "faixa": "NAVIOS PROGRAMADOS A",
    "previsao": "07/11/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "4.500 UN",
@@ -68,14 +69,14 @@
   },
   {
    "nome": "ADRIATIC ROSE",
-   "faixa": "NAVIOS PROGRAMADOS C",
+   "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "15/12/2026",
    "carga": "ANIMAIS VIVOS",
-   "qtd": "5.000 UN",
+   "qtd": "2.195 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "01/01 16:30",
+   "marca": "alterado",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -97,24 +98,24 @@
   },
   {
    "nome": "S.ARAS",
-   "faixa": "NAVIOS PROGRAMADOS C",
+   "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "25/12/2026",
    "carga": "ANIMAIS VIVOS",
-   "qtd": "10.000 UN",
+   "qtd": "12.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "FUNDEADO"
+   "situacao": "FUNDEADO",
+   "marca": "alterado"
   },
   {
    "nome": "DISCOVERER",
-   "faixa": "NAVIOS PROGRAMADOS C",
+   "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "10/01/2027",
    "carga": "TRIGO",
    "qtd": "30.000 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -136,7 +137,7 @@
   },
   {
    "nome": "V BROS",
-   "faixa": "NAVIOS PROGRAMADOS C",
+   "faixa": "NAVIOS PROGRAMADOS B",
    "previsao": "30/01/2027",
    "carga": "TRIGO",
    "qtd": "30.000 t",
@@ -164,14 +165,13 @@
   },
   {
    "nome": "BALHA ONE",
-   "faixa": "NAVIOS PROGRAMADOS D",
+   "faixa": "NAVIOS PROGRAMADOS C",
    "previsao": "13/01/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -193,7 +193,7 @@
   },
   {
    "nome": "DANUBE 1",
-   "faixa": "NAVIOS PROGRAMADOS E",
+   "faixa": "NAVIOS PROGRAMADOS D",
    "previsao": "01/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "3.500 UN",
@@ -222,14 +222,13 @@
   },
   {
    "nome": "BBC GENEVA",
-   "faixa": "NAVIOS PROGRAMADOS F",
+   "faixa": "NAVIOS PROGRAMADOS E",
    "previsao": "10/01/2027",
    "carga": "CARGA PROJETO",
    "qtd": "500 t",
    "operador": "PROPORTO BRASIL",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "alterado",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "outro",
@@ -251,14 +250,13 @@
   },
   {
    "nome": "STINGER",
-   "faixa": "NAVIOS PROGRAMADOS G",
+   "faixa": "NAVIOS PROGRAMADOS F",
    "previsao": "28/01/2027",
    "carga": "CEVADA",
    "qtd": "25.000 t",
    "operador": "PRONAVE",
    "local": "ARMAZEM CDSS",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
@@ -280,14 +278,13 @@
   },
   {
    "nome": "QUEENSLAND",
-   "faixa": "NAVIOS PROGRAMADOS G",
+   "faixa": "NAVIOS PROGRAMADOS F",
    "previsao": "10/02/2027",
    "carga": "ANIMAIS VIVOS",
    "qtd": "7.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
@@ -306,23 +303,69 @@
     "destino_aqui": true,
     "eta": "2026-12-04T12:00+00:00"
    }
+  },
+  {
+   "nome": "DRAWSKO",
+   "faixa": "NAVIOS PROGRAMADOS G",
+   "previsao": "20/01/2027",
+   "carga": "CEVADA",
+   "qtd": "24.000 t",
+   "operador": "PRONAVE",
+   "local": "DIRETO",
+   "situacao": "PROGRAMADO",
+   "ais": {
+    "link": "https://www.vesselfinder.com/?imo=9393450",
+    "ultimo_porto": "Sao Sebastiao Anch., Brazil",
+    "saida": "2026-12-29T00:11+00:00",
+    "mmsi": "256243000",
+    "nome_ais": "DRAWSKO",
+    "situacao": "velho",
+    "texto": "sem sinal há 210 h (última posição a 136 mn)",
+    "lat": -23.4468,
+    "lon": -42.9566,
+    "dist_mn": 136.2,
+    "visto_em": "2026-12-22T22:00:49+00:00",
+    "sog": 11.8,
+    "rumo": 244,
+    "calado": 8.8,
+    "imo": 9393450,
+    "status_ais": "navegando",
+    "destino": "BR  SSO",
+    "destino_aqui": true,
+    "eta": "2026-12-23T12:00+00:00"
+   }
+  },
+  {
+   "nome": "FALCON UA",
+   "faixa": "NAVIOS PROGRAMADOS G",
+   "previsao": "25/01/2027",
+   "carga": "RAÇÃO ANIMAL / ANIMAIS VIVOS",
+   "qtd": "3.000 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO / DIRETO",
+   "situacao": "PROGRAMADO",
+   "marca": "novo",
+   "ais": {
+    "fonte": "vesselfinder",
+    "situacao": "movimento",
+    "texto": "navegando a 11.0 nós · destino Beirut, Lebanon",
+    "nome_ais": "FALCON UA",
+    "link": "https://www.vesselfinder.com/?imo=8300327",
+    "destino": "Beirut, Lebanon",
+    "eta": "2027-01-04T08:00+00:00",
+    "sog": 11.0,
+    "calado": "5.8 m",
+    "ultimo_porto": "Rasa, Croatia",
+    "saida": "2026-12-29T15:46+00:00",
+    "imo": 8300327,
+    "mmsi": 630001149,
+    "status_ais": "navegando",
+    "destino_aqui": false,
+    "visto_em": "2026-12-31T16:46:45+00:00"
+   }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "DRAWSKO",
-    "horario": "01/01 15:00"
-   }
-  ],
-  "proximo": {
-   "navio": "ADRIATIC ROSE",
-   "horario": "01/01 16:30"
-  },
-  "depois": []
- },
- "ais_navios": 10,
+ "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
   "lon": -45.401
