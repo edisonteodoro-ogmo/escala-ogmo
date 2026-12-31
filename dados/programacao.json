@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:04:17-03:00",
+ "atualizado_em": "2026-12-31T18:06:34-03:00",
  "lido_em": "2026-12-31T17:56:31-03:00",
  "total": 13,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 214 h (última posição a 136 mn)",
+    "texto": "sem sinal há 215 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -77,7 +77,6 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "01/01 16:30",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -246,7 +245,7 @@
     "mmsi": 305578000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T20:34:15+00:00"
+    "visto_em": "2026-12-31T21:04:41+00:00"
    }
   },
   {
@@ -321,7 +320,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 214 h (última posição a 136 mn)",
+    "texto": "sem sinal há 215 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -363,20 +362,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "DRAWSKO",
-    "horario": "01/01 15:00"
-   }
-  ],
-  "proximo": {
-   "navio": "ADRIATIC ROSE",
-   "horario": "01/01 16:30"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
