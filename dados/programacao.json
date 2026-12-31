@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T08:30:52-03:00",
+ "atualizado_em": "2026-12-31T08:33:41-03:00",
  "lido_em": "2026-12-31T08:23:48-03:00",
  "total": 11,
  "navios": [
@@ -117,12 +117,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 12.4 nós · destino Santos, Brazil",
+    "texto": "navegando a 12.3 nós · destino Santos, Brazil",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
     "eta": "2027-01-04T05:00+00:00",
-    "sog": 12.4,
+    "sog": 12.3,
     "calado": "10.3 m",
     "ultimo_porto": "San Lorenzo, Argentina",
     "saida": "2026-12-30T16:38+00:00",
@@ -130,7 +130,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T11:00:55+00:00"
+    "visto_em": "2026-12-31T11:33:47+00:00"
    }
   },
   {
@@ -158,7 +158,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T11:00:55+00:00"
+    "visto_em": "2026-12-31T11:30:47+00:00"
    }
   },
   {
@@ -187,7 +187,7 @@
     "mmsi": 341573002,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T11:00:55+00:00"
+    "visto_em": "2026-12-31T11:30:47+00:00"
    }
   },
   {
