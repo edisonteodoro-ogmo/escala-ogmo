@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T12:12:12-03:00",
+ "atualizado_em": "2027-01-01T12:21:47-03:00",
  "lido_em": "2027-01-01T12:09:45-03:00",
  "total": 13,
  "navios": [
@@ -120,7 +120,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 7 h",
+    "texto": "sem sinal há 8 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
@@ -133,7 +133,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T07:50:45+00:00"
+    "visto_em": "2027-01-01T07:21:54+00:00"
    }
   },
   {
@@ -161,7 +161,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T14:48:45+00:00"
+    "visto_em": "2027-01-01T15:18:54+00:00"
    }
   },
   {
@@ -176,12 +176,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.4 nós · destino SSO_BR",
+    "texto": "navegando a 12.7 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 11.4,
+    "sog": 12.7,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -189,7 +189,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T14:49:45+00:00"
+    "visto_em": "2027-01-01T15:19:54+00:00"
    }
   },
   {
