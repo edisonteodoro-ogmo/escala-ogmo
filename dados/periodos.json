@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T20:34:27-03:00",
+ "atualizado_em": "2027-01-01T20:39:33-03:00",
  "dias": [
   {
    "data": "2027-01-01",
@@ -87,7 +87,7 @@
       ],
       "rancho": true,
       "posicao": "fundeado",
-      "extra": "📍 entra P3 02/01 00:00",
+      "extra": "📍 entra P3 01/01 23:30",
       "obs": "TOTAL A SER MOVIMENTADO: DTA´S 12 VOLUMES 638 KGS CONSUMO DE BORDO 100 KGS TOTALIZANDO 738 KGS.",
       "resumo": "12 VOLUMES · 738 KG"
      }
