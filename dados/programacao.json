@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-31T21:10:47-03:00",
- "lido_em": "2026-12-31T20:58:15-03:00",
+ "atualizado_em": "2026-12-31T21:13:32-03:00",
+ "lido_em": "2026-12-31T21:13:32-03:00",
  "total": 13,
  "navios": [
   {
@@ -77,7 +77,6 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "01/01 16:30",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -246,7 +245,7 @@
     "mmsi": 305578000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:32:08+00:00"
+    "visto_em": "2026-12-31T23:31:38+00:00"
    }
   },
   {
@@ -363,20 +362,6 @@
    }
   }
  ],
- "cais": {
-  "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "DRAWSKO",
-    "horario": "01/01 15:00"
-   }
-  ],
-  "proximo": {
-   "navio": "ADRIATIC ROSE",
-   "horario": "01/01 16:30"
-  },
-  "depois": []
- },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
