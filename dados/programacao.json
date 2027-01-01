@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-01T17:33:58-03:00",
- "lido_em": "2027-01-01T17:22:05-03:00",
+ "atualizado_em": "2027-01-01T17:39:30-03:00",
+ "lido_em": "2027-01-01T17:39:30-03:00",
  "total": 13,
  "navios": [
   {
@@ -176,12 +176,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.9 nós · destino SSO_BR",
+    "texto": "navegando a 14.5 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 14.9,
+    "sog": 14.5,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -189,7 +189,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T20:07:10+00:00"
+    "visto_em": "2027-01-01T20:32:30+00:00"
    }
   },
   {
@@ -206,7 +206,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 234 h (última posição a 8 mn)",
+    "texto": "sem sinal há 235 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
