@@ -1,40 +1,8 @@
 {
- "atualizado_em": "2027-01-01T20:16:25-03:00",
- "lido_em": "2027-01-01T20:06:29-03:00",
- "total": 13,
+ "atualizado_em": "2027-01-01T20:24:09-03:00",
+ "lido_em": "2027-01-01T20:23:23-03:00",
+ "total": 12,
  "navios": [
-  {
-   "nome": "DRAWSKO",
-   "faixa": "NAVIOS OPERANDO",
-   "previsao": "23/12/2026",
-   "carga": "CEVADA / MALTE",
-   "qtd": "20.000 t",
-   "operador": "PRONAVE",
-   "local": "ARMAZEM CDSS / ARMAZEM CDSS",
-   "situacao": "OPERANDO",
-   "marca": "novo",
-   "ais": {
-    "link": "https://www.vesselfinder.com/?imo=9393450",
-    "ultimo_porto": "Sao Sebastiao, Brazil",
-    "saida": "2026-12-29T01:26+00:00",
-    "mmsi": "256243000",
-    "nome_ais": "DRAWSKO",
-    "situacao": "velho",
-    "texto": "sem sinal há 241 h (última posição a 136 mn)",
-    "lat": -23.4468,
-    "lon": -42.9566,
-    "dist_mn": 136.2,
-    "visto_em": "2026-12-22T22:00:49+00:00",
-    "sog": 11.8,
-    "rumo": 244,
-    "calado": 8.8,
-    "imo": 9393450,
-    "status_ais": "navegando",
-    "destino": "BR  SSO",
-    "destino_aqui": true,
-    "eta": "2026-12-23T12:00+00:00"
-   }
-  },
   {
    "nome": "WHITE PEARL",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -76,7 +44,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "marca": "alterado",
    "cais": "01/01 20:45",
    "ais": {
     "mmsi": "341277002",
@@ -105,8 +72,7 @@
    "qtd": "12.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "marca": "alterado"
+   "situacao": "FUNDEADO"
   },
   {
    "nome": "DISCOVERER",
@@ -233,7 +199,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 23 h",
+    "texto": "sem sinal há 24 h",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -246,7 +212,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:51:45+00:00"
+    "visto_em": "2026-12-31T23:24:09+00:00"
    }
   },
   {
@@ -314,6 +280,7 @@
    "operador": "PRONAVE",
    "local": "DIRETO",
    "situacao": "PROGRAMADO",
+   "marca": "alterado",
    "ais": {
     "link": "https://www.vesselfinder.com/?imo=9393450",
     "ultimo_porto": "Sao Sebastiao, Brazil",
@@ -345,7 +312,6 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO / DIRETO",
    "situacao": "PROGRAMADO",
-   "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
@@ -362,7 +328,7 @@
     "mmsi": 630001149,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T20:51:45+00:00"
+    "visto_em": "2027-01-01T20:24:09+00:00"
    }
   }
  ],
