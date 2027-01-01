@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T16:06:24-03:00",
+ "atualizado_em": "2027-01-01T16:09:02-03:00",
  "lido_em": "2027-01-01T16:01:26-03:00",
  "total": 13,
  "navios": [
@@ -233,7 +233,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h",
+    "texto": "sem sinal há 20 h",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -246,7 +246,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:37:40+00:00"
+    "visto_em": "2026-12-31T23:09:02+00:00"
    }
   },
   {
@@ -362,7 +362,7 @@
     "mmsi": 630001149,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T18:34:40+00:00"
+    "visto_em": "2027-01-01T18:34:02+00:00"
    }
   }
  ],
