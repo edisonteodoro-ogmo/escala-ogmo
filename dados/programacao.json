@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T16:37:27-03:00",
+ "atualizado_em": "2027-01-01T16:40:32-03:00",
  "lido_em": "2027-01-01T16:32:37-03:00",
  "total": 13,
  "navios": [
@@ -206,7 +206,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 233 h (última posição a 8 mn)",
+    "texto": "sem sinal há 234 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
@@ -246,7 +246,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:09:02+00:00"
+    "visto_em": "2026-12-31T23:40:38+00:00"
    }
   },
   {
@@ -349,12 +349,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.3 nós · destino Beirut, Lebanon",
+    "texto": "navegando a 11.2 nós · destino Beirut, Lebanon",
     "nome_ais": "FALCON UA",
     "link": "https://www.vesselfinder.com/?imo=8300327",
     "destino": "Beirut, Lebanon",
     "eta": "2027-01-04T08:00+00:00",
-    "sog": 11.3,
+    "sog": 11.2,
     "calado": "5.8 m",
     "ultimo_porto": "Rasa, Croatia",
     "saida": "2026-12-29T15:46+00:00",
@@ -362,7 +362,7 @@
     "mmsi": 630001149,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T18:34:02+00:00"
+    "visto_em": "2027-01-01T19:39:38+00:00"
    }
   }
  ],
