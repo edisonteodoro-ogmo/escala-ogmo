@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T20:41:45-03:00",
+ "atualizado_em": "2027-01-01T20:44:28-03:00",
  "lido_em": "2027-01-01T20:39:20-03:00",
  "total": 12,
  "navios": [
@@ -334,12 +334,6 @@
  ],
  "cais": {
   "fonte": "praticagem",
-  "saindo": [
-   {
-    "navio": "DRAWSKO",
-    "horario": "01/01 20:00"
-   }
-  ],
   "proximo": {
    "navio": "ADRIATIC ROSE",
    "horario": "01/01 20:45"
