@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T00:15:59-03:00",
+ "atualizado_em": "2027-01-01T00:18:23-03:00",
  "lido_em": "2027-01-01T00:06:26-03:00",
  "total": 13,
  "navios": [
@@ -348,10 +348,12 @@
    "marca": "novo",
    "ais": {
     "fonte": "vesselfinder",
-    "situacao": "outro",
-    "texto": "navegando a 10.7 nós · sem destino declarado · último porto Rasa, Croatia",
+    "situacao": "movimento",
+    "texto": "navegando a 10.7 nós · destino Beirut, Lebanon",
     "nome_ais": "FALCON UA",
     "link": "https://www.vesselfinder.com/?imo=8300327",
+    "destino": "Beirut, Lebanon",
+    "eta": "2027-01-04T08:00+00:00",
     "sog": 10.7,
     "calado": "5.8 m",
     "ultimo_porto": "Rasa, Croatia",
@@ -359,7 +361,8 @@
     "imo": 8300327,
     "mmsi": 630001149,
     "status_ais": "navegando",
-    "visto_em": "2027-01-01T02:40:52+00:00"
+    "destino_aqui": false,
+    "visto_em": "2027-01-01T03:17:29+00:00"
    }
   }
  ],
