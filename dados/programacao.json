@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T08:46:15-03:00",
+ "atualizado_em": "2027-01-01T08:51:05-03:00",
  "lido_em": "2027-01-01T08:38:26-03:00",
  "total": 13,
  "navios": [
@@ -52,7 +52,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 225 h (última posição a 3 mn)",
+    "texto": "sem sinal há 226 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -77,7 +77,7 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "01/01 19:00",
+   "cais": "01/01 20:00",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -290,7 +290,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 225 h (última posição a 2 mn)",
+    "texto": "sem sinal há 226 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
@@ -371,12 +371,12 @@
   "saindo": [
    {
     "navio": "DRAWSKO",
-    "horario": "01/01 17:00"
+    "horario": "01/01 19:00"
    }
   ],
   "proximo": {
    "navio": "ADRIATIC ROSE",
-   "horario": "01/01 19:00"
+   "horario": "01/01 20:00"
   },
   "depois": []
  },
