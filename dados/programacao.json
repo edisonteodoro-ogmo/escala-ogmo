@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T01:18:34-03:00",
+ "atualizado_em": "2027-01-01T01:21:12-03:00",
  "lido_em": "2027-01-01T01:11:15-03:00",
  "total": 13,
  "navios": [
@@ -77,6 +77,7 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
+   "cais": "01/01 16:30",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -348,12 +349,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 10.9 nós · destino Beirut, Lebanon",
+    "texto": "navegando a 11.0 nós · destino Beirut, Lebanon",
     "nome_ais": "FALCON UA",
     "link": "https://www.vesselfinder.com/?imo=8300327",
     "destino": "Beirut, Lebanon",
     "eta": "2027-01-04T08:00+00:00",
-    "sog": 10.9,
+    "sog": 11.0,
     "calado": "5.8 m",
     "ultimo_porto": "Rasa, Croatia",
     "saida": "2026-12-29T15:46+00:00",
@@ -361,10 +362,24 @@
     "mmsi": 630001149,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T03:48:00+00:00"
+    "visto_em": "2027-01-01T04:18:18+00:00"
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "DRAWSKO",
+    "horario": "01/01 15:00"
+   }
+  ],
+  "proximo": {
+   "navio": "ADRIATIC ROSE",
+   "horario": "01/01 16:30"
+  },
+  "depois": []
+ },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
