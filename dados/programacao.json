@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T10:46:49-03:00",
+ "atualizado_em": "2027-01-01T10:49:15-03:00",
  "lido_em": "2027-01-01T10:46:49-03:00",
  "total": 13,
  "navios": [
@@ -52,7 +52,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 227 h (última posição a 3 mn)",
+    "texto": "sem sinal há 228 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -81,7 +81,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 227 h (última posição a 4 mn)",
+    "texto": "sem sinal há 228 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -119,7 +119,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 5 h",
+    "texto": "sem sinal há 6 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
@@ -132,7 +132,7 @@
     "mmsi": 538007659,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T08:17:23+00:00"
+    "visto_em": "2027-01-01T07:49:15+00:00"
    }
   },
   {
@@ -160,7 +160,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T13:15:23+00:00"
+    "visto_em": "2027-01-01T13:49:15+00:00"
    }
   },
   {
@@ -175,12 +175,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 11.7 nós · destino SSO_BR",
+    "texto": "navegando a 10.5 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 11.7,
+    "sog": 10.5,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -188,7 +188,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T13:16:23+00:00"
+    "visto_em": "2027-01-01T13:48:15+00:00"
    }
   },
   {
@@ -289,7 +289,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 227 h (última posição a 2 mn)",
+    "texto": "sem sinal há 228 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
