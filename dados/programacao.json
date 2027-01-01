@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T16:01:26-03:00",
+ "atualizado_em": "2027-01-01T16:06:24-03:00",
  "lido_em": "2027-01-01T16:01:26-03:00",
  "total": 13,
  "navios": [
@@ -20,7 +20,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 236 h (última posição a 136 mn)",
+    "texto": "sem sinal há 237 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -176,12 +176,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.6 nós · destino SSO_BR",
+    "texto": "navegando a 14.4 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 14.6,
+    "sog": 14.4,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -189,7 +189,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T18:32:34+00:00"
+    "visto_em": "2027-01-01T19:03:24+00:00"
    }
   },
   {
@@ -321,7 +321,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 236 h (última posição a 136 mn)",
+    "texto": "sem sinal há 237 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
