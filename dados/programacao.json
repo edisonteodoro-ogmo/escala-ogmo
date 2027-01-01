@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T17:05:10-03:00",
+ "atualizado_em": "2027-01-01T17:08:03-03:00",
  "lido_em": "2027-01-01T17:05:10-03:00",
  "total": 13,
  "navios": [
@@ -77,7 +77,7 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "01/01 19:30",
+   "cais": "01/01 21:00",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -176,12 +176,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.3 nós · destino SSO_BR",
+    "texto": "navegando a 14.9 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 14.3,
+    "sog": 14.9,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -189,7 +189,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T19:34:27+00:00"
+    "visto_em": "2027-01-01T20:07:10+00:00"
    }
   },
   {
@@ -371,12 +371,12 @@
   "saindo": [
    {
     "navio": "DRAWSKO",
-    "horario": "01/01 18:30"
+    "horario": "01/01 20:00"
    }
   ],
   "proximo": {
    "navio": "ADRIATIC ROSE",
-   "horario": "01/01 19:30"
+   "horario": "01/01 21:00"
   },
   "depois": []
  },
