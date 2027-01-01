@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-01T06:06:16-03:00",
- "lido_em": "2027-01-01T05:51:34-03:00",
+ "atualizado_em": "2027-01-01T06:08:45-03:00",
+ "lido_em": "2027-01-01T06:08:45-03:00",
  "total": 13,
  "navios": [
   {
@@ -20,7 +20,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 226 h (última posição a 136 mn)",
+    "texto": "sem sinal há 227 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
@@ -233,7 +233,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 9 h",
+    "texto": "sem sinal há 10 h",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -246,7 +246,7 @@
     "mmsi": 305578000,
     "status_ais": "atracado",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:36:51+00:00"
+    "visto_em": "2026-12-31T23:08:45+00:00"
    }
   },
   {
@@ -321,7 +321,7 @@
     "mmsi": "256243000",
     "nome_ais": "DRAWSKO",
     "situacao": "velho",
-    "texto": "sem sinal há 226 h (última posição a 136 mn)",
+    "texto": "sem sinal há 227 h (última posição a 136 mn)",
     "lat": -23.4468,
     "lon": -42.9566,
     "dist_mn": 136.2,
