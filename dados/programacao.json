@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T17:12:39-03:00",
+ "atualizado_em": "2027-01-01T17:15:00-03:00",
  "lido_em": "2027-01-01T17:05:10-03:00",
  "total": 13,
  "navios": [
@@ -77,7 +77,7 @@
    "local": "DIRETO",
    "situacao": "FUNDEADO",
    "marca": "alterado",
-   "cais": "01/01 21:00",
+   "cais": "01/01 20:45",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -376,7 +376,7 @@
   ],
   "proximo": {
    "navio": "ADRIATIC ROSE",
-   "horario": "01/01 21:00"
+   "horario": "01/01 20:45"
   },
   "depois": []
  },
