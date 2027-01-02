@@ -1,8 +1,36 @@
 {
- "atualizado_em": "2027-01-01T21:58:44-03:00",
- "lido_em": "2027-01-01T21:46:40-03:00",
+ "atualizado_em": "2027-01-01T22:04:23-03:00",
+ "lido_em": "2027-01-01T22:04:22-03:00",
  "total": 12,
  "navios": [
+  {
+   "nome": "ADRIATIC ROSE",
+   "faixa": "NAVIOS ATRACADO",
+   "previsao": "15/12/2026",
+   "carga": "ANIMAIS VIVOS",
+   "qtd": "2.195 UN",
+   "operador": "LOG LOGÍSTICA",
+   "local": "DIRETO",
+   "situacao": "ATRACADO",
+   "ais": {
+    "mmsi": "341277002",
+    "nome_ais": "MV:ADRIATIC ROSE",
+    "situacao": "velho",
+    "texto": "sem sinal há 239 h (última posição a 4 mn)",
+    "lat": -23.8505,
+    "lon": -45.4474,
+    "dist_mn": 3.5,
+    "visto_em": "2026-12-23T01:41:08+00:00",
+    "sog": 0,
+    "rumo": 339,
+    "calado": 4.6,
+    "imo": 9115949,
+    "status_ais": "fundeado",
+    "destino": "BRSSO",
+    "destino_aqui": true,
+    "eta": "2026-12-10T05:00+00:00"
+   }
+  },
   {
    "nome": "WHITE PEARL",
    "faixa": "NAVIOS PROGRAMADOS A",
@@ -33,34 +61,6 @@
     "destino": "BR SSO",
     "destino_aqui": true,
     "eta": "2026-11-18T16:00+00:00"
-   }
-  },
-  {
-   "nome": "ADRIATIC ROSE",
-   "faixa": "NAVIOS PROGRAMADOS B",
-   "previsao": "15/12/2026",
-   "carga": "ANIMAIS VIVOS",
-   "qtd": "2.195 UN",
-   "operador": "LOG LOGÍSTICA",
-   "local": "DIRETO",
-   "situacao": "FUNDEADO",
-   "ais": {
-    "mmsi": "341277002",
-    "nome_ais": "MV:ADRIATIC ROSE",
-    "situacao": "velho",
-    "texto": "sem sinal há 239 h (última posição a 4 mn)",
-    "lat": -23.8505,
-    "lon": -45.4474,
-    "dist_mn": 3.5,
-    "visto_em": "2026-12-23T01:41:08+00:00",
-    "sog": 0,
-    "rumo": 339,
-    "calado": 4.6,
-    "imo": 9115949,
-    "status_ais": "fundeado",
-    "destino": "BRSSO",
-    "destino_aqui": true,
-    "eta": "2026-12-10T05:00+00:00"
    }
   },
   {
