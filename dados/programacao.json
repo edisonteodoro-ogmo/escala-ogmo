@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T13:33:03-03:00",
+ "atualizado_em": "2027-01-02T13:35:41-03:00",
  "lido_em": "2027-01-02T13:33:03-03:00",
  "total": 12,
  "navios": [
@@ -212,7 +212,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:04:29+00:00"
+    "visto_em": "2026-12-31T23:35:41+00:00"
    }
   },
   {
@@ -315,7 +315,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 19 h",
+    "texto": "sem sinal há 20 h",
     "nome_ais": "FALCON UA",
     "link": "https://www.vesselfinder.com/?imo=8300327",
     "destino": "Beirut, Lebanon",
@@ -328,7 +328,7 @@
     "mmsi": 630001149,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T21:04:29+00:00"
+    "visto_em": "2027-01-01T20:35:41+00:00"
    }
   }
  ],
