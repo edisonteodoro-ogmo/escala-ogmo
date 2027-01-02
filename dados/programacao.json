@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T22:06:57-03:00",
+ "atualizado_em": "2027-01-01T22:09:36-03:00",
  "lido_em": "2027-01-01T22:04:22-03:00",
  "total": 12,
  "navios": [
@@ -71,7 +71,8 @@
    "qtd": "12.000 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "FUNDEADO"
+   "situacao": "FUNDEADO",
+   "cais": "02/01 12:30"
   },
   {
    "nome": "DISCOVERER",
@@ -331,6 +332,20 @@
    }
   }
  ],
+ "cais": {
+  "fonte": "praticagem",
+  "saindo": [
+   {
+    "navio": "ADRIATIC ROSE",
+    "horario": "02/01 11:00"
+   }
+  ],
+  "proximo": {
+   "navio": "S. ARAS",
+   "horario": "02/01 12:30"
+  },
+  "depois": []
+ },
  "ais_navios": 11,
  "porto": {
   "lat": -23.8105,
