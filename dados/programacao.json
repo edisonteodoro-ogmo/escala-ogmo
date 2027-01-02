@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T11:20:36-03:00",
+ "atualizado_em": "2027-01-02T11:30:02-03:00",
  "lido_em": "2027-01-02T11:20:36-03:00",
  "total": 12,
  "navios": [
@@ -72,7 +72,7 @@
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
    "situacao": "FUNDEADO",
-   "cais": "02/01 19:00"
+   "cais": "03/01 19:00"
   },
   {
    "nome": "DISCOVERER",
@@ -342,7 +342,7 @@
   ],
   "proximo": {
    "navio": "S. ARAS",
-   "horario": "02/01 19:00"
+   "horario": "03/01 19:00"
   },
   "depois": []
  },
