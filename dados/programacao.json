@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T05:33:57-03:00",
+ "atualizado_em": "2027-01-02T05:41:26-03:00",
  "lido_em": "2027-01-02T05:27:01-03:00",
  "total": 12,
  "navios": [
@@ -16,7 +16,7 @@
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
     "situacao": "velho",
-    "texto": "sem sinal há 246 h (última posição a 4 mn)",
+    "texto": "sem sinal há 247 h (última posição a 4 mn)",
     "lat": -23.8505,
     "lon": -45.4474,
     "dist_mn": 3.5,
@@ -155,7 +155,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T07:25:18+00:00"
+    "visto_em": "2027-01-02T07:41:26+00:00"
    }
   },
   {
@@ -172,7 +172,7 @@
     "mmsi": "341460002",
     "nome_ais": "DANUBE 1",
     "situacao": "velho",
-    "texto": "sem sinal há 246 h (última posição a 8 mn)",
+    "texto": "sem sinal há 247 h (última posição a 8 mn)",
     "lat": -23.7148,
     "lon": -45.295,
     "dist_mn": 8.2,
