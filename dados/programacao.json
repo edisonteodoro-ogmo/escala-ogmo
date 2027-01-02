@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T12:48:08-03:00",
+ "atualizado_em": "2027-01-02T12:55:50-03:00",
  "lido_em": "2027-01-02T12:43:12-03:00",
  "total": 12,
  "navios": [
@@ -142,12 +142,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 13.7 nós · destino SSO_BR",
+    "texto": "navegando a 14.8 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 13.7,
+    "sog": 14.8,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -155,7 +155,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T15:03:11+00:00"
+    "visto_em": "2027-01-02T15:52:50+00:00"
    }
   },
   {
@@ -256,7 +256,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 253 h (última posição a 2 mn)",
+    "texto": "sem sinal há 254 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
