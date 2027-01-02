@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T06:04:28-03:00",
+ "atualizado_em": "2027-01-02T06:11:31-03:00",
  "lido_em": "2027-01-02T06:01:31-03:00",
  "total": 12,
  "navios": [
@@ -142,12 +142,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.5 nós · destino SSO_BR",
+    "texto": "navegando a 14.1 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 14.5,
+    "sog": 14.1,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -155,7 +155,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T07:41:26+00:00"
+    "visto_em": "2027-01-02T08:52:37+00:00"
    }
   },
   {
