@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T03:24:09-03:00",
+ "atualizado_em": "2027-01-02T03:29:09-03:00",
  "lido_em": "2027-01-02T03:14:50-03:00",
  "total": 12,
  "navios": [
@@ -86,7 +86,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 22 h",
+    "texto": "sem sinal há 23 h",
     "nome_ais": "DISCOVERER",
     "link": "https://www.vesselfinder.com/?imo=9577886",
     "destino": "Santos, Brazil",
@@ -99,7 +99,7 @@
     "mmsi": 538007659,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T07:57:51+00:00"
+    "visto_em": "2027-01-01T07:29:09+00:00"
    }
   },
   {
@@ -127,7 +127,7 @@
     "mmsi": 538010087,
     "status_ais": "fundeado",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T05:54:51+00:00"
+    "visto_em": "2027-01-02T06:28:09+00:00"
    }
   },
   {
