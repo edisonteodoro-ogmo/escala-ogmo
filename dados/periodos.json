@@ -1,64 +1,6 @@
 {
- "atualizado_em": "2027-01-01T23:43:20-03:00",
+ "atualizado_em": "2027-01-02T07:04:29-03:00",
  "dias": [
-  {
-   "data": "2027-01-01",
-   "periodos": {
-    "1": [
-     {
-      "req": 62278,
-      "navio": "DRAWSKO",
-      "operador": "PRONAVE",
-      "ternos": 3,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ ETA 05/01 00:00 · navegando a 10.9 nós · destino Nueva Palmira, Uruguay",
-      "onde": true
-     }
-    ],
-    "2": [
-     {
-      "req": 62279,
-      "navio": "DRAWSKO",
-      "operador": "PRONAVE",
-      "ternos": 6,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false,
-      "extra": "🛰️ ETA 05/01 00:00 · navegando a 10.9 nós · destino Nueva Palmira, Uruguay",
-      "onde": true
-     }
-    ],
-    "3": [],
-    "4": [
-     {
-      "req": 62285,
-      "navio": "ADRIATIC ROSE - CARGA VIVA",
-      "operador": "LOG LOGISTICA",
-      "ternos": 1,
-      "categorias": [
-       "Arrumador",
-       "Conferente",
-       "Estivador"
-      ],
-      "rancho": false
-     }
-    ]
-   },
-   "desc": {
-    "1": "07-13",
-    "2": "13-19",
-    "3": "19-01",
-    "4": "01-07"
-   }
-  },
   {
    "data": "2027-01-02",
    "periodos": {
@@ -86,12 +28,39 @@
        "Estivador"
       ],
       "rancho": true,
-      "posicao": "fundeado",
-      "extra": "📍 entra P3 01/01 23:30",
+      "posicao": "P3",
       "obs": "TOTAL A SER MOVIMENTADO: DTA´S 12 VOLUMES 638 KGS CONSUMO DE BORDO 100 KGS TOTALIZANDO 738 KGS.",
       "resumo": "12 VOLUMES · 738 KG"
      }
     ],
+    "2": [
+     {
+      "req": 62293,
+      "navio": "ADRIATIC ROSE - CARGA VIVA",
+      "operador": "LOG LOGISTICA",
+      "ternos": 1,
+      "categorias": [
+       "Arrumador",
+       "Conferente",
+       "Estivador"
+      ],
+      "rancho": false
+     }
+    ],
+    "3": [],
+    "4": []
+   },
+   "desc": {
+    "1": "07-13",
+    "2": "13-19",
+    "3": "19-01",
+    "4": "01-07"
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "periodos": {
+    "1": [],
     "2": [],
     "3": [],
     "4": []
