@@ -1,17 +1,17 @@
 {
- "atualizado_em": "2027-01-02T08:08:20-03:00",
- "lido_em": "2027-01-02T07:58:28-03:00",
+ "atualizado_em": "2027-01-02T08:15:57-03:00",
+ "lido_em": "2027-01-02T08:15:56-03:00",
  "total": 12,
  "navios": [
   {
    "nome": "ADRIATIC ROSE",
-   "faixa": "NAVIOS ATRACADO",
+   "faixa": "NAVIOS OPERANDO",
    "previsao": "15/12/2026",
    "carga": "ANIMAIS VIVOS",
    "qtd": "2.195 UN",
    "operador": "LOG LOGÍSTICA",
    "local": "DIRETO",
-   "situacao": "ATRACADO",
+   "situacao": "OPERANDO",
    "ais": {
     "mmsi": "341277002",
     "nome_ais": "MV:ADRIATIC ROSE",
@@ -155,7 +155,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T10:40:16+00:00"
+    "visto_em": "2027-01-02T11:13:03+00:00"
    }
   },
   {
