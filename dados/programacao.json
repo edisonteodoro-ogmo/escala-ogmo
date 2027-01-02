@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-01T22:46:27-03:00",
- "lido_em": "2027-01-01T22:36:04-03:00",
+ "atualizado_em": "2027-01-01T22:51:31-03:00",
+ "lido_em": "2027-01-01T22:51:31-03:00",
  "total": 12,
  "navios": [
   {
@@ -48,7 +48,7 @@
     "mmsi": "450430000",
     "nome_ais": "WHITE PEARL",
     "situacao": "velho",
-    "texto": "sem sinal há 239 h (última posição a 3 mn)",
+    "texto": "sem sinal há 240 h (última posição a 3 mn)",
     "lat": -23.8449,
     "lon": -45.4383,
     "dist_mn": 2.9,
@@ -142,12 +142,12 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "movimento",
-    "texto": "navegando a 14.5 nós · destino SSO_BR",
+    "texto": "navegando a 14.7 nós · destino SSO_BR",
     "nome_ais": "BALHA ONE",
     "link": "https://www.vesselfinder.com/?imo=9336282",
     "destino": "SSO_BR",
     "eta": "2027-01-13T12:00+00:00",
-    "sog": 14.5,
+    "sog": 14.7,
     "calado": "6.8 m",
     "ultimo_porto": "Cartagena Anch., Spain",
     "saida": "2026-12-31T20:09+00:00",
@@ -155,7 +155,7 @@
     "mmsi": 341573002,
     "status_ais": "navegando",
     "destino_aqui": false,
-    "visto_em": "2027-01-02T01:17:44+00:00"
+    "visto_em": "2027-01-02T01:36:31+00:00"
    }
   },
   {
@@ -256,7 +256,7 @@
     "mmsi": "636017944",
     "nome_ais": "QUEENSLAND",
     "situacao": "velho",
-    "texto": "sem sinal há 239 h (última posição a 2 mn)",
+    "texto": "sem sinal há 240 h (última posição a 2 mn)",
     "lat": -23.8414,
     "lon": -45.4282,
     "dist_mn": 2.4,
