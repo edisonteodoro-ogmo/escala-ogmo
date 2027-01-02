@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-02T07:12:46-03:00",
- "lido_em": "2027-01-02T07:07:27-03:00",
+ "atualizado_em": "2027-01-02T07:23:57-03:00",
+ "lido_em": "2027-01-02T07:23:57-03:00",
  "total": 12,
  "navios": [
   {
@@ -199,7 +199,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 34 h",
+    "texto": "sem sinal há 35 h",
     "nome_ais": "BBC GENEVA",
     "link": "https://www.vesselfinder.com/?imo=9964467",
     "destino": "Salvador, Brazil",
@@ -212,7 +212,7 @@
     "mmsi": 305578000,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2026-12-31T23:52:00+00:00"
+    "visto_em": "2026-12-31T23:23:57+00:00"
    }
   },
   {
@@ -315,7 +315,7 @@
    "ais": {
     "fonte": "vesselfinder",
     "situacao": "velho",
-    "texto": "sem sinal há 13 h",
+    "texto": "sem sinal há 14 h",
     "nome_ais": "FALCON UA",
     "link": "https://www.vesselfinder.com/?imo=8300327",
     "destino": "Beirut, Lebanon",
@@ -328,7 +328,7 @@
     "mmsi": 630001149,
     "status_ais": "-",
     "destino_aqui": false,
-    "visto_em": "2027-01-01T20:52:00+00:00"
+    "visto_em": "2027-01-01T20:23:57+00:00"
    }
   }
  ],
